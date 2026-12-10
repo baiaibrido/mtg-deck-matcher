@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09",
- "prevDate": "2026-12-08",
+ "updated": "2026-12-10",
+ "prevDate": "2026-12-09",
  "source": "MTGODecklistCache",
  "period": "ultimi 2 mesi",
  "sourceNote": "tornei MTGO, melee.gg e CardsRealm",
- "decksAnalyzed": 6656,
+ "decksAnalyzed": 6550,
  "unknownPct": 2.1,
  "rogue": [
   {
@@ -122,7 +122,7 @@
     20.3,
     5.1,
     [
-     3.5,
+     3,
      6.1,
      5.7,
      4.6,
@@ -141,7 +141,7 @@
     46.2,
     33.5,
     [
-     29.4,
+     28.8,
      26.4,
      27.8,
      28.8,
@@ -160,7 +160,7 @@
     14.3,
     3.2,
     [
-     0.9,
+     1,
      1.8,
      0.4,
      0.8,
@@ -217,7 +217,7 @@
     15.6,
     5.7,
     [
-     6.5,
+     6.6,
      5.8,
      4.8,
      5.9,
@@ -236,7 +236,7 @@
     18.2,
     8.4,
     [
-     10,
+     10.6,
      7.2,
      6.2,
      9.6,
@@ -255,7 +255,7 @@
     17.2,
     7.5,
     [
-     15.2,
+     16.2,
      13,
      16.3,
      16.6,
@@ -293,7 +293,7 @@
     12.2,
     3,
     [
-     6.1,
+     6.6,
      4,
      4.4,
      3.3,
@@ -314,7 +314,7 @@
     19.2,
     31,
     [
-     28.1,
+     29.3,
      26,
      25.1,
      23.5,
@@ -333,7 +333,7 @@
     8.9,
     16.7,
     [
-     6.1,
+     6.6,
      9.4,
      9.3,
      13.2,
@@ -352,7 +352,7 @@
     14.3,
     21.7,
     [
-     17.3,
+     18.2,
      26.4,
      25.1,
      27.2,
@@ -390,7 +390,7 @@
     7.5,
     13.7,
     [
-     13,
+     13.6,
      12.3,
      10.6,
      11.6,
@@ -447,7 +447,7 @@
     13.9,
     19.2,
     [
-     17.7,
+     15.7,
      19.1,
      18.1,
      18.1,
@@ -466,7 +466,7 @@
     4.6,
     9.4,
     [
-     6.9,
+     6.6,
      9.7,
      7.9,
      8.2,
@@ -485,7 +485,7 @@
     6.9,
     11.7,
     [
-     10.4,
+     10.6,
      8.7,
      5.3,
      8,
@@ -608,9 +608,9 @@
   {
    "id": "standard-mono-green-landfall",
    "name": "Mono Green Landfall",
-   "share": 9.9,
+   "share": 10,
    "tier": 1,
-   "count": 661,
+   "count": 652,
    "title": "Arinsson · Standard Challenge 16 (6th Place)",
    "url": "https://www.mtgo.com/decklist/standard-challenge-16-2026-12-0612860546#deck_Arinsson",
    "main": [
@@ -641,7 +641,7 @@
     "2 Warg Tactics"
    ],
    "history": [
-    13.9,
+    14.1,
     7.6,
     4.4,
     7.4,
@@ -655,21 +655,21 @@
     6.5
    ],
    "field": [
-    1270,
-    1115,
+    1266,
+    1106,
     178
    ],
    "mu": [
     [
      "Dimir Midrange",
      128,
-     126,
+     125,
      32
     ],
     [
      "Jund Sacrifice",
      116,
-     152,
+     150,
      10
     ],
     [
@@ -686,20 +686,20 @@
     ],
     [
      "Izzet Spellementals",
-     100,
-     103,
+     99,
+     102,
      6
     ],
     [
      "Azorius Control",
      78,
-     69,
+     68,
      12
     ],
     [
      "4c Control",
      68,
-     50,
+     49,
      12
     ],
     [
@@ -723,7 +723,7 @@
     [
      "Boros Dwarves",
      29,
-     32,
+     29,
      4
     ],
     [
@@ -751,16 +751,16 @@
      2
     ],
     [
-     "Azorius Artifacts",
-     16,
-     26,
-     0
-    ],
-    [
      "Izzet Control",
      7,
      7,
      2
+    ],
+    [
+     "Azorius Artifacts",
+     16,
+     26,
+     0
     ],
     [
      "Rakdos Lizards",
@@ -770,7 +770,7 @@
     ],
     [
      "Dimir Excruciator",
-     31,
+     30,
      9,
      0
     ],
@@ -812,7 +812,7 @@
     ],
     [
      "Mardu Discard",
-     8,
+     7,
      9,
      0
     ],
@@ -847,12 +847,6 @@
      0
     ],
     [
-     "Simic Landfall",
-     3,
-     1,
-     0
-    ],
-    [
      "Bant Airbending Combo",
      6,
      7,
@@ -873,6 +867,12 @@
     [
      "Boros Control",
      2,
+     1,
+     0
+    ],
+    [
+     "Simic Landfall",
+     3,
      1,
      0
     ],
@@ -919,7 +919,7 @@
      0
     ]
    ],
-   "metaWr": 51.8,
+   "metaWr": 51.9,
    "core": [
     [
      "Forest",
@@ -934,11 +934,11 @@
      4
     ],
     [
-     "Sazh's Chocobo",
+     "Earthbender Ascension",
      4
     ],
     [
-     "Earthbender Ascension",
+     "Sazh's Chocobo",
      4
     ],
     [
@@ -964,18 +964,18 @@
    ],
    "flex": [
     [
+     "Elven Passage",
+     89,
+     3.2
+    ],
+    [
      "Sapling Nursery",
      88,
      2.8
     ],
     [
-     "Elven Passage",
-     88,
-     3.2
-    ],
-    [
      "Demolition Field",
-     83,
+     84,
      1
     ],
     [
@@ -990,7 +990,7 @@
     ],
     [
      "Keen-Eyed Curator",
-     32,
+     31,
      1.6
     ],
     [
@@ -1000,34 +1000,29 @@
     ],
     [
      "Carnivorous Cultivator",
-     30,
+     31,
      3.7
     ],
     [
      "Hard-Hitting Question",
-     27,
+     28,
      1.3
-    ],
-    [
-     "Lumbering Worldwagon",
-     25,
-     1.1
     ]
    ],
-   "lists": 661,
+   "lists": 652,
    "conv": [
     9.5,
-    9.6,
-    77
+    9.7,
+    76
    ],
    "prev": 9.9
   },
   {
    "id": "standard-dimir-midrange",
    "name": "Dimir Midrange",
-   "share": 8.5,
+   "share": 8.4,
    "tier": 1,
-   "count": 563,
+   "count": 552,
    "title": "Brasatore · Standard League (5-0)",
    "url": "https://www.mtgo.com/decklist/standard-league-2026-12-0611361#deck_Brasatore",
    "main": [
@@ -1061,7 +1056,7 @@
     "1 Wan Shi Tong, Librarian"
    ],
    "history": [
-    6.5,
+    6.1,
     9.7,
     7.9,
     8.5,
@@ -1075,14 +1070,14 @@
     4.1
    ],
    "field": [
-    1045,
-    868,
-    159
+    1040,
+    866,
+    157
    ],
    "mu": [
     [
      "Mono Green Landfall",
-     126,
+     125,
      128,
      32
     ],
@@ -1100,7 +1095,7 @@
     ],
     [
      "Lifegain",
-     79,
+     78,
      76,
      20
     ],
@@ -1124,8 +1119,8 @@
     ],
     [
      "Azorius Momo",
-     16,
-     26,
+     15,
+     25,
      5
     ],
     [
@@ -1148,8 +1143,8 @@
     ],
     [
      "Izzet Aggro",
-     24,
-     18,
+     23,
+     17,
      0
     ],
     [
@@ -1165,10 +1160,10 @@
      0
     ],
     [
-     "Azorius Artifacts",
-     18,
-     14,
-     4
+     "Izzet Control",
+     9,
+     5,
+     0
     ],
     [
      "Selesnya Landfall",
@@ -1177,10 +1172,10 @@
      0
     ],
     [
-     "Izzet Control",
-     9,
-     5,
-     0
+     "Azorius Artifacts",
+     18,
+     14,
+     4
     ],
     [
      "Rakdos Lizards",
@@ -1267,12 +1262,6 @@
      0
     ],
     [
-     "Simic Landfall",
-     1,
-     1,
-     2
-    ],
-    [
      "Bant Airbending Combo",
      4,
      4,
@@ -1295,6 +1284,12 @@
      2,
      5,
      0
+    ],
+    [
+     "Simic Landfall",
+     1,
+     1,
+     2
     ],
     [
      "Boros Control",
@@ -1327,7 +1322,7 @@
      0
     ]
    ],
-   "metaWr": 53.4,
+   "metaWr": 53.3,
    "core": [
     [
      "Island",
@@ -1401,12 +1396,12 @@
    "flex": [
     [
      "Spell Snare",
-     83,
+     82,
      1.2
     ],
     [
      "Wan Shi Tong, Librarian",
-     81,
+     80,
      1.1
     ],
     [
@@ -1421,39 +1416,39 @@
     ],
     [
      "Hidden Lair",
-     78,
+     77,
      1.7
     ],
     [
      "Yuriko, Hope from the Shadows",
-     47,
+     46,
      1
     ],
     [
      "Theorix Charm",
-     33,
+     32,
      1
     ],
     [
      "Multiversal Passage",
-     28,
+     29,
      1.9
     ]
    ],
-   "lists": 563,
+   "lists": 552,
    "conv": [
-    8.6,
-    10.3,
-    83
+    8.5,
+    10.1,
+    79
    ],
    "prev": 8.5
   },
   {
    "id": "standard-jund-sacrifice",
    "name": "Jund Sacrifice",
-   "share": 8,
+   "share": 8.1,
    "tier": 1,
-   "count": 533,
+   "count": 528,
    "title": "lxlxl · Standard League (5-0)",
    "url": "https://www.mtgo.com/decklist/standard-league-2026-12-0511361#deck_lxlxl",
    "main": [
@@ -1496,7 +1491,7 @@
     "1 Vicious Rivalry"
    ],
    "history": [
-    15.6,
+    16.2,
     11.9,
     10.1,
     5.6,
@@ -1510,14 +1505,14 @@
     9.8
    ],
    "field": [
-    919,
-    738,
+    914,
+    734,
     113
    ],
    "mu": [
     [
      "Mono Green Landfall",
-     152,
+     150,
      116,
      10
     ],
@@ -1536,7 +1531,7 @@
     [
      "Lifegain",
      52,
-     54,
+     52,
      10
     ],
     [
@@ -1547,14 +1542,14 @@
     ],
     [
      "Azorius Control",
-     50,
+     49,
      43,
      4
     ],
     [
      "4c Control",
-     60,
-     38,
+     59,
+     37,
      8
     ],
     [
@@ -1577,7 +1572,7 @@
     ],
     [
      "Boros Dwarves",
-     30,
+     29,
      27,
      0
     ],
@@ -1600,10 +1595,10 @@
      2
     ],
     [
-     "Azorius Artifacts",
-     20,
-     18,
-     2
+     "Izzet Control",
+     10,
+     2,
+     4
     ],
     [
      "Selesnya Landfall",
@@ -1612,10 +1607,10 @@
      2
     ],
     [
-     "Izzet Control",
-     10,
-     2,
-     4
+     "Azorius Artifacts",
+     20,
+     18,
+     2
     ],
     [
      "Rakdos Lizards",
@@ -1668,7 +1663,7 @@
     [
      "Mardu Discard",
      7,
-     4,
+     3,
      0
     ],
     [
@@ -1690,15 +1685,15 @@
      0
     ],
     [
-     "Simic Landfall",
-     4,
-     1,
-     0
-    ],
-    [
      "Bant Airbending Combo",
      5,
      2,
+     0
+    ],
+    [
+     "Simic Landfall",
+     4,
+     1,
      0
     ],
     [
@@ -1804,12 +1799,12 @@
     ],
     [
      "Mountain",
-     86,
+     87,
      1
     ],
     [
      "Torch the Tower",
-     85,
+     86,
      2.8
     ],
     [
@@ -1819,7 +1814,7 @@
     ],
     [
      "Requiting Hex",
-     64,
+     63,
      1.6
     ],
     [
@@ -1834,7 +1829,7 @@
     ],
     [
      "Thornspire Verge",
-     35,
+     36,
      1
     ],
     [
@@ -1859,24 +1854,24 @@
     ],
     [
      "Rottenmouth Viper",
-     26,
-     2.1
+     25,
+     2
     ]
    ],
-   "lists": 533,
+   "lists": 528,
    "conv": [
-    8.4,
+    8.5,
     8.8,
-    71
+    69
    ],
    "prev": 8
   },
   {
    "id": "standard-reanimator",
    "name": "Reanimator",
-   "share": 6.7,
+   "share": 6.8,
    "tier": 1,
-   "count": 447,
+   "count": 444,
    "title": "cs2376jr · Standard Challenge 16 (4th Place)",
    "url": "https://www.mtgo.com/decklist/standard-challenge-16-2026-12-0612860546#deck_cs2376jr",
    "main": [
@@ -1917,7 +1912,7 @@
     "2 Strategic Betrayal"
    ],
    "history": [
-    2.2,
+    2,
     1.4,
     0.4,
     3.6,
@@ -2021,10 +2016,10 @@
      4
     ],
     [
-     "Azorius Artifacts",
-     22,
-     17,
-     0
+     "Izzet Control",
+     5,
+     8,
+     2
     ],
     [
      "Selesnya Landfall",
@@ -2033,10 +2028,10 @@
      2
     ],
     [
-     "Izzet Control",
-     5,
-     8,
-     2
+     "Azorius Artifacts",
+     22,
+     17,
+     0
     ],
     [
      "Rakdos Lizards",
@@ -2219,7 +2214,7 @@
    "flex": [
     [
      "Requiting Hex",
-     87,
+     88,
      3.1
     ],
     [
@@ -2254,7 +2249,7 @@
     ],
     [
      "Theorix Charm",
-     74,
+     75,
      2.4
     ],
     [
@@ -2284,14 +2279,14 @@
     ],
     [
      "Spell Snare",
-     33,
+     34,
      1.3
     ]
    ],
-   "lists": 447,
+   "lists": 444,
    "conv": [
-    6,
-    6.5,
+    6.1,
+    6.6,
     52
    ],
    "prev": 6.7
@@ -2299,9 +2294,9 @@
   {
    "id": "standard-lifegain",
    "name": "Lifegain",
-   "share": 6.6,
+   "share": 6.7,
    "tier": 1,
-   "count": 442,
+   "count": 437,
    "title": "Gxs3v3n · Standard Challenge 16 (7th Place)",
    "url": "https://www.mtgo.com/decklist/standard-challenge-16-2026-12-0512860538#deck_Gxs3v3n",
    "main": [
@@ -2340,7 +2335,7 @@
     "2 Strategic Betrayal"
    ],
    "history": [
-    3.9,
+    4,
     4,
     10.1,
     5.9,
@@ -2354,8 +2349,8 @@
     5.2
    ],
    "field": [
-    696,
-    698,
+    692,
+    694,
     134
    ],
    "mu": [
@@ -2368,12 +2363,12 @@
     [
      "Dimir Midrange",
      76,
-     79,
+     78,
      20
     ],
     [
      "Jund Sacrifice",
-     54,
+     52,
      52,
      10
     ],
@@ -2404,7 +2399,7 @@
     [
      "Azorius Momo",
      20,
-     9,
+     8,
      4
     ],
     [
@@ -2422,7 +2417,7 @@
     [
      "Boros Dwarves",
      13,
-     15,
+     14,
      12
     ],
     [
@@ -2450,16 +2445,16 @@
      0
     ],
     [
-     "Azorius Artifacts",
-     20,
-     17,
-     4
-    ],
-    [
      "Izzet Control",
      4,
      7,
      2
+    ],
+    [
+     "Azorius Artifacts",
+     20,
+     17,
+     4
     ],
     [
      "Rakdos Lizards",
@@ -2523,7 +2518,7 @@
     ],
     [
      "Temur Omniscience",
-     4,
+     3,
      1,
      0
     ],
@@ -2537,12 +2532,6 @@
      "Jeskai Lessons",
      3,
      0,
-     0
-    ],
-    [
-     "Simic Landfall",
-     1,
-     2,
      0
     ],
     [
@@ -2567,6 +2556,12 @@
      "Jeskai Momo",
      0,
      3,
+     0
+    ],
+    [
+     "Simic Landfall",
+     1,
+     2,
      0
     ],
     [
@@ -2601,11 +2596,11 @@
      4
     ],
     [
-     "Case of the Uneaten Feast",
+     "Hinterland Sanctifier",
      4
     ],
     [
-     "Hinterland Sanctifier",
+     "Case of the Uneaten Feast",
      4
     ],
     [
@@ -2629,11 +2624,11 @@
      4
     ],
     [
-     "Multiversal Passage",
+     "Concealed Courtyard",
      4
     ],
     [
-     "Concealed Courtyard",
+     "Multiversal Passage",
      4
     ],
     [
@@ -2669,14 +2664,14 @@
      1.7
     ],
     [
-     "Swamp",
-     43,
-     1.3
-    ],
-    [
      "Aunt May",
      43,
      1.4
+    ],
+    [
+     "Swamp",
+     43,
+     1.3
     ],
     [
      "Deep-Cavern Bat",
@@ -2690,29 +2685,29 @@
     ],
     [
      "Shattered Sanctum",
-     30,
+     29,
      1.7
     ],
     [
      "Ajani Resolute",
-     29,
+     28,
      2
     ]
    ],
-   "lists": 442,
+   "lists": 437,
    "conv": [
     6.3,
-    6,
-    48
+    5.9,
+    46
    ],
-   "prev": 6.7
+   "prev": 6.6
   },
   {
    "id": "standard-izzet-spellementals",
    "name": "Izzet Spellementals",
-   "share": 6,
+   "share": 5.9,
    "tier": 1,
-   "count": 402,
+   "count": 389,
    "title": "Triskaidekaphile · Standard League (5-0)",
    "url": "https://www.mtgo.com/decklist/standard-league-2026-12-0611361#deck_Triskaidekaphile",
    "main": [
@@ -2752,7 +2747,7 @@
     "1 Spell Snare"
    ],
    "history": [
-    7.4,
+    7.6,
     12.3,
     8.8,
     10.7,
@@ -2766,15 +2761,15 @@
     5.2
    ],
    "field": [
-    669,
-    775,
+    663,
+    770,
     88
    ],
    "mu": [
     [
      "Mono Green Landfall",
-     103,
-     100,
+     102,
+     99,
      6
     ],
     [
@@ -2804,12 +2799,12 @@
     [
      "Azorius Control",
      35,
-     44,
+     43,
      8
     ],
     [
      "4c Control",
-     29,
+     28,
      47,
      0
     ],
@@ -2821,7 +2816,7 @@
     ],
     [
      "Boros Dragons",
-     38,
+     36,
      23,
      7
     ],
@@ -2833,13 +2828,13 @@
     ],
     [
      "Boros Dwarves",
-     22,
-     27,
+     21,
+     25,
      4
     ],
     [
      "Izzet Aggro",
-     13,
+     12,
      14,
      2
     ],
@@ -2862,16 +2857,16 @@
      0
     ],
     [
-     "Azorius Artifacts",
-     9,
-     15,
-     2
-    ],
-    [
      "Izzet Control",
      1,
      7,
      0
+    ],
+    [
+     "Azorius Artifacts",
+     9,
+     15,
+     2
     ],
     [
      "Rakdos Lizards",
@@ -2940,21 +2935,15 @@
      0
     ],
     [
-     "Gruul Aggro",
-     3,
-     3,
-     0
-    ],
-    [
      "Bant Airbending Combo",
      2,
      4,
      0
     ],
     [
-     "Simic Landfall",
+     "Gruul Aggro",
      3,
-     0,
+     3,
      0
     ],
     [
@@ -2966,6 +2955,12 @@
     [
      "Azorius Tempo",
      6,
+     0,
+     0
+    ],
+    [
+     "Simic Landfall",
+     3,
      0,
      0
     ],
@@ -3006,7 +3001,7 @@
      0
     ]
    ],
-   "metaWr": 45.7,
+   "metaWr": 45.6,
    "core": [
     [
      "Island",
@@ -3051,16 +3046,17 @@
     [
      "Burst Lightning",
      3
-    ],
-    [
-     "Traumatic Critique",
-     3
     ]
    ],
    "flex": [
     [
-     "Spell Snare",
+     "Traumatic Critique",
      90,
+     2.8
+    ],
+    [
+     "Spell Snare",
+     89,
      2.1
     ],
     [
@@ -3076,7 +3072,7 @@
     [
      "Stormcarved Coast",
      73,
-     1.6
+     1.7
     ],
     [
      "Spell Pierce",
@@ -3085,7 +3081,7 @@
     ],
     [
      "Flow State",
-     51,
+     52,
      3.4
     ],
     [
@@ -3095,24 +3091,24 @@
     ],
     [
      "Winternight Stories",
-     37,
+     38,
      2.1
     ]
    ],
-   "lists": 402,
+   "lists": 389,
    "conv": [
-    5,
-    4.5,
-    36
+    4.8,
+    4.3,
+    34
    ],
-   "prev": 6.2
+   "prev": 6
   },
   {
    "id": "standard-azorius-control",
    "name": "Azorius Control",
    "share": 5.6,
    "tier": 1,
-   "count": 375,
+   "count": 370,
    "title": "TheKG · Standard Challenge 16 (2nd Place)",
    "url": "https://www.mtgo.com/decklist/standard-challenge-16-2026-12-0512860538#deck_TheKG",
    "main": [
@@ -3152,7 +3148,7 @@
     "1 Wan Shi Tong, Librarian"
    ],
    "history": [
-    5.6,
+    6.6,
     6.1,
     3.5,
     6.8,
@@ -3166,14 +3162,14 @@
     3.8
    ],
    "field": [
-    582,
-    600,
+    577,
+    598,
     117
    ],
    "mu": [
     [
      "Mono Green Landfall",
-     69,
+     68,
      78,
      12
     ],
@@ -3186,7 +3182,7 @@
     [
      "Jund Sacrifice",
      43,
-     50,
+     49,
      4
     ],
     [
@@ -3203,7 +3199,7 @@
     ],
     [
      "Izzet Spellementals",
-     44,
+     43,
      35,
      8
     ],
@@ -3233,7 +3229,7 @@
     ],
     [
      "Boros Dwarves",
-     15,
+     14,
      9,
      6
     ],
@@ -3256,10 +3252,10 @@
      4
     ],
     [
-     "Azorius Artifacts",
+     "Izzet Control",
      10,
-     9,
-     4
+     3,
+     0
     ],
     [
      "Selesnya Landfall",
@@ -3268,14 +3264,14 @@
      0
     ],
     [
-     "Izzet Control",
+     "Azorius Artifacts",
      10,
-     3,
-     0
+     9,
+     4
     ],
     [
      "Rakdos Lizards",
-     13,
+     12,
      9,
      2
     ],
@@ -3346,20 +3342,14 @@
      0
     ],
     [
-     "Simic Landfall",
-     3,
-     2,
-     0
-    ],
-    [
      "Bant Airbending Combo",
      1,
      4,
      2
     ],
     [
-     "Gruul Aggro",
-     1,
+     "Simic Landfall",
+     3,
      2,
      0
     ],
@@ -3378,6 +3368,12 @@
     [
      "Azorius Tempo",
      4,
+     2,
+     0
+    ],
+    [
+     "Gruul Aggro",
+     1,
      2,
      0
     ],
@@ -3479,7 +3475,7 @@
     ],
     [
      "Captain Marvel, Earth's Protector",
-     62,
+     63,
      1.2
     ],
     [
@@ -3494,29 +3490,29 @@
     ],
     [
      "Demolition Field",
-     33,
+     32,
      1.7
     ],
     [
      "Fatehold Charm",
-     30,
+     29,
      1.5
     ]
    ],
-   "lists": 375,
+   "lists": 370,
    "conv": [
     5.2,
     4.7,
-    38
+    37
    ],
    "prev": 5.6
   },
   {
    "id": "standard-4c-control",
    "name": "4c Control",
-   "share": 5.3,
+   "share": 5.2,
    "tier": 2,
-   "count": 350,
+   "count": 343,
    "title": "Venom01 · Standard Challenge 16 (1st Place)",
    "url": "https://www.mtgo.com/decklist/standard-challenge-16-2026-12-0612860546#deck_Venom01",
    "main": [
@@ -3561,7 +3557,7 @@
     "1 Thor, God of Thunder"
    ],
    "history": [
-    5.2,
+    5.1,
     3.6,
     4.4,
     5,
@@ -3575,14 +3571,14 @@
     14.4
    ],
    "field": [
-    489,
-    472,
+    485,
+    467,
     109
    ],
    "mu": [
     [
      "Mono Green Landfall",
-     50,
+     49,
      68,
      12
     ],
@@ -3594,8 +3590,8 @@
     ],
     [
      "Jund Sacrifice",
-     38,
-     60,
+     37,
+     59,
      8
     ],
     [
@@ -3613,7 +3609,7 @@
     [
      "Izzet Spellementals",
      47,
-     29,
+     28,
      0
     ],
     [
@@ -3643,7 +3639,7 @@
     [
      "Boros Dwarves",
      18,
-     14,
+     13,
      0
     ],
     [
@@ -3660,7 +3656,7 @@
     ],
     [
      "Selesnya Aggro",
-     8,
+     7,
      7,
      2
     ],
@@ -3671,21 +3667,21 @@
      0
     ],
     [
-     "Azorius Artifacts",
-     6,
-     11,
-     2
-    ],
-    [
      "Izzet Control",
      2,
      5,
      0
     ],
     [
+     "Azorius Artifacts",
+     6,
+     11,
+     2
+    ],
+    [
      "Rakdos Lizards",
      8,
-     7,
+     6,
      0
     ],
     [
@@ -3733,7 +3729,7 @@
     [
      "Mardu Discard",
      3,
-     4,
+     3,
      0
     ],
     [
@@ -3749,15 +3745,15 @@
      0
     ],
     [
-     "Simic Landfall",
-     2,
-     1,
-     0
-    ],
-    [
      "Bant Airbending Combo",
      2,
      2,
+     0
+    ],
+    [
+     "Simic Landfall",
+     2,
+     1,
      0
     ],
     [
@@ -3842,7 +3838,7 @@
     ],
     [
      "Plains",
-     87,
+     86,
      1
     ],
     [
@@ -3857,7 +3853,7 @@
     ],
     [
      "Cori Mountain Monastery",
-     79,
+     80,
      1
     ],
     [
@@ -3867,12 +3863,12 @@
     ],
     [
      "Together as One",
-     76,
+     77,
      1.5
     ],
     [
      "Gloomlake Verge",
-     73,
+     74,
      2.2
     ],
     [
@@ -3882,7 +3878,7 @@
     ],
     [
      "No More Lies",
-     69,
+     70,
      2.9
     ],
     [
@@ -3892,7 +3888,7 @@
     ],
     [
      "Sear",
-     61,
+     62,
      1.9
     ],
     [
@@ -3901,25 +3897,25 @@
      1.6
     ],
     [
-     "Stormcarved Coast",
-     50,
-     1.2
+     "Fire Magic",
+     51,
+     1.8
     ]
    ],
-   "lists": 350,
+   "lists": 343,
    "conv": [
     5.4,
-    6.2,
+    6.4,
     50
    ],
-   "prev": 5.2
+   "prev": 5.3
   },
   {
    "id": "standard-azorius-momo",
    "name": "Azorius Momo",
    "share": 3.9,
    "tier": 2,
-   "count": 260,
+   "count": 257,
    "title": "bubblywubblytubbler · Standard League (5-0)",
    "url": "https://www.mtgo.com/decklist/standard-league-2026-12-0611361#deck_bubblywubblytubbler",
    "main": [
@@ -3954,7 +3950,7 @@
     "2 The Theorist, Jace Beleren"
    ],
    "history": [
-    2.6,
+    2.5,
     2.2,
     0.9,
     1.5,
@@ -3968,8 +3964,8 @@
     10.4
    ],
    "field": [
-    267,
-    243,
+    265,
+    241,
     35
    ],
    "mu": [
@@ -3981,8 +3977,8 @@
     ],
     [
      "Dimir Midrange",
-     26,
-     16,
+     25,
+     15,
      5
     ],
     [
@@ -3999,7 +3995,7 @@
     ],
     [
      "Lifegain",
-     9,
+     8,
      20,
      4
     ],
@@ -4064,16 +4060,16 @@
      0
     ],
     [
-     "Azorius Artifacts",
-     4,
-     3,
-     0
-    ],
-    [
      "Izzet Control",
      6,
      2,
      2
+    ],
+    [
+     "Azorius Artifacts",
+     4,
+     3,
+     0
     ],
     [
      "Rakdos Lizards",
@@ -4120,7 +4116,7 @@
     [
      "Mardu Discard",
      5,
-     1,
+     0,
      0
     ],
     [
@@ -4165,6 +4161,10 @@
      4
     ],
     [
+     "Steamcore Scholar",
+     4
+    ],
+    [
      "Daydream",
      4
     ],
@@ -4187,24 +4187,14 @@
    ],
    "flex": [
     [
-     "Steamcore Scholar",
-     90,
-     3.9
-    ],
-    [
      "Erode",
      82,
      2
     ],
     [
      "Seam Rip",
-     78,
-     1.8
-    ],
-    [
-     "Abandoned Air Temple",
-     56,
-     1.6
+     77,
+     1.7
     ],
     [
      "Island",
@@ -4212,8 +4202,13 @@
      1.1
     ],
     [
+     "Abandoned Air Temple",
+     56,
+     1.6
+    ],
+    [
      "Multiversal Passage",
-     52,
+     53,
      2.1
     ],
     [
@@ -4223,7 +4218,7 @@
     ],
     [
      "Get Lost",
-     31,
+     30,
      1.5
     ],
     [
@@ -4232,11 +4227,11 @@
      1
     ]
    ],
-   "lists": 260,
+   "lists": 257,
    "conv": [
     4.8,
-    6.8,
-    55
+    6.9,
+    54
    ],
    "prev": 3.9
   },
@@ -4245,7 +4240,7 @@
    "name": "Boros Dragons",
    "share": 2.8,
    "tier": 2,
-   "count": 188,
+   "count": 181,
    "title": "Regien · Standard Challenge 16 (8th Place)",
    "url": "https://www.mtgo.com/decklist/standard-challenge-16-2026-11-1112858080#deck_Regien",
    "main": [
@@ -4281,7 +4276,7 @@
     "1 Sheltered by Ghosts"
    ],
    "history": [
-    8.2,
+    6.1,
     10.8,
     8.4,
     5.6,
@@ -4296,7 +4291,7 @@
    ],
    "field": [
     345,
-    381,
+    377,
     39
    ],
    "mu": [
@@ -4333,7 +4328,7 @@
     [
      "Izzet Spellementals",
      23,
-     38,
+     36,
      7
     ],
     [
@@ -4369,7 +4364,7 @@
     [
      "Izzet Aggro",
      4,
-     11,
+     10,
      0
     ],
     [
@@ -4385,9 +4380,9 @@
      0
     ],
     [
-     "Azorius Artifacts",
-     10,
-     5,
+     "Izzet Control",
+     4,
+     0,
      0
     ],
     [
@@ -4397,9 +4392,9 @@
      0
     ],
     [
-     "Izzet Control",
-     4,
-     0,
+     "Azorius Artifacts",
+     10,
+     5,
      0
     ],
     [
@@ -4453,7 +4448,7 @@
     [
      "Temur Omniscience",
      3,
-     2,
+     1,
      0
     ],
     [
@@ -4475,7 +4470,7 @@
      2
     ]
    ],
-   "metaWr": 47.1,
+   "metaWr": 47.2,
    "core": [
     [
      "Magmatic Hellkite",
@@ -4554,7 +4549,7 @@
      2.1
     ]
    ],
-   "lists": 188,
+   "lists": 181,
    "conv": [
     2.7,
     2.9,
@@ -4565,9 +4560,9 @@
   {
    "id": "standard-dimir-control",
    "name": "Dimir Control",
-   "share": 2.6,
+   "share": 2.7,
    "tier": 2,
-   "count": 175,
+   "count": 174,
    "title": "tarkanmag · Standard League (5-0)",
    "url": "https://www.mtgo.com/decklist/standard-league-2026-12-0611361#deck_tarkanmag",
    "main": [
@@ -4606,7 +4601,7 @@
     "1 Wrench, Speedway Saboteur"
    ],
    "history": [
-    0.4,
+    0.5,
     0,
     0,
     2,
@@ -4837,7 +4832,7 @@
     ],
     [
      "Theorist's Sanctum",
-     67,
+     68,
      1.9
     ],
     [
@@ -4852,12 +4847,12 @@
     ],
     [
      "Shoot the Sheriff",
-     58,
+     57,
      1.1
     ],
     [
      "Jace's Machinations",
-     55,
+     56,
      2.3
     ],
     [
@@ -4877,14 +4872,14 @@
     ],
     [
      "Demolition Field",
-     42,
+     43,
      1.2
     ]
    ],
-   "lists": 175,
+   "lists": 174,
    "conv": [
     3.5,
-    4,
+    4.1,
     32
    ],
    "prev": 2.6
@@ -4894,7 +4889,7 @@
    "name": "Boros Dwarves",
    "share": 2.5,
    "tier": 2,
-   "count": 167,
+   "count": 163,
    "title": "mei0024 · Standard Challenge 16 (7th Place)",
    "url": "https://www.mtgo.com/decklist/standard-challenge-16-2026-12-0612860546#deck_mei0024",
    "main": [
@@ -4926,7 +4921,7 @@
     "2 Sheltered by Ghosts"
    ],
    "history": [
-    3.5,
+    3,
     3.6,
     1.8,
     1.7,
@@ -4940,14 +4935,14 @@
     0.5
    ],
    "field": [
-    262,
-    266,
+    255,
+    263,
     56
    ],
    "mu": [
     [
      "Mono Green Landfall",
-     32,
+     29,
      29,
      4
     ],
@@ -4960,7 +4955,7 @@
     [
      "Jund Sacrifice",
      27,
-     30,
+     29,
      0
     ],
     [
@@ -4971,25 +4966,25 @@
     ],
     [
      "Lifegain",
-     15,
+     14,
      13,
      12
     ],
     [
      "Izzet Spellementals",
-     27,
-     22,
+     25,
+     21,
      4
     ],
     [
      "Azorius Control",
      9,
-     15,
+     14,
      6
     ],
     [
      "4c Control",
-     14,
+     13,
      18,
      0
     ],
@@ -5030,15 +5025,15 @@
      0
     ],
     [
-     "Azorius Artifacts",
-     4,
-     16,
-     2
-    ],
-    [
      "Izzet Control",
      2,
      3,
+     2
+    ],
+    [
+     "Azorius Artifacts",
+     4,
+     16,
      2
     ],
     [
@@ -5096,7 +5091,7 @@
      0
     ]
    ],
-   "metaWr": 49.2,
+   "metaWr": 49,
    "core": [
     [
      "Dwarven Mauler",
@@ -5107,15 +5102,19 @@
      4
     ],
     [
-     "The Lonely Mountain",
-     4
-    ],
-    [
      "Leyline Axe",
      4
     ],
     [
+     "The Lonely Mountain",
+     4
+    ],
+    [
      "Dáin's Company",
+     4
+    ],
+    [
+     "Thorin, Mountain-king",
      4
     ],
     [
@@ -5124,10 +5123,6 @@
     ],
     [
      "Inspiring Vantage",
-     4
-    ],
-    [
-     "Thorin, Mountain-king",
      4
     ],
     [
@@ -5160,26 +5155,26 @@
     ],
     [
      "Mountain",
-     2
+     1
     ]
    ],
    "flex": [
     [
      "Chainsaw",
      88,
-     2.1
+     2.2
     ],
     [
      "Skateboard",
-     65,
+     67,
      1.9
     ]
    ],
-   "lists": 167,
+   "lists": 163,
    "conv": [
     2,
-    1.6,
-    13
+    1.5,
+    12
    ],
    "prev": 2.5
   },
@@ -5188,7 +5183,7 @@
    "name": "Izzet Aggro",
    "share": 2.3,
    "tier": 2,
-   "count": 155,
+   "count": 150,
    "title": "Atagomax · Standard League (5-0)",
    "url": "https://www.mtgo.com/decklist/standard-league-2026-12-0611361#deck_Atagomax",
    "main": [
@@ -5221,7 +5216,7 @@
     "3 Spell Pierce"
    ],
    "history": [
-    3,
+    3.5,
     1.8,
     7,
     6.2,
@@ -5235,8 +5230,8 @@
     2.5
    ],
    "field": [
-    237,
-    230,
+    234,
+    227,
     33
    ],
    "mu": [
@@ -5248,8 +5243,8 @@
     ],
     [
      "Dimir Midrange",
-     18,
-     24,
+     17,
+     23,
      0
     ],
     [
@@ -5273,7 +5268,7 @@
     [
      "Izzet Spellementals",
      14,
-     13,
+     12,
      2
     ],
     [
@@ -5296,7 +5291,7 @@
     ],
     [
      "Boros Dragons",
-     11,
+     10,
      4,
      0
     ],
@@ -5325,9 +5320,9 @@
      0
     ],
     [
-     "Azorius Artifacts",
-     7,
-     1,
+     "Izzet Control",
+     0,
+     5,
      0
     ],
     [
@@ -5337,9 +5332,9 @@
      0
     ],
     [
-     "Izzet Control",
-     0,
-     5,
+     "Azorius Artifacts",
+     6,
+     1,
      0
     ],
     [
@@ -5433,7 +5428,7 @@
      2
     ]
    ],
-   "metaWr": 50.4,
+   "metaWr": 50.3,
    "core": [
     [
      "Slickshot Show-Off",
@@ -5459,12 +5454,12 @@
    "flex": [
     [
      "Secret Identity",
-     86,
+     87,
      2.2
     ],
     [
      "Wild Ride",
-     85,
+     86,
      3
     ],
     [
@@ -5474,33 +5469,38 @@
     ],
     [
      "Multiversal Passage",
-     81,
+     82,
      2.3
     ],
     [
      "Sleight of Hand",
-     77,
+     79,
      4
     ],
     [
      "Opt",
-     75,
+     76,
      3.5
     ],
     [
      "Starting Town",
-     74,
+     75,
      3
     ],
     [
      "Burst Lightning",
-     53,
+     52,
      3.9
     ],
     [
      "Ancestral Anger",
-     49,
+     50,
      4
+    ],
+    [
+     "Callous Sell-Sword",
+     48,
+     3.7
     ],
     [
      "Pompous Battlemage",
@@ -5508,33 +5508,28 @@
      4
     ],
     [
-     "Callous Sell-Sword",
-     47,
-     3.7
-    ],
-    [
      "Pompous Battlemage // Improvised Act",
-     46,
+     47,
      4
     ],
     [
-     "Vibrant Outburst",
-     46,
+     "Full Bore",
+     47,
      2.4
     ],
     [
-     "Full Bore",
+     "Drake Hatcher",
      46,
-     2.4
+     2.2
     ]
    ],
-   "lists": 155,
+   "lists": 150,
    "conv": [
-    2.6,
-    3,
-    24
+    2.5,
+    2.9,
+    23
    ],
-   "prev": 2.4
+   "prev": 2.3
   },
   {
    "id": "standard-jeskai-artifacts",
@@ -5579,7 +5574,7 @@
     "3 Voice of Victory"
    ],
    "history": [
-    1.7,
+    1,
     2.2,
     1.3,
     0.2,
@@ -5683,12 +5678,6 @@
      0
     ],
     [
-     "Azorius Artifacts",
-     5,
-     5,
-     0
-    ],
-    [
      "Selesnya Landfall",
      4,
      2,
@@ -5699,6 +5688,12 @@
      2,
      1,
      2
+    ],
+    [
+     "Azorius Artifacts",
+     5,
+     5,
+     0
     ],
     [
      "Rakdos Lizards",
@@ -5904,14 +5899,14 @@
     1,
     8
    ],
-   "prev": 1.7
+   "prev": 1.8
   },
   {
    "id": "standard-selesnya-aggro",
    "name": "Selesnya Aggro",
    "share": 1.7,
    "tier": 2,
-   "count": 112,
+   "count": 110,
    "title": "MtGdAd2014 · Standard League (5-0)",
    "url": "https://www.mtgo.com/decklist/standard-league-2026-12-0611361#deck_MtGdAd2014",
    "main": [
@@ -5948,7 +5943,7 @@
     "2 Storm, Windrider"
    ],
    "history": [
-    1.3,
+    1.5,
     2.2,
     0,
     0.9,
@@ -5963,7 +5958,7 @@
    ],
    "field": [
     117,
-    98,
+    97,
     16
    ],
    "mu": [
@@ -6012,7 +6007,7 @@
     [
      "4c Control",
      7,
-     8,
+     7,
      2
     ],
     [
@@ -6052,15 +6047,15 @@
      0
     ],
     [
-     "Selesnya Landfall",
-     4,
-     4,
-     0
-    ],
-    [
      "Izzet Control",
      2,
      6,
+     0
+    ],
+    [
+     "Selesnya Landfall",
+     4,
+     4,
      0
     ],
     [
@@ -6094,7 +6089,7 @@
      0
     ]
    ],
-   "metaWr": 52.1,
+   "metaWr": 52.3,
    "core": [
     [
      "Forest",
@@ -6167,380 +6162,39 @@
     ],
     [
      "Starting Town",
-     73,
+     75,
      2.8
     ],
     [
      "Michelangelo, Weirdness to 11",
-     73,
+     75,
      3.9
     ],
     [
      "Gene Pollinator",
-     66,
+     67,
      3.9
     ],
     [
      "Leatherhead, Swamp Stalker",
      40,
-     2.6
+     2.5
     ]
    ],
-   "lists": 112,
+   "lists": 110,
    "conv": [
     2.2,
-    2.6,
+    2.7,
     21
    ],
    "prev": 1.7
-  },
-  {
-   "id": "standard-azorius-artifacts",
-   "name": "Azorius Artifacts",
-   "share": 1.5,
-   "tier": 2,
-   "count": 99,
-   "title": "MDSoccer35 · Standard League (5-0)",
-   "url": "https://www.mtgo.com/decklist/standard-league-2026-11-0611129#deck_MDSoccer35",
-   "main": [
-    "2 Candy Trail",
-    "4 Castle Doom",
-    "2 Clay-Fired Bricks",
-    "4 Cryogen Relic",
-    "2 Day of Judgment",
-    "3 Deserted Beach",
-    "4 Floodfarm Verge",
-    "4 Hallowed Fountain",
-    "1 Island",
-    "4 Perilous Snare",
-    "3 Petrified Hamlet",
-    "2 Pinnacle Starcage",
-    "4 Plains",
-    "4 Repurposing Bay",
-    "4 Seam Rip",
-    "4 Simulacrum Synthesizer",
-    "1 The Fire Crystal",
-    "3 The Mind Stone",
-    "4 United Battlefront",
-    "1 White Auracite"
-   ],
-   "side": [
-    "1 Braided Net",
-    "1 Pinnacle Starcage",
-    "2 Rest in Peace",
-    "4 Spell Pierce",
-    "3 Torpor Orb",
-    "4 Voice of Victory"
-   ],
-   "history": [
-    1.7,
-    2.2,
-    1.3,
-    4.5,
-    1.9,
-    1.7,
-    1.8,
-    2.6,
-    0.2,
-    0,
-    0.5,
-    0
-   ],
-   "field": [
-    208,
-    184,
-    24
-   ],
-   "mu": [
-    [
-     "Mono Green Landfall",
-     26,
-     16,
-     0
-    ],
-    [
-     "Dimir Midrange",
-     14,
-     18,
-     4
-    ],
-    [
-     "Jund Sacrifice",
-     18,
-     20,
-     2
-    ],
-    [
-     "Reanimator",
-     17,
-     22,
-     0
-    ],
-    [
-     "Lifegain",
-     17,
-     20,
-     4
-    ],
-    [
-     "Izzet Spellementals",
-     15,
-     9,
-     2
-    ],
-    [
-     "Azorius Control",
-     9,
-     10,
-     4
-    ],
-    [
-     "4c Control",
-     11,
-     6,
-     2
-    ],
-    [
-     "Azorius Momo",
-     3,
-     4,
-     0
-    ],
-    [
-     "Boros Dragons",
-     5,
-     10,
-     0
-    ],
-    [
-     "Boros Dwarves",
-     16,
-     4,
-     2
-    ],
-    [
-     "Izzet Aggro",
-     1,
-     7,
-     0
-    ],
-    [
-     "Jeskai Artifacts",
-     5,
-     5,
-     0
-    ],
-    [
-     "Rakdos Lizards",
-     5,
-     2,
-     0
-    ],
-    [
-     "Dimir Excruciator",
-     2,
-     1,
-     0
-    ],
-    [
-     "Golgari Midrange",
-     6,
-     3,
-     0
-    ],
-    [
-     "Mono Black Aggro",
-     2,
-     1,
-     2
-    ],
-    [
-     "Mono Red Aggro",
-     1,
-     0,
-     2
-    ],
-    [
-     "Jeskai Control",
-     2,
-     3,
-     0
-    ],
-    [
-     "Dimir Elementals",
-     3,
-     0,
-     0
-    ],
-    [
-     "Boros Aggro",
-     1,
-     4,
-     0
-    ],
-    [
-     "Gruul Delirium",
-     2,
-     1,
-     0
-    ],
-    [
-     "Jeskai Momo",
-     1,
-     2,
-     0
-    ],
-    [
-     "Grixis Looting",
-     2,
-     2,
-     0
-    ]
-   ],
-   "metaWr": 50.8,
-   "core": [
-    [
-     "Plains",
-     4
-    ],
-    [
-     "Simulacrum Synthesizer",
-     4
-    ],
-    [
-     "United Battlefront",
-     4
-    ],
-    [
-     "Floodfarm Verge",
-     4
-    ],
-    [
-     "Castle Doom",
-     4
-    ],
-    [
-     "Perilous Snare",
-     4
-    ],
-    [
-     "Hallowed Fountain",
-     4
-    ],
-    [
-     "Cryogen Relic",
-     3
-    ],
-    [
-     "Repurposing Bay",
-     3
-    ],
-    [
-     "Pinnacle Starcage",
-     3
-    ],
-    [
-     "The Mind Stone",
-     3
-    ],
-    [
-     "Island",
-     2
-    ],
-    [
-     "Clay-Fired Bricks",
-     2
-    ],
-    [
-     "Braided Net",
-     2
-    ],
-    [
-     "The Fire Crystal",
-     1
-    ]
-   ],
-   "flex": [
-    [
-     "White Auracite",
-     89,
-     1
-    ],
-    [
-     "Spring-Loaded Sawblades",
-     87,
-     1.9
-    ],
-    [
-     "Petrified Hamlet",
-     81,
-     1.8
-    ],
-    [
-     "The Irencrag",
-     79,
-     1.6
-    ],
-    [
-     "Meticulous Archive",
-     75,
-     1.4
-    ],
-    [
-     "Candy Trail",
-     74,
-     1.7
-    ],
-    [
-     "Seam Rip",
-     67,
-     1.5
-    ],
-    [
-     "Gleaming Bastion",
-     61,
-     1.3
-    ],
-    [
-     "Erode",
-     60,
-     1.1
-    ],
-    [
-     "Fomori Vault",
-     42,
-     1
-    ],
-    [
-     "Deserted Beach",
-     42,
-     1.5
-    ],
-    [
-     "Day of Judgment",
-     39,
-     1.2
-    ],
-    [
-     "Torpor Orb",
-     25,
-     1
-    ]
-   ],
-   "lists": 99,
-   "conv": [
-    1.4,
-    1.2,
-    10
-   ],
-   "prev": 1.5
   },
   {
    "id": "standard-selesnya-landfall",
    "name": "Selesnya Landfall",
    "share": 1.5,
    "tier": 2,
-   "count": 97,
+   "count": 96,
    "title": "Michael Hobbs · NRG Series: Magic $2.5k Standard Trial (7th Place)",
    "url": "https://melee.gg/Decklist/View/a5c30bee-59fe-478a-a8ba-b50a00cec12b",
    "main": [
@@ -6574,7 +6228,7 @@
     "1 Sapling Nursery"
    ],
    "history": [
-    0.4,
+    0,
     1.8,
     1.8,
     0.5,
@@ -6708,11 +6362,11 @@
      0
     ]
    ],
-   "metaWr": 46.9,
+   "metaWr": 47,
    "core": [
     [
      "Forest",
-     10
+     9
     ],
     [
      "Fabled Passage",
@@ -6759,22 +6413,22 @@
     ],
     [
      "Sazh's Chocobo",
-     82,
+     83,
      4
     ],
     [
      "Temple Garden",
-     79,
+     80,
      3.7
     ],
     [
      "Erode",
-     70,
+     71,
      3
     ],
     [
      "Esper Origins",
-     67,
+     68,
      3.5
     ],
     [
@@ -6784,27 +6438,32 @@
     ],
     [
      "Elven Passage",
-     49,
+     50,
      2.6
     ],
     [
      "Sapling Nursery",
-     36,
+     35,
      3.4
+    ],
+    [
+     "Practiced Offense",
+     25,
+     1.5
     ]
    ],
-   "lists": 97,
+   "lists": 96,
    "conv": [
-    1.9,
-    2.1,
+    2,
+    2.2,
     17
    ],
-   "prev": 1.4
+   "prev": 1.5
   },
   {
    "id": "standard-izzet-control",
    "name": "Izzet Control",
-   "share": 1.4,
+   "share": 1.5,
    "tier": 2,
    "count": 95,
    "title": "Boland · Standard League (5-0)",
@@ -7082,17 +6741,357 @@
    "lists": 95,
    "conv": [
     1.8,
-    1.7,
+    1.8,
     14
    ],
    "prev": 1.4
+  },
+  {
+   "id": "standard-azorius-artifacts",
+   "name": "Azorius Artifacts",
+   "share": 1.4,
+   "tier": 2,
+   "count": 94,
+   "title": "MDSoccer35 · Standard League (5-0)",
+   "url": "https://www.mtgo.com/decklist/standard-league-2026-11-0611129#deck_MDSoccer35",
+   "main": [
+    "2 Candy Trail",
+    "4 Castle Doom",
+    "2 Clay-Fired Bricks",
+    "4 Cryogen Relic",
+    "2 Day of Judgment",
+    "3 Deserted Beach",
+    "4 Floodfarm Verge",
+    "4 Hallowed Fountain",
+    "1 Island",
+    "4 Perilous Snare",
+    "3 Petrified Hamlet",
+    "2 Pinnacle Starcage",
+    "4 Plains",
+    "4 Repurposing Bay",
+    "4 Seam Rip",
+    "4 Simulacrum Synthesizer",
+    "1 The Fire Crystal",
+    "3 The Mind Stone",
+    "4 United Battlefront",
+    "1 White Auracite"
+   ],
+   "side": [
+    "1 Braided Net",
+    "1 Pinnacle Starcage",
+    "2 Rest in Peace",
+    "4 Spell Pierce",
+    "3 Torpor Orb",
+    "4 Voice of Victory"
+   ],
+   "history": [
+    2,
+    2.2,
+    1.3,
+    4.5,
+    1.9,
+    1.7,
+    1.8,
+    2.6,
+    0.2,
+    0,
+    0.5,
+    0
+   ],
+   "field": [
+    208,
+    183,
+    24
+   ],
+   "mu": [
+    [
+     "Mono Green Landfall",
+     26,
+     16,
+     0
+    ],
+    [
+     "Dimir Midrange",
+     14,
+     18,
+     4
+    ],
+    [
+     "Jund Sacrifice",
+     18,
+     20,
+     2
+    ],
+    [
+     "Reanimator",
+     17,
+     22,
+     0
+    ],
+    [
+     "Lifegain",
+     17,
+     20,
+     4
+    ],
+    [
+     "Izzet Spellementals",
+     15,
+     9,
+     2
+    ],
+    [
+     "Azorius Control",
+     9,
+     10,
+     4
+    ],
+    [
+     "4c Control",
+     11,
+     6,
+     2
+    ],
+    [
+     "Azorius Momo",
+     3,
+     4,
+     0
+    ],
+    [
+     "Boros Dragons",
+     5,
+     10,
+     0
+    ],
+    [
+     "Boros Dwarves",
+     16,
+     4,
+     2
+    ],
+    [
+     "Izzet Aggro",
+     1,
+     6,
+     0
+    ],
+    [
+     "Jeskai Artifacts",
+     5,
+     5,
+     0
+    ],
+    [
+     "Rakdos Lizards",
+     5,
+     2,
+     0
+    ],
+    [
+     "Dimir Excruciator",
+     2,
+     1,
+     0
+    ],
+    [
+     "Golgari Midrange",
+     6,
+     3,
+     0
+    ],
+    [
+     "Mono Black Aggro",
+     2,
+     1,
+     2
+    ],
+    [
+     "Mono Red Aggro",
+     1,
+     0,
+     2
+    ],
+    [
+     "Jeskai Control",
+     2,
+     3,
+     0
+    ],
+    [
+     "Dimir Elementals",
+     3,
+     0,
+     0
+    ],
+    [
+     "Boros Aggro",
+     1,
+     4,
+     0
+    ],
+    [
+     "Gruul Delirium",
+     2,
+     1,
+     0
+    ],
+    [
+     "Jeskai Momo",
+     1,
+     2,
+     0
+    ],
+    [
+     "Grixis Looting",
+     2,
+     2,
+     0
+    ]
+   ],
+   "metaWr": 50.8,
+   "core": [
+    [
+     "Plains",
+     5
+    ],
+    [
+     "Simulacrum Synthesizer",
+     4
+    ],
+    [
+     "United Battlefront",
+     4
+    ],
+    [
+     "Floodfarm Verge",
+     4
+    ],
+    [
+     "Castle Doom",
+     4
+    ],
+    [
+     "Perilous Snare",
+     4
+    ],
+    [
+     "Hallowed Fountain",
+     4
+    ],
+    [
+     "Cryogen Relic",
+     4
+    ],
+    [
+     "Repurposing Bay",
+     3
+    ],
+    [
+     "Pinnacle Starcage",
+     3
+    ],
+    [
+     "The Mind Stone",
+     3
+    ],
+    [
+     "Island",
+     2
+    ],
+    [
+     "Braided Net",
+     2
+    ],
+    [
+     "Clay-Fired Bricks",
+     2
+    ],
+    [
+     "The Fire Crystal",
+     1
+    ],
+    [
+     "White Auracite",
+     1
+    ]
+   ],
+   "flex": [
+    [
+     "Spring-Loaded Sawblades",
+     86,
+     1.9
+    ],
+    [
+     "Petrified Hamlet",
+     83,
+     1.8
+    ],
+    [
+     "The Irencrag",
+     78,
+     1.6
+    ],
+    [
+     "Candy Trail",
+     74,
+     1.6
+    ],
+    [
+     "Meticulous Archive",
+     73,
+     1.5
+    ],
+    [
+     "Seam Rip",
+     68,
+     1.5
+    ],
+    [
+     "Gleaming Bastion",
+     61,
+     1.3
+    ],
+    [
+     "Erode",
+     60,
+     1.1
+    ],
+    [
+     "Deserted Beach",
+     45,
+     1.5
+    ],
+    [
+     "Fomori Vault",
+     41,
+     1
+    ],
+    [
+     "Day of Judgment",
+     38,
+     1.2
+    ],
+    [
+     "Torpor Orb",
+     27,
+     1
+    ]
+   ],
+   "lists": 94,
+   "conv": [
+    1.4,
+    1.2,
+    9
+   ],
+   "prev": 1.5
   },
   {
    "id": "standard-rakdos-lizards",
    "name": "Rakdos Lizards",
    "share": 1.3,
    "tier": 2,
-   "count": 86,
+   "count": 83,
    "title": "Sodeq · Standard League (5-0)",
    "url": "https://www.mtgo.com/decklist/standard-league-2026-10-3111129#deck_Sodeq",
    "main": [
@@ -7138,8 +7137,8 @@
     0.3
    ],
    "field": [
-    167,
-    198,
+    164,
+    196,
     10
    ],
    "mu": [
@@ -7182,12 +7181,12 @@
     [
      "Azorius Control",
      9,
-     13,
+     12,
      2
     ],
     [
      "4c Control",
-     7,
+     6,
      8,
      0
     ],
@@ -7265,8 +7264,8 @@
     ],
     [
      "Mardu Discard",
-     4,
-     1,
+     3,
+     0,
      0
     ],
     [
@@ -7282,7 +7281,7 @@
      0
     ]
    ],
-   "metaWr": 45.8,
+   "metaWr": 45.6,
    "core": [
     [
      "Flamecache Gecko",
@@ -7350,45 +7349,45 @@
     ],
     [
      "Cavern of Souls",
-     70,
+     71,
      2.3
     ],
     [
      "Starting Town",
-     60,
-     2.8
+     61,
+     2.7
     ],
     [
      "Multiversal Passage",
-     56,
-     2.9
+     55,
+     3
     ],
     [
-     "Haunted Ridge",
-     43,
+     "Stinging Vitriol",
+     42,
      2.1
     ],
     [
      "Samut, Hazoret's Champion",
      41,
-     1.7
+     1.6
     ],
     [
-     "Stinging Vitriol",
+     "Haunted Ridge",
      41,
-     2.1
+     2
     ],
     [
      "Thought-Stalker Warlock",
-     34,
+     35,
      2
     ]
    ],
-   "lists": 86,
+   "lists": 83,
    "conv": [
     1.1,
-    1.1,
-    9
+    1,
+    8
    ],
    "prev": 1.3
   },
@@ -7397,7 +7396,7 @@
    "name": "Dimir Excruciator",
    "share": 1.2,
    "tier": 2,
-   "count": 80,
+   "count": 79,
    "title": "xTausteNorte · MONT RCQ Standard - 07/11 (4th Place)",
    "url": "https://melee.gg/Decklist/View/1e887543-483c-4321-980c-b4fb00dfe770",
    "main": [
@@ -7437,7 +7436,7 @@
     "1 Deadly Cover-Up"
    ],
    "history": [
-    1.7,
+    1.5,
     2.5,
     2.6,
     2.3,
@@ -7452,14 +7451,14 @@
    ],
    "field": [
     156,
-    197,
+    196,
     30
    ],
    "mu": [
     [
      "Mono Green Landfall",
      9,
-     31,
+     30,
      0
     ],
     [
@@ -7547,13 +7546,13 @@
      0
     ],
     [
-     "Azorius Artifacts",
+     "Izzet Control",
      1,
      2,
      0
     ],
     [
-     "Izzet Control",
+     "Azorius Artifacts",
      1,
      2,
      0
@@ -7595,7 +7594,7 @@
      0
     ]
    ],
-   "metaWr": 45.1,
+   "metaWr": 45.2,
    "core": [
     [
      "Swamp",
@@ -7644,16 +7643,17 @@
     [
      "Cavern of Souls",
      2
-    ],
-    [
-     "Undercity Sewers",
-     2
     ]
    ],
    "flex": [
     [
+     "Undercity Sewers",
+     90,
+     1.5
+    ],
+    [
      "Deadly Cover-Up",
-     88,
+     87,
      1.2
     ],
     [
@@ -7663,41 +7663,41 @@
     ],
     [
      "Uldaros Theorix",
-     78,
-     1.5
+     77,
+     1.6
     ],
     [
      "Seasoned Cryomancer",
-     76,
+     77,
      3.2
     ],
     [
      "Day of Black Sun",
-     73,
+     72,
      1.8
     ],
     [
      "Emeritus of Ideation // Ancestral Recall",
-     73,
+     72,
      1.8
     ],
     [
      "Strategic Betrayal",
-     69,
+     70,
      1
     ],
     [
      "Theorix Charm",
-     63,
+     62,
      2.3
     ],
     [
      "Stock Up",
-     38,
+     37,
      2.4
     ]
    ],
-   "lists": 80,
+   "lists": 79,
    "conv": [
     0.9,
     0.6,
@@ -7847,16 +7847,16 @@
      0
     ],
     [
-     "Selesnya Landfall",
-     8,
-     8,
-     0
-    ],
-    [
      "Izzet Control",
      6,
      4,
      2
+    ],
+    [
+     "Selesnya Landfall",
+     8,
+     8,
+     0
     ],
     [
      "Rakdos Discard",
@@ -8024,7 +8024,7 @@
     "1 Requiting Hex"
    ],
    "history": [
-    0.4,
+    0.5,
     0.4,
     2.6,
     0.5,
@@ -8268,7 +8268,7 @@
    "lists": 67,
    "conv": [
     0.8,
-    0.2,
+    0.3,
     2
    ],
    "prev": 1
@@ -8403,16 +8403,16 @@
      0
     ],
     [
-     "Azorius Artifacts",
-     1,
-     2,
-     2
-    ],
-    [
      "Izzet Control",
      2,
      2,
      0
+    ],
+    [
+     "Azorius Artifacts",
+     1,
+     2,
+     2
     ],
     [
      "Rakdos Lizards",
@@ -8542,7 +8542,7 @@
    "name": "Mono Red Aggro",
    "share": 0.9,
    "tier": 2,
-   "count": 60,
+   "count": 59,
    "title": "Mikebrav · Standard League (5-0)",
    "url": "https://www.mtgo.com/decklist/standard-league-2026-12-0311361#deck_Mikebrav",
    "main": [
@@ -8570,7 +8570,7 @@
     "4 Vengeful Tracker"
    ],
    "history": [
-    0.4,
+    0.5,
     0,
     0.9,
     0.6,
@@ -8662,7 +8662,7 @@
      2
     ]
    ],
-   "metaWr": 43.1,
+   "metaWr": 43.2,
    "core": [
     [
      "Mountain",
@@ -8686,22 +8686,22 @@
     ],
     [
      "Emberheart Challenger",
-     70,
+     69,
      3.6
     ],
     [
      "Soulstone Sanctuary",
-     70,
+     69,
      2.5
     ],
     [
      "Rockface Village",
      68,
-     2.8
+     2.9
     ],
     [
      "Lightning Strike",
-     48,
+     47,
      3.3
     ],
     [
@@ -8711,23 +8711,18 @@
     ],
     [
      "Quark's Bar",
-     40,
+     41,
      3.4
     ],
     [
-     "Stingcaster Mage",
-     38,
-     3.7
-    ],
-    [
      "Captain James T. Kirk",
-     38,
+     39,
      4
     ],
     [
-     "Tomik, Izzet Sparkmage",
+     "Stingcaster Mage",
      37,
-     2.1
+     3.7
     ],
     [
      "The Naked Time",
@@ -8735,17 +8730,22 @@
      4
     ],
     [
-     "Tersa Lightshatter",
-     35,
-     2.4
+     "Tomik, Izzet Sparkmage",
+     36,
+     2.1
     ],
     [
      "Stadium Headliner",
-     35,
+     36,
      4
+    ],
+    [
+     "Tersa Lightshatter",
+     34,
+     2.4
     ]
    ],
-   "lists": 60,
+   "lists": 59,
    "conv": [
     1,
     0.9,
@@ -8871,7 +8871,7 @@
      0
     ]
    ],
-   "metaWr": 51.4,
+   "metaWr": 51.5,
    "core": [
     [
      "Deceit",
@@ -8997,7 +8997,7 @@
    "lists": 53,
    "conv": [
     1,
-    1.2,
+    1.3,
     10
    ],
    "prev": 0.8
@@ -9052,7 +9052,7 @@
     "2 Voice of Victory"
    ],
    "history": [
-    0.9,
+    1,
     0.7,
     1.3,
     0.8,
@@ -9292,7 +9292,7 @@
    "name": "Mardu Discard",
    "share": 0.7,
    "tier": 2,
-   "count": 49,
+   "count": 47,
    "title": "ajifly · Standard League (5-0)",
    "url": "https://www.mtgo.com/decklist/standard-league-2026-12-0611361#deck_ajifly",
    "main": [
@@ -9338,15 +9338,15 @@
     0.5
    ],
    "field": [
-    70,
-    84,
+    66,
+    82,
     2
    ],
    "mu": [
     [
      "Mono Green Landfall",
      9,
-     8,
+     7,
      0
     ],
     [
@@ -9357,7 +9357,7 @@
     ],
     [
      "Jund Sacrifice",
-     4,
+     3,
      7,
      0
     ],
@@ -9387,13 +9387,13 @@
     ],
     [
      "4c Control",
-     4,
+     3,
      3,
      0
     ],
     [
      "Azorius Momo",
-     1,
+     0,
      5,
      0
     ],
@@ -9429,8 +9429,8 @@
     ],
     [
      "Rakdos Lizards",
-     1,
-     4,
+     0,
+     3,
      0
     ],
     [
@@ -9452,7 +9452,7 @@
      0
     ]
    ],
-   "metaWr": 46.9,
+   "metaWr": 46.5,
    "core": [
     [
      "Blood Crypt",
@@ -9506,70 +9506,70 @@
    "flex": [
     [
      "Concealed Courtyard",
-     86,
+     85,
      2.7
     ],
     [
      "Inspiring Vantage",
-     86,
+     85,
      2
     ],
     [
-     "Swamp",
-     84,
-     1.1
-    ],
-    [
      "Carnage, Crimson Chaos",
-     82,
+     83,
      1.6
     ],
     [
+     "Swamp",
+     83,
+     1.1
+    ],
+    [
      "Erode",
-     82,
+     81,
      2
     ],
     [
      "Inti, Seneschal of the Sun",
-     80,
+     79,
      1.3
     ],
     [
      "Requiting Hex",
-     80,
+     79,
      2
     ],
     [
      "Multiversal Passage",
-     67,
+     68,
      1.3
     ],
     [
      "Dark Matter Manipulator",
-     53,
+     55,
      4
     ],
     [
      "Tersa Lightshatter",
-     47,
+     45,
      1.8
     ],
     [
      "Blazemire Verge",
-     33,
+     34,
      2.3
     ],
     [
      "Casey Jones, Vigilante",
-     31,
-     1.1
+     28,
+     1.2
     ]
    ],
-   "lists": 49,
+   "lists": 47,
    "conv": [
     0.9,
-    0.9,
-    7
+    0.8,
+    6
    ],
    "prev": 0.7
   },
@@ -9578,7 +9578,7 @@
    "name": "Boros Aggro",
    "share": 0.6,
    "tier": 2,
-   "count": 40,
+   "count": 39,
    "title": "lucko4576 · Standard Challenge 16 (5th Place)",
    "url": "https://www.mtgo.com/decklist/standard-challenge-16-2026-12-0612860546#deck_lucko4576",
    "main": [
@@ -9609,7 +9609,7 @@
     "2 Sunspine Lynx"
    ],
    "history": [
-    0.9,
+    1,
     1.4,
     0.9,
     0.6,
@@ -9738,13 +9738,14 @@
     [
      "Inspiring Vantage",
      4
-    ],
-    [
-     "Sunbillow Verge",
-     4
     ]
    ],
    "flex": [
+    [
+     "Sunbillow Verge",
+     90,
+     3.8
+    ],
     [
      "Voice of Victory",
      85,
@@ -9752,71 +9753,66 @@
     ],
     [
      "Stadium Headliner",
-     83,
+     82,
      3.9
     ],
     [
      "Torch the Tower",
-     68,
+     67,
      3.4
     ],
     [
      "Warleader's Call",
-     65,
+     64,
      3.5
     ],
     [
      "Political Triumph",
-     63,
+     62,
      3.9
     ],
     [
      "Plains",
-     60,
+     62,
      2.1
     ],
     [
      "Multiversal Passage",
-     55,
+     56,
      3
     ],
     [
      "The Last Ronin's Technique",
-     55,
+     54,
      3.3
     ],
     [
      "Song of Totentanz",
-     53,
+     51,
      3.6
     ],
     [
      "Dalkovan Encampment",
-     53,
+     51,
      2.3
     ],
     [
      "Frontline Rush",
-     50,
+     49,
      3.6
     ],
     [
      "Belladonna Took",
-     48,
+     46,
      3.7
     ],
     [
      "Fountainport",
-     43,
+     44,
      1.8
-    ],
-    [
-     "Hop to It",
-     28,
-     1.7
     ]
    ],
-   "lists": 40,
+   "lists": 39,
    "conv": [
     0.7,
     0.4,
@@ -10025,18 +10021,18 @@
    ],
    "lists": 37,
    "conv": [
-    0.6,
+    0.7,
     0.6,
     5
    ],
-   "prev": 0.5
+   "prev": 0.6
   },
   {
    "id": "standard-temur-omniscience",
    "name": "Temur Omniscience",
    "share": 0.5,
    "tier": 2,
-   "count": 33,
+   "count": 32,
    "title": "Mindartis · Standard Challenge 16 (2nd Place)",
    "url": "https://www.mtgo.com/decklist/standard-challenge-16-2026-12-0312860508#deck_Mindartis",
    "main": [
@@ -10079,7 +10075,7 @@
     "4 Voice of Victory"
    ],
    "history": [
-    0.4,
+    0.5,
     0,
     0,
     0.3,
@@ -10093,8 +10089,8 @@
     1.6
    ],
    "field": [
-    62,
-    53,
+    60,
+    52,
     6
    ],
    "mu": [
@@ -10125,7 +10121,7 @@
     [
      "Lifegain",
      1,
-     4,
+     3,
      0
     ],
     [
@@ -10154,7 +10150,7 @@
     ],
     [
      "Boros Dragons",
-     2,
+     1,
      3,
      0
     ],
@@ -10183,7 +10179,7 @@
      0
     ]
    ],
-   "metaWr": 51.5,
+   "metaWr": 53.3,
    "core": [
     [
      "Kona, Rescue Beastie",
@@ -10229,76 +10225,76 @@
    "flex": [
     [
      "Kavaron, Memorial World",
-     82,
+     81,
      3.8
     ],
     [
      "Multiversal Passage",
-     79,
-     2.8
+     78,
+     2.9
     ],
     [
      "Steam Vents",
-     79,
+     78,
      2.5
     ],
     [
      "Formidable Speaker",
-     76,
+     75,
      3.7
     ],
     [
      "Breeding Pool",
-     73,
+     72,
      1.9
     ],
     [
      "Ill-Timed Explosion",
-     73,
+     72,
      1.7
     ],
     [
      "Ashling, Rekindled",
-     64,
+     63,
      3.8
     ],
     [
      "Stomping Ground",
-     61,
+     59,
      1.1
     ],
     [
-     "Dreamroot Cascade",
-     52,
-     1.7
-    ],
-    [
-     "Mountain",
-     52,
-     1
-    ],
-    [
      "Spell Pierce",
-     52,
+     53,
      1.4
     ],
     [
-     "Forest",
-     48,
+     "Mountain",
+     50,
      1
     ],
     [
-     "Prismari Charm",
-     39,
-     2.7
+     "Forest",
+     50,
+     1
+    ],
+    [
+     "Dreamroot Cascade",
+     50,
+     1.6
     ],
     [
      "Stormcarved Coast",
-     39,
+     41,
      1.3
+    ],
+    [
+     "Prismari Charm",
+     38,
+     2.7
     ]
    ],
-   "lists": 33,
+   "lists": 32,
    "conv": [
     0.6,
     0.6,
@@ -10530,7 +10526,7 @@
    ],
    "lists": 27,
    "conv": [
-    0.4,
+    0.5,
     0.5,
     4
    ],
@@ -10938,7 +10934,7 @@
    "name": "Bant Airbending Combo",
    "share": 0.3,
    "tier": 2,
-   "count": 18,
+   "count": 17,
    "title": "Tijler deJong · Standard RCQ @ Unbound Games (4th Place)",
    "url": "https://melee.gg/Decklist/View/06a209d8-fb2b-4a04-bdb8-b50a0060206a",
    "main": [
@@ -10973,7 +10969,7 @@
     "1 Jennifer Walters"
    ],
    "history": [
-    0.9,
+    0.5,
     0,
     0.9,
     0.2,
@@ -10987,7 +10983,7 @@
     0.3
    ],
    "field": [
-    49,
+    48,
     42,
     6
    ],
@@ -11097,442 +11093,80 @@
    "flex": [
     [
      "Forest",
-     89,
+     88,
      1.1
     ],
     [
      "Temple Garden",
-     83,
-     3.9
-    ],
-    [
-     "Llanowar Elves",
-     83,
+     82,
      3.9
     ],
     [
      "Hallowed Fountain",
-     83,
+     82,
      3.6
     ],
     [
-     "Aang, at the Crossroads",
-     83,
-     2.6
-    ],
-    [
-     "Breeding Pool",
-     83,
-     4
-    ],
-    [
-     "Bramble Familiar",
-     83,
-     3.7
-    ],
-    [
-     "Hushwood Verge",
-     83,
-     3.2
-    ],
-    [
-     "Great Divide Guide",
-     78,
-     2.9
-    ],
-    [
-     "Cavern of Souls",
-     78,
-     2.6
-    ],
-    [
-     "Starting Town",
-     72,
-     3.7
-    ],
-    [
-     "Floodfarm Verge",
-     72,
-     2.1
-    ],
-    [
-     "Airbender Ascension",
-     56,
-     1.8
-    ],
-    [
-     "Way of the Paradox",
-     39,
-     1.9
-    ]
-   ],
-   "lists": 18,
-   "conv": [
-    0.3,
-    0.5,
-    4
-   ],
-   "prev": 0.3
-  },
-  {
-   "id": "standard-simic-landfall",
-   "name": "Simic Landfall",
-   "share": 0.3,
-   "tier": 2,
-   "count": 17,
-   "title": "temur4life · Standard League (5-0)",
-   "url": "https://www.mtgo.com/decklist/standard-league-2026-10-2311129#deck_temur4life",
-   "main": [
-    "4 Avatar of Burgeoning Echoes",
-    "2 Ba Sing Se",
-    "1 Botanical Sanctum",
-    "4 Breeding Pool",
-    "1 Defend the Rider",
-    "4 Earthbender Ascension",
-    "1 Elven Passage",
-    "3 Escape Tunnel",
-    "3 Esper Origins",
-    "4 Fabled Passage",
-    "10 Forest",
-    "1 Hard-Hitting Question",
-    "4 Icetill Explorer",
-    "1 Island",
-    "4 Llanowar Elves",
-    "1 Lumbering Worldwagon",
-    "3 Mightform Harmonizer",
-    "3 Mossborn Hydra",
-    "4 Sazh's Chocobo",
-    "2 Shared Roots"
-   ],
-   "side": [
-    "2 Disdainful Stroke",
-    "2 Ghost Vacuum",
-    "2 Karn, Argent Defender",
-    "4 Meltstrider's Resolve",
-    "2 Origin of Metalbending",
-    "1 Sapling Nursery",
-    "2 Surrak, Elusive Hunter"
-   ],
-   "history": [
-    0,
-    0,
-    0.4,
-    1.9,
-    0.6,
-    0.2,
-    0.3,
-    0,
-    0,
-    0.3,
-    0,
-    0
-   ],
-   "field": [
-    16,
-    31,
-    2
-   ],
-   "mu": [
-    [
-     "Mono Green Landfall",
-     1,
-     3,
-     0
-    ],
-    [
-     "Dimir Midrange",
-     1,
-     1,
-     2
-    ],
-    [
-     "Jund Sacrifice",
-     1,
-     4,
-     0
-    ],
-    [
-     "Lifegain",
-     2,
-     1,
-     0
-    ],
-    [
-     "Izzet Spellementals",
-     0,
-     3,
-     0
-    ],
-    [
-     "Azorius Control",
-     2,
-     3,
-     0
-    ],
-    [
-     "4c Control",
-     1,
-     2,
-     0
-    ]
-   ],
-   "metaWr": null,
-   "core": [
-    [
-     "Forest",
-     10
-    ],
-    [
-     "Avatar of Burgeoning Echoes",
-     4
-    ],
-    [
-     "Breeding Pool",
-     4
-    ],
-    [
-     "Earthbender Ascension",
-     4
-    ],
-    [
-     "Fabled Passage",
-     4
-    ],
-    [
-     "Icetill Explorer",
-     4
-    ],
-    [
      "Llanowar Elves",
-     4
+     82,
+     3.9
     ],
     [
-     "Sazh's Chocobo",
-     4
+     "Aang, at the Crossroads",
+     82,
+     2.6
     ],
     [
-     "Mightform Harmonizer",
-     4
-    ],
-    [
-     "Escape Tunnel",
-     3
-    ],
-    [
-     "Sapling Nursery",
-     2
-    ],
-    [
-     "Ba Sing Se",
-     2
-    ],
-    [
-     "Island",
-     1
-    ]
-   ],
-   "flex": [
-    [
-     "Mossborn Hydra",
-     88,
-     3.5
-    ],
-    [
-     "Shared Roots",
-     71,
-     2.5
-    ],
-    [
-     "Elven Passage",
-     65,
-     1.2
-    ],
-    [
-     "Botanical Sanctum",
-     65,
-     1.5
-    ],
-    [
-     "Meltstrider's Resolve",
-     59,
-     1.7
-    ],
-    [
-     "Keen-Eyed Curator",
-     35,
-     1.7
-    ],
-    [
-     "Esper Origins",
-     29,
-     3.4
-    ]
-   ],
-   "lists": 17,
-   "conv": [
-    0.2,
-    0,
-    0
-   ],
-   "prev": 0.3
-  },
-  {
-   "id": "standard-gruul-aggro",
-   "name": "Gruul Aggro",
-   "share": 0.3,
-   "tier": 2,
-   "count": 17,
-   "title": "bugzbugs · Standard Challenge 32 (3rd Place)",
-   "url": "https://www.mtgo.com/decklist/standard-challenge-32-2026-12-0412860523#deck_bugzbugs",
-   "main": [
-    "4 Ancestral Anger",
-    "3 Blossoming Defense",
-    "4 Callous Sell-Sword",
-    "4 Emberheart Challenger",
-    "3 Full Bore",
-    "4 Hired Claw",
-    "4 Leyline of Resonance",
-    "3 Might of the Meek",
-    "7 Mountain",
-    "4 Slickshot Show-Off",
-    "4 Stadium Headliner",
-    "4 Starting Town",
-    "4 Stomping Ground",
-    "4 Thornspire Verge",
-    "4 Turn Inside Out"
-   ],
-   "side": [
-    "1 Blossoming Defense",
-    "2 Burst Lightning",
-    "2 Dreadmaw's Ire",
-    "1 Karn, Argent Defender",
-    "1 Multiversal Passage",
-    "4 Questing Druid",
-    "2 Surrak, Elusive Hunter",
-    "2 Test of Courage"
-   ],
-   "history": [
-    0,
-    0,
-    0.4,
-    0.3,
-    0.2,
-    0,
-    0.2,
-    0,
-    0,
-    0.3,
-    0.5,
-    1.6
-   ],
-   "field": [
-    15,
-    17,
-    0
-   ],
-   "mu": [
-    [
-     "Izzet Spellementals",
-     3,
-     3,
-     0
-    ],
-    [
-     "Azorius Control",
-     2,
-     1,
-     0
-    ]
-   ],
-   "metaWr": null,
-   "core": [
-    [
-     "Mountain",
-     7
-    ],
-    [
-     "Leyline of Resonance",
-     4
-    ],
-    [
-     "Slickshot Show-Off",
-     4
-    ],
-    [
-     "Stomping Ground",
-     4
-    ],
-    [
-     "Thornspire Verge",
-     4
-    ],
-    [
-     "Callous Sell-Sword",
-     4
-    ]
-   ],
-   "flex": [
-    [
-     "Ancestral Anger",
-     88,
-     4
-    ],
-    [
-     "Turn Inside Out",
-     88,
-     4
-    ],
-    [
-     "Emberheart Challenger",
+     "Breeding Pool",
      82,
      4
     ],
     [
-     "Blossoming Defense",
-     71,
-     3.1
+     "Bramble Familiar",
+     82,
+     3.7
     ],
     [
-     "Stadium Headliner",
+     "Hushwood Verge",
+     82,
+     3.2
+    ],
+    [
+     "Great Divide Guide",
+     76,
+     2.8
+    ],
+    [
+     "Cavern of Souls",
+     76,
+     2.7
+    ],
+    [
+     "Floodfarm Verge",
      71,
-     3.8
+     2.1
     ],
     [
      "Starting Town",
      71,
-     3.7
+     3.8
     ],
     [
-     "Might of the Meek",
-     71,
-     3.3
-    ],
-    [
-     "Hired Claw",
-     59,
-     4
-    ],
-    [
-     "Full Bore",
+     "Airbender Ascension",
      53,
-     2.9
+     1.8
     ],
     [
-     "Forest",
-     29,
-     2.8
-    ],
-    [
-     "Multiversal Passage",
-     29,
-     3
+     "Way of the Paradox",
+     41,
+     1.9
     ]
    ],
    "lists": 17,
    "conv": [
+    0.3,
     0.4,
-    0.2,
-    2
+    3
    ],
    "prev": 0.3
   },
@@ -11888,7 +11522,374 @@
    "lists": 17,
    "conv": [
     0.4,
+    0.3,
+    2
+   ],
+   "prev": 0.3
+  },
+  {
+   "id": "standard-simic-landfall",
+   "name": "Simic Landfall",
+   "share": 0.2,
+   "tier": 3,
+   "count": 16,
+   "title": "temur4life · Standard League (5-0)",
+   "url": "https://www.mtgo.com/decklist/standard-league-2026-10-2311129#deck_temur4life",
+   "main": [
+    "4 Avatar of Burgeoning Echoes",
+    "2 Ba Sing Se",
+    "1 Botanical Sanctum",
+    "4 Breeding Pool",
+    "1 Defend the Rider",
+    "4 Earthbender Ascension",
+    "1 Elven Passage",
+    "3 Escape Tunnel",
+    "3 Esper Origins",
+    "4 Fabled Passage",
+    "10 Forest",
+    "1 Hard-Hitting Question",
+    "4 Icetill Explorer",
+    "1 Island",
+    "4 Llanowar Elves",
+    "1 Lumbering Worldwagon",
+    "3 Mightform Harmonizer",
+    "3 Mossborn Hydra",
+    "4 Sazh's Chocobo",
+    "2 Shared Roots"
+   ],
+   "side": [
+    "2 Disdainful Stroke",
+    "2 Ghost Vacuum",
+    "2 Karn, Argent Defender",
+    "4 Meltstrider's Resolve",
+    "2 Origin of Metalbending",
+    "1 Sapling Nursery",
+    "2 Surrak, Elusive Hunter"
+   ],
+   "history": [
+    0,
+    0,
+    0.4,
+    1.9,
+    0.6,
     0.2,
+    0.3,
+    0,
+    0,
+    0.3,
+    0,
+    0
+   ],
+   "field": [
+    15,
+    30,
+    2
+   ],
+   "mu": [
+    [
+     "Mono Green Landfall",
+     1,
+     3,
+     0
+    ],
+    [
+     "Dimir Midrange",
+     1,
+     1,
+     2
+    ],
+    [
+     "Jund Sacrifice",
+     1,
+     4,
+     0
+    ],
+    [
+     "Lifegain",
+     2,
+     1,
+     0
+    ],
+    [
+     "Izzet Spellementals",
+     0,
+     3,
+     0
+    ],
+    [
+     "Azorius Control",
+     2,
+     3,
+     0
+    ],
+    [
+     "4c Control",
+     1,
+     2,
+     0
+    ]
+   ],
+   "metaWr": null,
+   "core": [
+    [
+     "Forest",
+     10
+    ],
+    [
+     "Avatar of Burgeoning Echoes",
+     4
+    ],
+    [
+     "Breeding Pool",
+     4
+    ],
+    [
+     "Earthbender Ascension",
+     4
+    ],
+    [
+     "Fabled Passage",
+     4
+    ],
+    [
+     "Icetill Explorer",
+     4
+    ],
+    [
+     "Llanowar Elves",
+     4
+    ],
+    [
+     "Sazh's Chocobo",
+     4
+    ],
+    [
+     "Mightform Harmonizer",
+     4
+    ],
+    [
+     "Escape Tunnel",
+     3
+    ],
+    [
+     "Sapling Nursery",
+     2
+    ],
+    [
+     "Ba Sing Se",
+     2
+    ],
+    [
+     "Island",
+     1
+    ]
+   ],
+   "flex": [
+    [
+     "Mossborn Hydra",
+     88,
+     3.5
+    ],
+    [
+     "Shared Roots",
+     69,
+     2.5
+    ],
+    [
+     "Elven Passage",
+     69,
+     1.2
+    ],
+    [
+     "Botanical Sanctum",
+     69,
+     1.5
+    ],
+    [
+     "Meltstrider's Resolve",
+     63,
+     1.7
+    ],
+    [
+     "Keen-Eyed Curator",
+     31,
+     1.6
+    ],
+    [
+     "Esper Origins",
+     31,
+     3.4
+    ]
+   ],
+   "lists": 16,
+   "conv": [
+    0.2,
+    0,
+    0
+   ],
+   "prev": 0.3
+  },
+  {
+   "id": "standard-gruul-aggro",
+   "name": "Gruul Aggro",
+   "share": 0.2,
+   "tier": 3,
+   "count": 16,
+   "title": "bugzbugs · Standard Challenge 32 (3rd Place)",
+   "url": "https://www.mtgo.com/decklist/standard-challenge-32-2026-12-0412860523#deck_bugzbugs",
+   "main": [
+    "4 Ancestral Anger",
+    "3 Blossoming Defense",
+    "4 Callous Sell-Sword",
+    "4 Emberheart Challenger",
+    "3 Full Bore",
+    "4 Hired Claw",
+    "4 Leyline of Resonance",
+    "3 Might of the Meek",
+    "7 Mountain",
+    "4 Slickshot Show-Off",
+    "4 Stadium Headliner",
+    "4 Starting Town",
+    "4 Stomping Ground",
+    "4 Thornspire Verge",
+    "4 Turn Inside Out"
+   ],
+   "side": [
+    "1 Blossoming Defense",
+    "2 Burst Lightning",
+    "2 Dreadmaw's Ire",
+    "1 Karn, Argent Defender",
+    "1 Multiversal Passage",
+    "4 Questing Druid",
+    "2 Surrak, Elusive Hunter",
+    "2 Test of Courage"
+   ],
+   "history": [
+    0,
+    0,
+    0.4,
+    0.3,
+    0.2,
+    0,
+    0.2,
+    0,
+    0,
+    0.3,
+    0.5,
+    1.6
+   ],
+   "field": [
+    15,
+    16,
+    0
+   ],
+   "mu": [
+    [
+     "Izzet Spellementals",
+     3,
+     3,
+     0
+    ],
+    [
+     "Azorius Control",
+     2,
+     1,
+     0
+    ]
+   ],
+   "metaWr": null,
+   "core": [
+    [
+     "Mountain",
+     7
+    ],
+    [
+     "Leyline of Resonance",
+     4
+    ],
+    [
+     "Slickshot Show-Off",
+     4
+    ],
+    [
+     "Stomping Ground",
+     4
+    ],
+    [
+     "Thornspire Verge",
+     4
+    ],
+    [
+     "Callous Sell-Sword",
+     4
+    ]
+   ],
+   "flex": [
+    [
+     "Ancestral Anger",
+     88,
+     4
+    ],
+    [
+     "Turn Inside Out",
+     88,
+     4
+    ],
+    [
+     "Emberheart Challenger",
+     81,
+     4
+    ],
+    [
+     "Might of the Meek",
+     75,
+     3.3
+    ],
+    [
+     "Blossoming Defense",
+     69,
+     3.1
+    ],
+    [
+     "Stadium Headliner",
+     69,
+     3.9
+    ],
+    [
+     "Starting Town",
+     69,
+     3.8
+    ],
+    [
+     "Hired Claw",
+     56,
+     4
+    ],
+    [
+     "Full Bore",
+     56,
+     2.9
+    ],
+    [
+     "Forest",
+     25,
+     3
+    ],
+    [
+     "Multiversal Passage",
+     25,
+     3.3
+    ],
+    [
+     "Pompous Battlemage // Improvised Act",
+     25,
+     4
+    ]
+   ],
+   "lists": 16,
+   "conv": [
+    0.4,
+    0.3,
     2
    ],
    "prev": 0.3
@@ -11944,7 +11945,7 @@
     "1 Vicious Rivalry"
    ],
    "history": [
-    0.9,
+    1,
     0.4,
     0,
     0.5,
@@ -12169,7 +12170,7 @@
     "1 Warg Tactics"
    ],
    "history": [
-    0.4,
+    0.5,
     0,
     0,
     0.2,
@@ -12424,7 +12425,7 @@
     "2 Clarion Conqueror"
    ],
    "history": [
-    0.9,
+    1,
     0.7,
     0,
     0.2,
@@ -12516,7 +12517,7 @@
      0
     ]
    ],
-   "metaWr": 44.9,
+   "metaWr": 45,
    "core": [
     [
      "Floodfarm Verge",
@@ -13274,7 +13275,7 @@
    "lists": 11,
    "conv": [
     0.2,
-    0.2,
+    0.3,
     2
    ],
    "prev": 0.2
@@ -13474,7 +13475,7 @@
     0.1,
     1
    ],
-   "prev": 0.1
+   "prev": 0.2
   },
   {
    "id": "standard-boros-control",
@@ -13693,7 +13694,7 @@
     0,
     0
    ],
-   "prev": 0.1
+   "prev": 0.2
   },
   {
    "id": "standard-gruul-delirium",
@@ -13914,7 +13915,7 @@
     ]
    ],
    "lists": 10,
-   "prev": 0.1
+   "prev": 0.2
   },
   {
    "id": "standard-rakdos-aggro",
@@ -13950,7 +13951,7 @@
     "3 Pyroclasm"
    ],
    "history": [
-    0.4,
+    0.5,
     0,
     0,
     0.2,
@@ -14257,7 +14258,7 @@
     0,
     0
    ],
-   "prev": 0.1
+   "prev": 0.2
   },
   {
    "id": "standard-grixis-looting",
@@ -14372,7 +14373,7 @@
      0
     ]
    ],
-   "metaWr": 49.1,
+   "metaWr": 49.2,
    "core": [
     [
      "Ajani Unrelenting",
