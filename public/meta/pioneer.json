@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10",
- "prevDate": "2026-12-09",
+ "updated": "2026-12-11",
+ "prevDate": "2026-12-10",
  "source": "MTGODecklistCache",
  "period": "ultimi 2 mesi",
  "sourceNote": "tornei MTGO, melee.gg e CardsRealm",
- "decksAnalyzed": 1654,
+ "decksAnalyzed": 1626,
  "unknownPct": 3,
  "rogue": [
   {
@@ -331,12 +331,12 @@
    ]
   },
   {
-   "id": "pioneer-rogue-gruul-molt-tender",
-   "name": "Gruul Molt Tender",
+   "id": "pioneer-rogue-gruul-earthbender-ascension",
+   "name": "Gruul Earthbender Ascension",
    "rogue": true,
    "results": 1,
    "best": "8th Place",
-   "signature": "Earthbender Ascension",
+   "signature": "Mightform Harmonizer",
    "share": 0.1,
    "title": "Kazuaki WATANABE · 【MTG】パイオニア最強同族決定戦「OshiType!! on Arena」 (8th Place)",
    "url": "https://melee.gg/Decklist/View/5996f749-ed96-4535-aca8-b517009a79f8",
@@ -396,7 +396,7 @@
     17.6,
     5.6,
     [
-     4.7,
+     2.9,
      6.9,
      0,
      0.8,
@@ -415,7 +415,7 @@
     12.3,
     1.4,
     [
-     0.9,
+     0,
      0,
      0,
      0,
@@ -434,7 +434,7 @@
     15.9,
     5.3,
     [
-     4.7,
+     2.9,
      3.9,
      0,
      0.8,
@@ -453,7 +453,7 @@
     15.9,
     5.3,
     [
-     1.9,
+     0,
      2.9,
      0,
      0,
@@ -472,7 +472,7 @@
     15.7,
     5.3,
     [
-     1.9,
+     0,
      2.9,
      0,
      0,
@@ -491,7 +491,7 @@
     15.7,
     5.3,
     [
-     1.9,
+     0,
      2.9,
      0,
      0,
@@ -510,7 +510,7 @@
     15.7,
     5.3,
     [
-     1.9,
+     0,
      2.9,
      0,
      0,
@@ -529,7 +529,7 @@
     15.7,
     5.3,
     [
-     1.9,
+     0,
      2.9,
      0,
      0,
@@ -548,7 +548,7 @@
     15.7,
     5.5,
     [
-     1.9,
+     0,
      2.9,
      1.7,
      0.8,
@@ -567,7 +567,7 @@
     15.7,
     5.8,
     [
-     1.9,
+     0,
      2.9,
      1.7,
      0,
@@ -588,7 +588,7 @@
     11.3,
     25,
     [
-     21.7,
+     22.9,
      10.8,
      13.6,
      18.2,
@@ -607,7 +607,7 @@
     4,
     12.7,
     [
-     11.3,
+     8.6,
      18.6,
      15.3,
      6.8,
@@ -626,7 +626,7 @@
     6.7,
     13.9,
     [
-     16,
+     14.3,
      24.5,
      32.2,
      14.4,
@@ -645,7 +645,7 @@
     4.8,
     12,
     [
-     11.3,
+     10,
      10.8,
      13.6,
      10.6,
@@ -664,7 +664,7 @@
     5,
     12,
     [
-     16,
+     14.3,
      24.5,
      28.8,
      15.2,
@@ -683,7 +683,7 @@
     4.2,
     11.1,
     [
-     15.1,
+     14.3,
      24.5,
      30.5,
      14.4,
@@ -702,7 +702,7 @@
     3.1,
     8.7,
     [
-     3.8,
+     2.9,
      6.9,
      5.1,
      4.5,
@@ -740,7 +740,7 @@
     8.4,
     13.8,
     [
-     12.3,
+     11.4,
      5.9,
      9.3,
      11.4,
@@ -759,7 +759,7 @@
     4,
     9.1,
     [
-     9.4,
+     8.6,
      21.6,
      17.8,
      6.8,
@@ -882,9 +882,9 @@
   {
    "id": "pioneer-golgari-midrange",
    "name": "Golgari Midrange",
-   "share": 12.2,
+   "share": 11.9,
    "tier": 1,
-   "count": 202,
+   "count": 194,
    "title": "LucasG1ggs · Pioneer Challenge 16 (4th Place)",
    "url": "https://www.mtgo.com/decklist/pioneer-challenge-16-2026-12-0612860544#deck_LucasG1ggs",
    "main": [
@@ -919,7 +919,7 @@
     "1 Tear Asunder"
    ],
    "history": [
-    12.3,
+    11.4,
     5.9,
     11,
     15.2,
@@ -934,10 +934,16 @@
    ],
    "field": [
     61,
-    59,
+    57,
     2
    ],
    "mu": [
+    [
+     "Temur Lessons",
+     5,
+     8,
+     0
+    ],
     [
      "Mono Green Devotion",
      5,
@@ -945,9 +951,9 @@
      0
     ],
     [
-     "Temur Lessons",
+     "Izzet Prowess",
      5,
-     8,
+     1,
      0
     ],
     [
@@ -957,20 +963,8 @@
      0
     ],
     [
-     "Izzet Prowess",
-     5,
-     2,
-     0
-    ],
-    [
      "Izzet Cauldron",
      7,
-     3,
-     0
-    ],
-    [
-     "Izzet Creativity",
-     4,
      3,
      0
     ],
@@ -978,6 +972,12 @@
      "Jund Sacrifice",
      6,
      5,
+     0
+    ],
+    [
+     "Izzet Creativity",
+     4,
+     3,
      0
     ],
     [
@@ -1017,7 +1017,7 @@
      0
     ]
    ],
-   "metaWr": 52.3,
+   "metaWr": 52.8,
    "core": [
     [
      "Overgrown Tomb",
@@ -1028,15 +1028,15 @@
      4
     ],
     [
+     "Blooming Marsh",
+     4
+    ],
+    [
      "Fatal Push",
      4
     ],
     [
      "Thoughtseize",
-     4
-    ],
-    [
-     "Blooming Marsh",
      4
     ],
     [
@@ -1061,6 +1061,10 @@
     ],
     [
      "Swamp",
+     2
+    ],
+    [
+     "Culling Ritual",
      2
     ],
     [
@@ -1094,36 +1098,36 @@
    ],
    "flex": [
     [
-     "Culling Ritual",
-     90,
-     2
-    ],
-    [
      "Graveyard Trespasser",
-     87,
+     89,
      3.9
     ],
     [
      "Badgermole Cub",
-     79,
+     80,
      4
     ],
     [
      "Duress",
-     67,
+     68,
      1.2
     ],
     [
      "Tear Asunder",
-     29,
+     28,
      1
+    ],
+    [
+     "Salt Vampire",
+     26,
+     3.2
     ]
    ],
-   "lists": 202,
+   "lists": 194,
    "conv": [
-    13.9,
-    14.5,
-    53
+    13.5,
+    14.3,
+    51
    ],
    "prev": 12.2
   },
@@ -1132,7 +1136,7 @@
    "name": "Mono Red Aggro",
    "share": 6.3,
    "tier": 1,
-   "count": 104,
+   "count": 102,
    "title": "tim96 · Pioneer League (5-0)",
    "url": "https://www.mtgo.com/decklist/pioneer-league-2026-11-2911353#deck_tim96",
    "main": [
@@ -1165,7 +1169,7 @@
     "3 Sunspine Lynx"
    ],
    "history": [
-    7.5,
+    7.1,
     16.7,
     11.9,
     5.3,
@@ -1201,7 +1205,7 @@
    "core": [
     [
      "Mountain",
-     13
+     14
     ],
     [
      "Kumano Faces Kakkazan",
@@ -1238,255 +1242,53 @@
    ],
    "flex": [
     [
-     "Emberheart Challenger",
-     88,
-     4
-    ],
-    [
      "Screaming Nemesis",
      88,
      4
     ],
     [
-     "Monstrous Rage",
+     "Emberheart Challenger",
      87,
+     4
+    ],
+    [
+     "Monstrous Rage",
+     86,
      3.8
     ],
     [
      "Sunspine Lynx",
      77,
-     3.2
+     3.3
     ],
     [
      "Mutavault",
-     69,
+     70,
      3.8
     ],
     [
      "Rockface Village",
-     68,
+     69,
      1.2
     ],
     [
      "The Legend of Roku",
-     52,
+     53,
      1.3
     ]
    ],
-   "lists": 104,
+   "lists": 102,
    "conv": [
     4.1,
-    3.3,
+    3.4,
     12
    ],
    "prev": 6.3
   },
   {
-   "id": "pioneer-mono-green-devotion",
-   "name": "Mono Green Devotion",
-   "share": 5.2,
-   "tier": 1,
-   "count": 86,
-   "title": "HouseOfManaMTG · Pioneer Challenge 16 (3rd Place)",
-   "url": "https://www.mtgo.com/decklist/pioneer-challenge-16-2026-11-2912859884#deck_HouseOfManaMTG",
-   "main": [
-    "4 Badgermole Cub",
-    "2 Boseiju, Who Endures",
-    "4 Cavalier of Thorns",
-    "4 Elvish Mystic",
-    "13 Forest",
-    "2 Garruk, Curse Breaker",
-    "3 Invasion of Ixalan",
-    "4 Kiora, Behemoth Beckoner",
-    "2 Lair of the Hydra",
-    "4 Llanowar Elves",
-    "4 Nykthos, Shrine to Nyx",
-    "2 Oath of Nissa",
-    "4 Old-Growth Troll",
-    "2 Outcaster Trailblazer",
-    "4 Storm the Festival",
-    "2 Ulvenwald Oddity"
-   ],
-   "side": [
-    "1 Arasta of the Endless Web",
-    "1 Cityscape Leveler",
-    "1 Emrakul, the Promised End",
-    "1 Kraul Harpooner",
-    "2 Scrapshooter",
-    "2 Setessan Petitioner",
-    "3 Tail Swipe",
-    "2 The Stone Brain",
-    "2 Unlicensed Hearse"
-   ],
-   "history": [
-    0.9,
-    1,
-    0.8,
-    7.6,
-    3.8,
-    15,
-    6.1,
-    5.9,
-    5,
-    2.8,
-    4.7,
-    0.4
-   ],
-   "field": [
-    27,
-    29,
-    4
-   ],
-   "mu": [
-    [
-     "Golgari Midrange",
-     3,
-     5,
-     0
-    ],
-    [
-     "Mono Red Aggro",
-     3,
-     1,
-     0
-    ],
-    [
-     "Temur Lessons",
-     1,
-     0,
-     2
-    ],
-    [
-     "Simic Scapeshift",
-     1,
-     2,
-     0
-    ],
-    [
-     "Izzet Spellementals",
-     2,
-     1,
-     0
-    ],
-    [
-     "Izzet Prowess",
-     1,
-     2,
-     0
-    ],
-    [
-     "Izzet Cauldron",
-     1,
-     3,
-     2
-    ],
-    [
-     "Mono Black Midrange",
-     2,
-     2,
-     0
-    ]
-   ],
-   "metaWr": null,
-   "core": [
-    [
-     "Forest",
-     12
-    ],
-    [
-     "Cavalier of Thorns",
-     4
-    ],
-    [
-     "Kiora, Behemoth Beckoner",
-     4
-    ],
-    [
-     "Nykthos, Shrine to Nyx",
-     4
-    ],
-    [
-     "Storm the Festival",
-     4
-    ],
-    [
-     "Llanowar Elves",
-     4
-    ],
-    [
-     "Old-Growth Troll",
-     4
-    ],
-    [
-     "Elvish Mystic",
-     4
-    ],
-    [
-     "Outcaster Trailblazer",
-     3
-    ],
-    [
-     "Lair of the Hydra",
-     2
-    ],
-    [
-     "Boseiju, Who Endures",
-     2
-    ],
-    [
-     "Ulvenwald Oddity",
-     2
-    ]
-   ],
-   "flex": [
-    [
-     "Garruk, Curse Breaker",
-     90,
-     1.8
-    ],
-    [
-     "Invasion of Ixalan",
-     74,
-     2.8
-    ],
-    [
-     "Leyline of the Guildpact",
-     62,
-     4
-    ],
-    [
-     "Vibrance",
-     60,
-     2.3
-    ],
-    [
-     "Oath of Nissa",
-     56,
-     1.7
-    ],
-    [
-     "Badgermole Cub",
-     38,
-     4
-    ],
-    [
-     "Polukranos Reborn",
-     28,
-     1
-    ]
-   ],
-   "lists": 86,
-   "conv": [
-    5.2,
-    5.8,
-    21
-   ],
-   "prev": 5.3
-  },
-  {
    "id": "pioneer-temur-lessons",
    "name": "Temur Lessons",
-   "share": 5.1,
+   "share": 5.2,
    "tier": 1,
    "count": 84,
    "title": "ChefTony · Pioneer League (5-0)",
@@ -1528,7 +1330,7 @@
     "1 True Ancestry"
    ],
    "history": [
-    0.9,
+    0,
     2,
     0,
     0,
@@ -1694,16 +1496,217 @@
    ],
    "lists": 84,
    "conv": [
-    5.2,
-    7.4,
+    5.3,
+    7.6,
     27
    ],
-   "prev": 5
+   "prev": 5.1
+  },
+  {
+   "id": "pioneer-mono-green-devotion",
+   "name": "Mono Green Devotion",
+   "share": 5.1,
+   "tier": 1,
+   "count": 83,
+   "title": "HouseOfManaMTG · Pioneer Challenge 16 (3rd Place)",
+   "url": "https://www.mtgo.com/decklist/pioneer-challenge-16-2026-11-2912859884#deck_HouseOfManaMTG",
+   "main": [
+    "4 Badgermole Cub",
+    "2 Boseiju, Who Endures",
+    "4 Cavalier of Thorns",
+    "4 Elvish Mystic",
+    "13 Forest",
+    "2 Garruk, Curse Breaker",
+    "3 Invasion of Ixalan",
+    "4 Kiora, Behemoth Beckoner",
+    "2 Lair of the Hydra",
+    "4 Llanowar Elves",
+    "4 Nykthos, Shrine to Nyx",
+    "2 Oath of Nissa",
+    "4 Old-Growth Troll",
+    "2 Outcaster Trailblazer",
+    "4 Storm the Festival",
+    "2 Ulvenwald Oddity"
+   ],
+   "side": [
+    "1 Arasta of the Endless Web",
+    "1 Cityscape Leveler",
+    "1 Emrakul, the Promised End",
+    "1 Kraul Harpooner",
+    "2 Scrapshooter",
+    "2 Setessan Petitioner",
+    "3 Tail Swipe",
+    "2 The Stone Brain",
+    "2 Unlicensed Hearse"
+   ],
+   "history": [
+    0,
+    1,
+    0.8,
+    7.6,
+    3.8,
+    15,
+    6.1,
+    5.9,
+    5,
+    2.8,
+    4.7,
+    0.4
+   ],
+   "field": [
+    27,
+    29,
+    4
+   ],
+   "mu": [
+    [
+     "Golgari Midrange",
+     3,
+     5,
+     0
+    ],
+    [
+     "Mono Red Aggro",
+     3,
+     1,
+     0
+    ],
+    [
+     "Temur Lessons",
+     1,
+     0,
+     2
+    ],
+    [
+     "Simic Scapeshift",
+     1,
+     2,
+     0
+    ],
+    [
+     "Izzet Prowess",
+     1,
+     2,
+     0
+    ],
+    [
+     "Izzet Spellementals",
+     2,
+     1,
+     0
+    ],
+    [
+     "Izzet Cauldron",
+     1,
+     3,
+     2
+    ],
+    [
+     "Mono Black Midrange",
+     2,
+     2,
+     0
+    ]
+   ],
+   "metaWr": null,
+   "core": [
+    [
+     "Forest",
+     12
+    ],
+    [
+     "Cavalier of Thorns",
+     4
+    ],
+    [
+     "Kiora, Behemoth Beckoner",
+     4
+    ],
+    [
+     "Nykthos, Shrine to Nyx",
+     4
+    ],
+    [
+     "Storm the Festival",
+     4
+    ],
+    [
+     "Llanowar Elves",
+     4
+    ],
+    [
+     "Old-Growth Troll",
+     4
+    ],
+    [
+     "Elvish Mystic",
+     4
+    ],
+    [
+     "Outcaster Trailblazer",
+     3
+    ],
+    [
+     "Lair of the Hydra",
+     2
+    ],
+    [
+     "Boseiju, Who Endures",
+     2
+    ],
+    [
+     "Garruk, Curse Breaker",
+     2
+    ],
+    [
+     "Ulvenwald Oddity",
+     2
+    ]
+   ],
+   "flex": [
+    [
+     "Invasion of Ixalan",
+     76,
+     2.8
+    ],
+    [
+     "Leyline of the Guildpact",
+     63,
+     4
+    ],
+    [
+     "Vibrance",
+     63,
+     2.3
+    ],
+    [
+     "Oath of Nissa",
+     58,
+     1.7
+    ],
+    [
+     "Badgermole Cub",
+     37,
+     4
+    ],
+    [
+     "Polukranos Reborn",
+     27,
+     1
+    ]
+   ],
+   "lists": 83,
+   "conv": [
+    5.1,
+    5.9,
+    21
+   ],
+   "prev": 5.2
   },
   {
    "id": "pioneer-simic-scapeshift",
    "name": "Simic Scapeshift",
-   "share": 4.8,
+   "share": 4.9,
    "tier": 1,
    "count": 80,
    "title": "kasa · Pioneer Showcase Qualifier (2nd Place)",
@@ -1747,7 +1750,7 @@
     "2 The Stone Brain"
    ],
    "history": [
-    0.9,
+    1.4,
     2,
     0,
     0.8,
@@ -1926,8 +1929,8 @@
    ],
    "lists": 80,
    "conv": [
-    5.2,
-    3.8,
+    5.3,
+    3.9,
     14
    ],
    "prev": 4.8
@@ -1937,7 +1940,7 @@
    "name": "Izzet Spellementals",
    "share": 4.6,
    "tier": 1,
-   "count": 76,
+   "count": 75,
    "title": "ScreenwriterNY · Pioneer Challenge 16 (3rd Place)",
    "url": "https://www.mtgo.com/decklist/pioneer-challenge-16-2026-12-0512860527#deck_ScreenwriterNY",
    "main": [
@@ -1977,7 +1980,7 @@
     "1 Sunderflock"
    ],
    "history": [
-    0.9,
+    1.4,
     2,
     0,
     3.8,
@@ -1991,8 +1994,8 @@
     2.1
    ],
    "field": [
-    16,
-    22,
+    15,
+    21,
     0
    ],
    "mu": [
@@ -2003,15 +2006,15 @@
      0
     ],
     [
-     "Mono Green Devotion",
-     1,
-     2,
-     0
-    ],
-    [
      "Temur Lessons",
      0,
      3,
+     0
+    ],
+    [
+     "Mono Green Devotion",
+     1,
+     2,
      0
     ],
     [
@@ -2094,12 +2097,12 @@
     ],
     [
      "Vibrant Outburst",
-     64,
+     65,
      1.3
     ],
     [
      "Stormcarved Coast",
-     54,
+     55,
      1.8
     ],
     [
@@ -2109,12 +2112,12 @@
     ],
     [
      "Seasoned Cryomancer",
-     50,
+     51,
      2
     ],
     [
      "Winternight Stories",
-     32,
+     31,
      1.1
     ],
     [
@@ -2128,20 +2131,20 @@
      1
     ]
    ],
-   "lists": 76,
+   "lists": 75,
    "conv": [
     4.7,
-    5.2,
-    19
+    5,
+    18
    ],
-   "prev": 4.7
+   "prev": 4.6
   },
   {
    "id": "pioneer-izzet-prowess",
    "name": "Izzet Prowess",
-   "share": 4.5,
+   "share": 4.6,
    "tier": 1,
-   "count": 75,
+   "count": 74,
    "title": "Kingokarado · Pioneer League (5-0)",
    "url": "https://www.mtgo.com/decklist/pioneer-league-2026-11-2111353#deck_Kingokarado",
    "main": [
@@ -2179,7 +2182,7 @@
     "1 Spider-Sense"
    ],
    "history": [
-    7.5,
+    7.1,
     7.8,
     20.3,
     9.1,
@@ -2193,14 +2196,14 @@
     0
    ],
    "field": [
-    21,
+    18,
     17,
     0
    ],
    "mu": [
     [
      "Golgari Midrange",
-     2,
+     1,
      5,
      0
     ],
@@ -2266,11 +2269,11 @@
      3
     ],
     [
-     "Reckless Rage",
+     "Mountain",
      3
     ],
     [
-     "Mountain",
+     "Reckless Rage",
      3
     ]
    ],
@@ -2297,7 +2300,7 @@
     ],
     [
      "Monstrous Rage",
-     75,
+     74,
      2.4
     ],
     [
@@ -2307,25 +2310,25 @@
     ],
     [
      "Screaming Nemesis",
-     56,
+     55,
      2
     ],
     [
      "Soul-Scar Mage",
-     41,
+     42,
      3.3
     ],
     [
      "Fire-Brained Scheme",
-     29,
+     30,
      3.7
     ]
    ],
-   "lists": 75,
+   "lists": 74,
    "conv": [
-    4.9,
-    5.5,
-    20
+    5,
+    5.3,
+    19
    ],
    "prev": 4.5
   },
@@ -2334,7 +2337,7 @@
    "name": "Izzet Cauldron",
    "share": 4.1,
    "tier": 1,
-   "count": 67,
+   "count": 66,
    "title": "kobayui · Pioneer Challenge 16 (5th Place)",
    "url": "https://www.mtgo.com/decklist/pioneer-challenge-16-2026-12-0512860527#deck_kobayui",
    "main": [
@@ -2376,7 +2379,7 @@
     "1 Torch the Tower"
    ],
    "history": [
-    2.8,
+    2.9,
     7.8,
     6.8,
     10.6,
@@ -2402,16 +2405,16 @@
      0
     ],
     [
-     "Mono Green Devotion",
-     3,
-     1,
-     2
-    ],
-    [
      "Temur Lessons",
      1,
      2,
      0
+    ],
+    [
+     "Mono Green Devotion",
+     3,
+     1,
+     2
     ],
     [
      "Izzet Creativity",
@@ -2509,17 +2512,17 @@
     ],
     [
      "Seasoned Cryomancer",
-     63,
+     62,
      2.6
     ],
     [
      "Jadzi, Steward of Fate",
-     54,
+     53,
      1.1
     ],
     [
      "Pompous Battlemage",
-     51,
+     52,
      3.8
     ],
     [
@@ -2529,12 +2532,12 @@
     ],
     [
      "This Town Ain't Big Enough",
-     42,
+     41,
      1
     ],
     [
      "Voldaren Thrillseeker",
-     40,
+     39,
      1
     ],
     [
@@ -2543,20 +2546,20 @@
      1.6
     ]
    ],
-   "lists": 67,
+   "lists": 66,
    "conv": [
     4.7,
-    3.8,
+    3.9,
     14
    ],
-   "prev": 4.2
+   "prev": 4.1
   },
   {
    "id": "pioneer-izzet-creativity",
    "name": "Izzet Creativity",
    "share": 3.8,
    "tier": 1,
-   "count": 63,
+   "count": 62,
    "title": "Mathilde8 · Pioneer League (5-0)",
    "url": "https://www.mtgo.com/decklist/pioneer-league-2026-12-0611353#deck_Mathilde8",
    "main": [
@@ -2683,6 +2686,10 @@
      2
     ],
     [
+     "The Theorist, Jace Beleren",
+     2
+    ],
+    [
      "Mirrex",
      2
     ],
@@ -2705,18 +2712,13 @@
    ],
    "flex": [
     [
-     "The Theorist, Jace Beleren",
-     89,
-     2
-    ],
-    [
      "Fires of Victory",
      81,
-     1.8
+     1.9
     ],
     [
      "Flashback",
-     75,
+     74,
      1
     ],
     [
@@ -2726,8 +2728,8 @@
     ],
     [
      "Three Steps Ahead",
-     59,
-     1.1
+     58,
+     1
     ],
     [
      "Spell Snare",
@@ -2736,22 +2738,22 @@
     ],
     [
      "Prismari Command",
-     27,
+     26,
      2.7
     ]
    ],
-   "lists": 63,
+   "lists": 62,
    "conv": [
     4,
-    4.4,
+    4.5,
     16
    ],
-   "prev": 3.7
+   "prev": 3.8
   },
   {
    "id": "pioneer-jund-sacrifice",
    "name": "Jund Sacrifice",
-   "share": 3.7,
+   "share": 3.8,
    "tier": 2,
    "count": 62,
    "title": "PankuiX · Pioneer League (5-0)",
@@ -2951,7 +2953,7 @@
    "lists": 62,
    "conv": [
     4.1,
-    4.7,
+    4.8,
     17
    ],
    "prev": 3.7
@@ -2959,7 +2961,7 @@
   {
    "id": "pioneer-azorius-control",
    "name": "Azorius Control",
-   "share": 3.2,
+   "share": 3.3,
    "tier": 2,
    "count": 53,
    "title": "MyrRetriever · Pioneer Challenge 16 (7th Place)",
@@ -3000,7 +3002,7 @@
     "2 Rest in Peace"
    ],
    "history": [
-    3.8,
+    2.9,
     3.9,
     3.4,
     3,
@@ -3166,7 +3168,7 @@
    "lists": 53,
    "conv": [
     2.7,
-    2.7,
+    2.8,
     10
    ],
    "prev": 3.2
@@ -3208,7 +3210,7 @@
     "2 Get Lost"
    ],
    "history": [
-    1.9,
+    2.9,
     2,
     0.8,
     0.8,
@@ -3564,7 +3566,7 @@
     "1 Vanishing Verse"
    ],
    "history": [
-    2.8,
+    2.9,
     2.9,
     2.5,
     0,
@@ -3730,11 +3732,11 @@
    ],
    "lists": 41,
    "conv": [
-    2.6,
+    2.7,
     2.5,
     9
    ],
-   "prev": 2.4
+   "prev": 2.5
   },
   {
    "id": "pioneer-selesnya-company",
@@ -3778,7 +3780,7 @@
     "2 Unlicensed Hearse"
    ],
    "history": [
-    0.9,
+    1.4,
     0,
     1.7,
     2.3,
@@ -3933,7 +3935,7 @@
    "lists": 36,
    "conv": [
     2.4,
-    1.9,
+    2,
     7
    ],
    "prev": 2.2
@@ -3978,7 +3980,7 @@
     "3 Wedding Announcement"
    ],
    "history": [
-    1.9,
+    2.9,
     2,
     0.8,
     0.8,
@@ -4162,7 +4164,7 @@
     "1 Ledger Shredder"
    ],
    "history": [
-    1.9,
+    1.4,
     2,
     3.4,
     1.5,
@@ -4293,176 +4295,6 @@
    "prev": 1.8
   },
   {
-   "id": "pioneer-dimir-ninjas",
-   "name": "Dimir Ninjas",
-   "share": 1.6,
-   "tier": 2,
-   "count": 27,
-   "title": "Strongmind · Pioneer Challenge 16 (2nd Place)",
-   "url": "https://www.mtgo.com/decklist/pioneer-challenge-16-2026-11-1512858121#deck_Strongmind",
-   "main": [
-    "2 Bitter Triumph",
-    "4 Darkslick Shores",
-    "4 Faerie Miscreant",
-    "4 Fatal Push",
-    "4 Floodpits Drowner",
-    "4 Gloomlake Verge",
-    "1 Go for the Throat",
-    "3 Island",
-    "4 Kaito, Bane of Nightmares",
-    "4 Mockingbird",
-    "4 Moon-Circuit Hacker",
-    "4 Mutavault",
-    "1 Otawara, Soaring City",
-    "2 Seasoned Cryomancer",
-    "3 Sheoldred, the Apocalypse",
-    "2 Swamp",
-    "1 Takenuma, Abandoned Mire",
-    "4 Thoughtseize",
-    "1 Urborg, Tomb of Yawgmoth",
-    "4 Watery Grave"
-   ],
-   "side": [
-    "3 Change the Equation",
-    "2 Duress",
-    "1 Enduring Curiosity",
-    "1 Languish",
-    "4 Leyline of the Void",
-    "2 Path of Peril",
-    "2 Strategic Betrayal"
-   ],
-   "history": [
-    3.8,
-    3.9,
-    2.5,
-    5.3,
-    5.1,
-    1.6,
-    0.9,
-    0,
-    1.4,
-    2,
-    0,
-    1.8
-   ],
-   "field": [
-    5,
-    6,
-    0
-   ],
-   "mu": [],
-   "metaWr": null,
-   "core": [
-    [
-     "Darkslick Shores",
-     4
-    ],
-    [
-     "Faerie Miscreant",
-     4
-    ],
-    [
-     "Fatal Push",
-     4
-    ],
-    [
-     "Floodpits Drowner",
-     4
-    ],
-    [
-     "Gloomlake Verge",
-     4
-    ],
-    [
-     "Kaito, Bane of Nightmares",
-     4
-    ],
-    [
-     "Mockingbird",
-     4
-    ],
-    [
-     "Moon-Circuit Hacker",
-     4
-    ],
-    [
-     "Mutavault",
-     4
-    ],
-    [
-     "Thoughtseize",
-     4
-    ],
-    [
-     "Watery Grave",
-     4
-    ],
-    [
-     "Sheoldred, the Apocalypse",
-     3
-    ],
-    [
-     "Island",
-     3
-    ],
-    [
-     "Swamp",
-     2
-    ],
-    [
-     "Bitter Triumph",
-     2
-    ],
-    [
-     "Otawara, Soaring City",
-     1
-    ],
-    [
-     "Takenuma, Abandoned Mire",
-     1
-    ]
-   ],
-   "flex": [
-    [
-     "Go for the Throat",
-     67,
-     1.2
-    ],
-    [
-     "Urborg, Tomb of Yawgmoth",
-     67,
-     1
-    ],
-    [
-     "Unholy Annex // Ritual Chamber",
-     59,
-     2
-    ],
-    [
-     "Multiversal Passage",
-     33,
-     2
-    ],
-    [
-     "Nowhere to Run",
-     33,
-     1
-    ],
-    [
-     "Seasoned Cryomancer",
-     33,
-     2
-    ]
-   ],
-   "lists": 27,
-   "conv": [
-    2,
-    1.6,
-    6
-   ],
-   "prev": 1.8
-  },
-  {
    "id": "pioneer-jeskai-lessons",
    "name": "Jeskai Lessons",
    "share": 1.6,
@@ -4511,7 +4343,7 @@
     "1 Sokka's Haiku"
    ],
    "history": [
-    0.9,
+    0,
     0,
     0,
     0,
@@ -4679,10 +4511,180 @@
    "lists": 26,
    "conv": [
     1.9,
-    3,
+    3.1,
     11
    ],
-   "prev": 1.5
+   "prev": 1.6
+  },
+  {
+   "id": "pioneer-dimir-ninjas",
+   "name": "Dimir Ninjas",
+   "share": 1.5,
+   "tier": 2,
+   "count": 25,
+   "title": "Strongmind · Pioneer Challenge 16 (2nd Place)",
+   "url": "https://www.mtgo.com/decklist/pioneer-challenge-16-2026-11-1512858121#deck_Strongmind",
+   "main": [
+    "2 Bitter Triumph",
+    "4 Darkslick Shores",
+    "4 Faerie Miscreant",
+    "4 Fatal Push",
+    "4 Floodpits Drowner",
+    "4 Gloomlake Verge",
+    "1 Go for the Throat",
+    "3 Island",
+    "4 Kaito, Bane of Nightmares",
+    "4 Mockingbird",
+    "4 Moon-Circuit Hacker",
+    "4 Mutavault",
+    "1 Otawara, Soaring City",
+    "2 Seasoned Cryomancer",
+    "3 Sheoldred, the Apocalypse",
+    "2 Swamp",
+    "1 Takenuma, Abandoned Mire",
+    "4 Thoughtseize",
+    "1 Urborg, Tomb of Yawgmoth",
+    "4 Watery Grave"
+   ],
+   "side": [
+    "3 Change the Equation",
+    "2 Duress",
+    "1 Enduring Curiosity",
+    "1 Languish",
+    "4 Leyline of the Void",
+    "2 Path of Peril",
+    "2 Strategic Betrayal"
+   ],
+   "history": [
+    4.3,
+    3.9,
+    2.5,
+    5.3,
+    5.1,
+    1.6,
+    0.9,
+    0,
+    1.4,
+    2,
+    0,
+    1.8
+   ],
+   "field": [
+    5,
+    6,
+    0
+   ],
+   "mu": [],
+   "metaWr": null,
+   "core": [
+    [
+     "Darkslick Shores",
+     4
+    ],
+    [
+     "Faerie Miscreant",
+     4
+    ],
+    [
+     "Fatal Push",
+     4
+    ],
+    [
+     "Floodpits Drowner",
+     4
+    ],
+    [
+     "Gloomlake Verge",
+     4
+    ],
+    [
+     "Kaito, Bane of Nightmares",
+     4
+    ],
+    [
+     "Mockingbird",
+     4
+    ],
+    [
+     "Moon-Circuit Hacker",
+     4
+    ],
+    [
+     "Mutavault",
+     4
+    ],
+    [
+     "Thoughtseize",
+     4
+    ],
+    [
+     "Watery Grave",
+     4
+    ],
+    [
+     "Sheoldred, the Apocalypse",
+     3
+    ],
+    [
+     "Island",
+     3
+    ],
+    [
+     "Swamp",
+     2
+    ],
+    [
+     "Bitter Triumph",
+     2
+    ],
+    [
+     "Otawara, Soaring City",
+     1
+    ],
+    [
+     "Takenuma, Abandoned Mire",
+     1
+    ]
+   ],
+   "flex": [
+    [
+     "Go for the Throat",
+     68,
+     1.2
+    ],
+    [
+     "Urborg, Tomb of Yawgmoth",
+     68,
+     1
+    ],
+    [
+     "Unholy Annex // Ritual Chamber",
+     56,
+     2
+    ],
+    [
+     "Seasoned Cryomancer",
+     36,
+     2
+    ],
+    [
+     "Multiversal Passage",
+     32,
+     2
+    ],
+    [
+     "Nowhere to Run",
+     32,
+     1
+    ]
+   ],
+   "lists": 25,
+   "conv": [
+    1.8,
+    1.7,
+    6
+   ],
+   "prev": 1.6
   },
   {
    "id": "pioneer-mono-green-stompy",
@@ -4843,11 +4845,11 @@
    ],
    "lists": 24,
    "conv": [
-    1.5,
+    1.6,
     1.4,
     5
    ],
-   "prev": 1.4
+   "prev": 1.5
   },
   {
    "id": "pioneer-dimir-midrange",
@@ -5016,7 +5018,7 @@
    "lists": 23,
    "conv": [
     1.6,
-    1.9,
+    2,
     7
    ],
    "prev": 1.4
@@ -5024,7 +5026,7 @@
   {
    "id": "pioneer-mono-black-midrange",
    "name": "Mono Black Midrange",
-   "share": 1.3,
+   "share": 1.4,
    "tier": 2,
    "count": 22,
    "title": "T1_Tinker · Pioneer League (5-0)",
@@ -5186,10 +5188,10 @@
    "lists": 22,
    "conv": [
     1.3,
-    1.6,
+    1.7,
     6
    ],
-   "prev": 1.4
+   "prev": 1.3
   },
   {
    "id": "pioneer-boros-aggro",
@@ -5354,189 +5356,9 @@
    "prev": 1.2
   },
   {
-   "id": "pioneer-jund-biotech",
-   "name": "Jund Biotech",
-   "share": 1.1,
-   "tier": 2,
-   "count": 19,
-   "title": "Cake363 · Pioneer League (5-0)",
-   "url": "https://www.mtgo.com/decklist/pioneer-league-2026-10-2611137#deck_Cake363",
-   "main": [
-    "4 Biotech Specialist",
-    "4 Blackcleave Cliffs",
-    "4 Blood Crypt",
-    "3 Blooming Marsh",
-    "3 Copperline Gorge",
-    "4 Deadly Dispute",
-    "4 Experimental Synthesizer",
-    "4 Greedy Freebooter",
-    "1 Mountain",
-    "4 Oni-Cult Anvil",
-    "2 Overgrown Tomb",
-    "4 Shrapnel Blast",
-    "4 Springleaf Drum",
-    "2 Stomping Ground",
-    "1 Swamp",
-    "4 The Sackville-Bagginses",
-    "2 Thoughtseize",
-    "2 Torch the Tower",
-    "4 Voldaren Epicure"
-   ],
-   "side": [
-    "3 Abrupt Decay",
-    "1 Duress",
-    "1 Fable of the Mirror-Breaker",
-    "3 Fatal Push",
-    "2 Hexing Squelcher",
-    "3 Soul-Guide Lantern",
-    "2 Thoughtseize"
-   ],
-   "history": [
-    0,
-    1,
-    4.2,
-    11.4,
-    1.3,
-    2.1,
-    0.4,
-    0,
-    0,
-    0.4,
-    0.5,
-    2.1
-   ],
-   "field": [
-    5,
-    5,
-    0
-   ],
-   "mu": [],
-   "metaWr": null,
-   "core": [
-    [
-     "Biotech Specialist",
-     4
-    ],
-    [
-     "Deadly Dispute",
-     4
-    ],
-    [
-     "Shrapnel Blast",
-     4
-    ],
-    [
-     "The Sackville-Bagginses",
-     4
-    ],
-    [
-     "Blackcleave Cliffs",
-     4
-    ],
-    [
-     "Springleaf Drum",
-     3
-    ],
-    [
-     "Blooming Marsh",
-     3
-    ],
-    [
-     "Overgrown Tomb",
-     3
-    ],
-    [
-     "Stomping Ground",
-     2
-    ],
-    [
-     "Mountain",
-     1
-    ],
-    [
-     "Swamp",
-     1
-    ]
-   ],
-   "flex": [
-    [
-     "Greedy Freebooter",
-     89,
-     4
-    ],
-    [
-     "Voldaren Epicure",
-     89,
-     3.9
-    ],
-    [
-     "Blood Crypt",
-     79,
-     3.7
-    ],
-    [
-     "Copperline Gorge",
-     63,
-     2.8
-    ],
-    [
-     "Experimental Synthesizer",
-     63,
-     4
-    ],
-    [
-     "Oni-Cult Anvil",
-     53,
-     4
-    ],
-    [
-     "Torch the Tower",
-     53,
-     1.3
-    ],
-    [
-     "Shambling Ghast",
-     47,
-     3.3
-    ],
-    [
-     "Rottenmouth Viper",
-     37,
-     2.7
-    ],
-    [
-     "Lively Dirge",
-     37,
-     4
-    ],
-    [
-     "Starting Town",
-     37,
-     4
-    ],
-    [
-     "Blazemire Verge",
-     32,
-     1.5
-    ],
-    [
-     "Fatal Push",
-     32,
-     2.7
-    ]
-   ],
-   "lists": 19,
-   "conv": [
-    1.2,
-    0.8,
-    3
-   ],
-   "prev": 1.2
-  },
-  {
    "id": "pioneer-spirits",
    "name": "Spirits",
-   "share": 1.1,
+   "share": 1.2,
    "tier": 2,
    "count": 19,
    "title": "DigelCam · Pioneer League (5-0)",
@@ -5573,7 +5395,7 @@
     "3 Skyclave Apparition"
    ],
    "history": [
-    1.9,
+    2.9,
     2,
     1.7,
     0,
@@ -5730,7 +5552,7 @@
     "2 Torch the Tower"
    ],
    "history": [
-    0.9,
+    1.4,
     2,
     2.5,
     0,
@@ -5836,7 +5658,7 @@
    "lists": 17,
    "conv": [
     0.5,
-    0.5,
+    0.6,
     2
    ],
    "prev": 1
@@ -5885,7 +5707,7 @@
     "2 Invasion of Gobakhan"
    ],
    "history": [
-    1.9,
+    1.4,
     0,
     0,
     0.8,
@@ -6036,7 +5858,7 @@
     "3 Sunspine Lynx"
    ],
    "history": [
-    0.9,
+    0,
     0,
     0,
     0,
@@ -6128,6 +5950,194 @@
     3
    ],
    "prev": 1
+  },
+  {
+   "id": "pioneer-jund-biotech",
+   "name": "Jund Biotech",
+   "share": 0.9,
+   "tier": 2,
+   "count": 15,
+   "title": "Cake363 · Pioneer League (5-0)",
+   "url": "https://www.mtgo.com/decklist/pioneer-league-2026-10-2611137#deck_Cake363",
+   "main": [
+    "4 Biotech Specialist",
+    "4 Blackcleave Cliffs",
+    "4 Blood Crypt",
+    "3 Blooming Marsh",
+    "3 Copperline Gorge",
+    "4 Deadly Dispute",
+    "4 Experimental Synthesizer",
+    "4 Greedy Freebooter",
+    "1 Mountain",
+    "4 Oni-Cult Anvil",
+    "2 Overgrown Tomb",
+    "4 Shrapnel Blast",
+    "4 Springleaf Drum",
+    "2 Stomping Ground",
+    "1 Swamp",
+    "4 The Sackville-Bagginses",
+    "2 Thoughtseize",
+    "2 Torch the Tower",
+    "4 Voldaren Epicure"
+   ],
+   "side": [
+    "3 Abrupt Decay",
+    "1 Duress",
+    "1 Fable of the Mirror-Breaker",
+    "3 Fatal Push",
+    "2 Hexing Squelcher",
+    "3 Soul-Guide Lantern",
+    "2 Thoughtseize"
+   ],
+   "history": [
+    0,
+    1,
+    4.2,
+    11.4,
+    1.3,
+    2.1,
+    0.4,
+    0,
+    0,
+    0.4,
+    0.5,
+    2.1
+   ],
+   "field": [
+    4,
+    3,
+    0
+   ],
+   "mu": [],
+   "metaWr": null,
+   "core": [
+    [
+     "Biotech Specialist",
+     4
+    ],
+    [
+     "Deadly Dispute",
+     4
+    ],
+    [
+     "Greedy Freebooter",
+     4
+    ],
+    [
+     "Shrapnel Blast",
+     4
+    ],
+    [
+     "The Sackville-Bagginses",
+     4
+    ],
+    [
+     "Blackcleave Cliffs",
+     4
+    ],
+    [
+     "Voldaren Epicure",
+     4
+    ],
+    [
+     "Springleaf Drum",
+     3
+    ],
+    [
+     "Blooming Marsh",
+     3
+    ],
+    [
+     "Overgrown Tomb",
+     3
+    ],
+    [
+     "Stomping Ground",
+     2
+    ],
+    [
+     "Mountain",
+     1
+    ],
+    [
+     "Swamp",
+     1
+    ]
+   ],
+   "flex": [
+    [
+     "Blood Crypt",
+     73,
+     3.8
+    ],
+    [
+     "Shambling Ghast",
+     60,
+     3.3
+    ],
+    [
+     "Oni-Cult Anvil",
+     53,
+     4
+    ],
+    [
+     "Torch the Tower",
+     53,
+     1.4
+    ],
+    [
+     "Copperline Gorge",
+     53,
+     2.8
+    ],
+    [
+     "Experimental Synthesizer",
+     53,
+     4
+    ],
+    [
+     "Lively Dirge",
+     47,
+     4
+    ],
+    [
+     "Starting Town",
+     47,
+     4
+    ],
+    [
+     "Fatal Push",
+     40,
+     2.7
+    ],
+    [
+     "Rottenmouth Viper",
+     33,
+     2.6
+    ],
+    [
+     "Thoughtseize",
+     27,
+     2.5
+    ],
+    [
+     "Blazemire Verge",
+     27,
+     1.8
+    ],
+    [
+     "Fanatical Offering",
+     27,
+     1.5
+    ]
+   ],
+   "lists": 15,
+   "conv": [
+    1,
+    0.3,
+    1
+   ],
+   "prev": 1.1
   },
   {
    "id": "pioneer-rakdos-midrange",
@@ -6289,7 +6299,7 @@
    "lists": 13,
    "conv": [
     0.8,
-    0.5,
+    0.6,
     2
    ],
    "prev": 0.8
@@ -6339,7 +6349,7 @@
     "2 An Unexpected Party"
    ],
    "history": [
-    0.9,
+    1.4,
     1,
     0,
     0,
@@ -6472,190 +6482,6 @@
     3
    ],
    "prev": 0.7
-  },
-  {
-   "id": "pioneer-dimir-self-bounce",
-   "name": "Dimir Self Bounce",
-   "share": 0.7,
-   "tier": 2,
-   "count": 12,
-   "title": "May_Chang · Pioneer Challenge 16 (5th Place)",
-   "url": "https://www.mtgo.com/decklist/pioneer-challenge-16-2026-10-2512856993#deck_May_Chang",
-   "main": [
-    "4 Boomerang Basics",
-    "4 Clearwater Pathway",
-    "3 Cryogen Relic",
-    "4 Darkslick Shores",
-    "4 Fatal Push",
-    "4 Gloomlake Verge",
-    "4 Hopeless Nightmare",
-    "2 Invoke Despair",
-    "2 Island",
-    "2 Momentum Breaker",
-    "4 Narset, Parter of Veils",
-    "4 Nowhere to Run",
-    "1 Otawara, Soaring City",
-    "2 Petrified Hamlet",
-    "2 Sheoldred's Edict",
-    "2 Sheoldred, the Apocalypse",
-    "4 Shipwreck Marsh",
-    "3 Stock Up",
-    "4 Stormchaser's Talent",
-    "2 Swamp",
-    "1 Takenuma, Abandoned Mire",
-    "4 This Town Ain't Big Enough",
-    "4 Thoughtseize",
-    "4 Underground River",
-    "2 Urborg, Tomb of Yawgmoth",
-    "4 Watery Grave"
-   ],
-   "side": [
-    "2 Deadly Cover-Up",
-    "2 Duress",
-    "2 Go Blank",
-    "2 Grim Bauble",
-    "1 Invoke Despair",
-    "2 Languish",
-    "3 Unlicensed Hearse",
-    "1 Yorion, Sky Nomad"
-   ],
-   "history": [
-    3.8,
-    2.9,
-    3.4,
-    3,
-    1.3,
-    1.1,
-    0.4,
-    0.5,
-    0,
-    0.8,
-    0,
-    1.1
-   ],
-   "field": [
-    3,
-    4,
-    0
-   ],
-   "mu": [],
-   "metaWr": null,
-   "core": [
-    [
-     "Boomerang Basics",
-     4
-    ],
-    [
-     "Clearwater Pathway",
-     4
-    ],
-    [
-     "Darkslick Shores",
-     4
-    ],
-    [
-     "Fatal Push",
-     4
-    ],
-    [
-     "Gloomlake Verge",
-     4
-    ],
-    [
-     "Hopeless Nightmare",
-     4
-    ],
-    [
-     "Stormchaser's Talent",
-     4
-    ],
-    [
-     "This Town Ain't Big Enough",
-     4
-    ],
-    [
-     "Thoughtseize",
-     4
-    ],
-    [
-     "Watery Grave",
-     4
-    ],
-    [
-     "Nowhere to Run",
-     4
-    ],
-    [
-     "Shipwreck Marsh",
-     4
-    ],
-    [
-     "Cryogen Relic",
-     3
-    ],
-    [
-     "Momentum Breaker",
-     3
-    ],
-    [
-     "Island",
-     2
-    ],
-    [
-     "Swamp",
-     2
-    ],
-    [
-     "Underground River",
-     2
-    ],
-    [
-     "Urborg, Tomb of Yawgmoth",
-     2
-    ],
-    [
-     "Otawara, Soaring City",
-     1
-    ],
-    [
-     "Takenuma, Abandoned Mire",
-     1
-    ]
-   ],
-   "flex": [
-    [
-     "Narset, Parter of Veils",
-     83,
-     4
-    ],
-    [
-     "Petrified Hamlet",
-     83,
-     3.5
-    ],
-    [
-     "Fear of Isolation",
-     75,
-     3.9
-    ],
-    [
-     "Stock Up",
-     75,
-     2.2
-    ],
-    [
-     "Sheoldred's Edict",
-     25,
-     2
-    ]
-   ],
-   "lists": 12,
-   "conv": [
-    0.9,
-    0.3,
-    1
-   ],
-   "prev": 0.8
   },
   {
    "id": "pioneer-izzet-control",
@@ -6842,8 +6668,187 @@
    "lists": 12,
    "conv": [
     0.9,
-    0.5,
+    0.6,
     2
+   ],
+   "prev": 0.7
+  },
+  {
+   "id": "pioneer-dimir-self-bounce",
+   "name": "Dimir Self Bounce",
+   "share": 0.7,
+   "tier": 2,
+   "count": 11,
+   "title": "May_Chang · Pioneer Challenge 16 (5th Place)",
+   "url": "https://www.mtgo.com/decklist/pioneer-challenge-16-2026-10-2512856993#deck_May_Chang",
+   "main": [
+    "4 Boomerang Basics",
+    "4 Clearwater Pathway",
+    "3 Cryogen Relic",
+    "4 Darkslick Shores",
+    "4 Fatal Push",
+    "4 Gloomlake Verge",
+    "4 Hopeless Nightmare",
+    "2 Invoke Despair",
+    "2 Island",
+    "2 Momentum Breaker",
+    "4 Narset, Parter of Veils",
+    "4 Nowhere to Run",
+    "1 Otawara, Soaring City",
+    "2 Petrified Hamlet",
+    "2 Sheoldred's Edict",
+    "2 Sheoldred, the Apocalypse",
+    "4 Shipwreck Marsh",
+    "3 Stock Up",
+    "4 Stormchaser's Talent",
+    "2 Swamp",
+    "1 Takenuma, Abandoned Mire",
+    "4 This Town Ain't Big Enough",
+    "4 Thoughtseize",
+    "4 Underground River",
+    "2 Urborg, Tomb of Yawgmoth",
+    "4 Watery Grave"
+   ],
+   "side": [
+    "2 Deadly Cover-Up",
+    "2 Duress",
+    "2 Go Blank",
+    "2 Grim Bauble",
+    "1 Invoke Despair",
+    "2 Languish",
+    "3 Unlicensed Hearse",
+    "1 Yorion, Sky Nomad"
+   ],
+   "history": [
+    2.9,
+    2.9,
+    3.4,
+    3,
+    1.3,
+    1.1,
+    0.4,
+    0.5,
+    0,
+    0.8,
+    0,
+    1.1
+   ],
+   "field": [
+    3,
+    4,
+    0
+   ],
+   "mu": [],
+   "metaWr": null,
+   "core": [
+    [
+     "Boomerang Basics",
+     4
+    ],
+    [
+     "Clearwater Pathway",
+     4
+    ],
+    [
+     "Darkslick Shores",
+     4
+    ],
+    [
+     "Fatal Push",
+     4
+    ],
+    [
+     "Gloomlake Verge",
+     4
+    ],
+    [
+     "Hopeless Nightmare",
+     4
+    ],
+    [
+     "Shipwreck Marsh",
+     4
+    ],
+    [
+     "Stormchaser's Talent",
+     4
+    ],
+    [
+     "This Town Ain't Big Enough",
+     4
+    ],
+    [
+     "Thoughtseize",
+     4
+    ],
+    [
+     "Watery Grave",
+     4
+    ],
+    [
+     "Nowhere to Run",
+     4
+    ],
+    [
+     "Cryogen Relic",
+     4
+    ],
+    [
+     "Momentum Breaker",
+     4
+    ],
+    [
+     "Island",
+     2
+    ],
+    [
+     "Underground River",
+     2
+    ],
+    [
+     "Swamp",
+     2
+    ],
+    [
+     "Urborg, Tomb of Yawgmoth",
+     2
+    ],
+    [
+     "Otawara, Soaring City",
+     1
+    ],
+    [
+     "Takenuma, Abandoned Mire",
+     1
+    ]
+   ],
+   "flex": [
+    [
+     "Fear of Isolation",
+     82,
+     3.9
+    ],
+    [
+     "Narset, Parter of Veils",
+     82,
+     4
+    ],
+    [
+     "Petrified Hamlet",
+     82,
+     3.6
+    ],
+    [
+     "Stock Up",
+     82,
+     2.2
+    ]
+   ],
+   "lists": 11,
+   "conv": [
+    0.8,
+    0.3,
+    1
    ],
    "prev": 0.7
   },
@@ -7083,7 +7088,7 @@
     "2 Spell Pierce"
    ],
    "history": [
-    1.9,
+    1.4,
     2.9,
     0,
     0.8,
@@ -7582,7 +7587,7 @@
     "4 Rest in Peace"
    ],
    "history": [
-    0.9,
+    1.4,
     0,
     0.8,
     0,
@@ -7901,7 +7906,7 @@
     "3 Wear // Tear"
    ],
    "history": [
-    8.5,
+    10,
     4.9,
     1.7,
     0,
@@ -8180,155 +8185,10 @@
    "lists": 5,
    "conv": [
     0.4,
-    0.5,
+    0.6,
     2
    ],
    "prev": 0.3
-  },
-  {
-   "id": "pioneer-rakdos-sacrifice",
-   "name": "Rakdos Sacrifice",
-   "share": 0.3,
-   "tier": 2,
-   "count": 5,
-   "title": "shinubi · Pioneer League (5-0)",
-   "url": "https://www.mtgo.com/decklist/pioneer-league-2026-10-1611137#deck_shinubi",
-   "main": [
-    "4 Blackcleave Cliffs",
-    "4 Blazemire Verge",
-    "3 Blightstep Pathway",
-    "4 Blood Crypt",
-    "4 Bloodtithe Harvester",
-    "4 Cauldron Familiar",
-    "3 Claim the Firstborn",
-    "4 Deadly Dispute",
-    "2 Den of the Bugbear",
-    "4 Eyetwitch",
-    "4 Fable of the Mirror-Breaker",
-    "4 Fatal Push",
-    "4 Mayhem Devil",
-    "1 Scavenger's Talent",
-    "1 Sokenzan, Crucible of Defiance",
-    "3 Swamp",
-    "1 Takenuma, Abandoned Mire",
-    "2 The Sackville-Bagginses",
-    "4 Witch's Oven"
-   ],
-   "side": [
-    "1 Abandon Attachments",
-    "1 Decorum Dissertation",
-    "1 Firebending Lesson",
-    "2 Ghost Vacuum",
-    "1 Go Blank",
-    "1 Ozai's Cruelty",
-    "1 Ruinous Waterbending",
-    "3 The Legend of Roku",
-    "4 Thoughtseize"
-   ],
-   "history": [
-    5.7,
-    2.9,
-    5.1,
-    4.5,
-    1.3,
-    0,
-    0,
-    0,
-    0,
-    0.4,
-    0,
-    0
-   ],
-   "field": [
-    0,
-    0,
-    0
-   ],
-   "mu": [],
-   "metaWr": null,
-   "core": [
-    [
-     "Blackcleave Cliffs",
-     4
-    ],
-    [
-     "Blazemire Verge",
-     4
-    ],
-    [
-     "Blood Crypt",
-     4
-    ],
-    [
-     "Bloodtithe Harvester",
-     4
-    ],
-    [
-     "Cauldron Familiar",
-     4
-    ],
-    [
-     "Deadly Dispute",
-     4
-    ],
-    [
-     "Eyetwitch",
-     4
-    ],
-    [
-     "Fable of the Mirror-Breaker",
-     4
-    ],
-    [
-     "Fatal Push",
-     4
-    ],
-    [
-     "Mayhem Devil",
-     4
-    ],
-    [
-     "Witch's Oven",
-     4
-    ],
-    [
-     "Claim the Firstborn",
-     3
-    ],
-    [
-     "Swamp",
-     3
-    ],
-    [
-     "The Sackville-Bagginses",
-     2
-    ],
-    [
-     "Den of the Bugbear",
-     2
-    ],
-    [
-     "Scavenger's Talent",
-     1
-    ],
-    [
-     "Sokenzan, Crucible of Defiance",
-     1
-    ],
-    [
-     "Takenuma, Abandoned Mire",
-     1
-    ]
-   ],
-   "flex": [
-    [
-     "Blightstep Pathway",
-     80,
-     3.3
-    ]
-   ],
-   "lists": 5,
-   "prev": 0.4
   },
   {
    "id": "pioneer-bring-to-light",
@@ -8499,7 +8359,7 @@
     "2 Sunderflock"
    ],
    "history": [
-    1.9,
+    2.9,
     0,
     0,
     0,
@@ -8562,7 +8422,7 @@
     "2 Thoughtseize"
    ],
    "history": [
-    2.8,
+    4.3,
     0,
     0,
     0,
@@ -8848,6 +8708,69 @@
    "mu": [],
    "metaWr": null,
    "prev": 0.2
+  },
+  {
+   "id": "pioneer-rakdos-sacrifice",
+   "name": "Rakdos Sacrifice",
+   "share": 0.2,
+   "tier": 3,
+   "count": 3,
+   "title": "shinubi · Pioneer League (5-0)",
+   "url": "https://www.mtgo.com/decklist/pioneer-league-2026-10-1611137#deck_shinubi",
+   "main": [
+    "4 Blackcleave Cliffs",
+    "4 Blazemire Verge",
+    "3 Blightstep Pathway",
+    "4 Blood Crypt",
+    "4 Bloodtithe Harvester",
+    "4 Cauldron Familiar",
+    "3 Claim the Firstborn",
+    "4 Deadly Dispute",
+    "2 Den of the Bugbear",
+    "4 Eyetwitch",
+    "4 Fable of the Mirror-Breaker",
+    "4 Fatal Push",
+    "4 Mayhem Devil",
+    "1 Scavenger's Talent",
+    "1 Sokenzan, Crucible of Defiance",
+    "3 Swamp",
+    "1 Takenuma, Abandoned Mire",
+    "2 The Sackville-Bagginses",
+    "4 Witch's Oven"
+   ],
+   "side": [
+    "1 Abandon Attachments",
+    "1 Decorum Dissertation",
+    "1 Firebending Lesson",
+    "2 Ghost Vacuum",
+    "1 Go Blank",
+    "1 Ozai's Cruelty",
+    "1 Ruinous Waterbending",
+    "3 The Legend of Roku",
+    "4 Thoughtseize"
+   ],
+   "history": [
+    2.9,
+    2.9,
+    5.1,
+    4.5,
+    1.3,
+    0,
+    0,
+    0,
+    0,
+    0.4,
+    0,
+    0
+   ],
+   "field": [
+    0,
+    0,
+    0
+   ],
+   "mu": [],
+   "metaWr": null,
+   "prev": 0.3
   },
   {
    "id": "pioneer-sultai-midrange",
