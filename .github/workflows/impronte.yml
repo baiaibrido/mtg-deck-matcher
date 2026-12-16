@@ -1,0 +1,45 @@
+name: Impronte scanner
+# Prepara le impronte delle carte per scanner/scanner-carte.html.
+# Le pubblica sul ramo "impronte", sempre in un solo commit: così il progetto non cresce a ogni giro.
+on:
+  schedule:
+    - cron: '41 4 * * 1'   # ogni lunedì alle 04:41 UTC
+  workflow_dispatch:        # avvio manuale dal tab Actions
+  push:
+    branches: [main]
+    paths: ['scanner/**', 'scripts/impronte.mjs', '.github/workflows/impronte.yml']
+concurrency: impronte
+permissions:
+  contents: write
+  actions: write   # per tenere attivo l'aggiornamento programmato
+jobs:
+  impronte:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Programma per leggere le immagini
+        run: npm install --no-save --no-package-lock --omit=dev sharp@0.34
+      - name: Impronte della volta scorsa
+        run: git clone -q --depth 1 --branch impronte "https://github.com/${{ github.repository }}" /tmp/vecchie || echo "prima volta"
+      - run: node scripts/impronte.mjs /tmp/nuove /tmp/vecchie
+      - name: Pubblica sul ramo impronte
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd /tmp/nuove
+          # niente anteprime Vercel per questo ramo: contiene solo dati
+          echo '{"git":{"deploymentEnabled":false}}' > vercel.json
+          git init -q -b impronte
+          git config user.name "meta-bot"
+          git config user.email "meta-bot@users.noreply.github.com"
+          git add -A && git commit -q -m "impronte: aggiornamento $(date -u +%F)"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" impronte
+      - name: Mantieni attivo l'aggiornamento settimanale
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/impronte.yml/enable" || true

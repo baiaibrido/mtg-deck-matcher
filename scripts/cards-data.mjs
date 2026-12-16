@@ -6,10 +6,10 @@ import { gunzipSync } from 'node:zlib'
 import { norm } from '../src/lib/normalize.js'
 
 const BULK = 'https://api.scryfall.com/bulk-data'
-const HEADERS = { 'User-Agent': 'Netdeckable/1.0 (github.com/baiaibrido/mtg-deck-matcher)', Accept: 'application/json' }
+export const HEADERS = { 'User-Agent': 'Netdeckable/1.0 (github.com/baiaibrido/mtg-deck-matcher)', Accept: 'application/json' }
 const IMG = 'https://cards.scryfall.io/normal/'
 const FORMAT_IDS = ['standard', 'pioneer', 'modern', 'pauper', 'legacy', 'vintage', 'commander']
-const SKIP_LAYOUTS = new Set(['token', 'double_faced_token', 'art_series', 'emblem', 'vanguard', 'scheme', 'planar', 'reversible_card'])
+export const SKIP_LAYOUTS = new Set(['token', 'double_faced_token', 'art_series', 'emblem', 'vanguard', 'scheme', 'planar', 'reversible_card'])
 
 const num = v => (v == null || v === '' ? null : +v)
 const legal = (c, status) => FORMAT_IDS.filter(f => c.legalities?.[f] === status)
@@ -58,11 +58,12 @@ export function cardsByFormat(idx, formats, today = Date.now()) {
   return out
 }
 
-export async function downloadOracle(fetchImpl = fetch) {
+// tipo = quale file di Scryfall: 'oracle_cards' (una voce per carta) o 'unique_artwork' (una per illustrazione, serve allo scanner)
+export async function downloadOracle(fetchImpl = fetch, tipo = 'oracle_cards') {
   const res = await fetchImpl(BULK, { headers: HEADERS, signal: AbortSignal.timeout(30000) })
   const body = await res.text()
   let list; try { list = JSON.parse(body) } catch { list = null }
-  let meta = (list?.data || []).find(x => x.type === 'oracle_cards') || (list?.type === 'oracle_cards' ? list : null)
+  let meta = (list?.data || []).find(x => x.type === tipo) || (list?.type === tipo ? list : null)
   // l'indirizzo del file può stare nell'elenco o solo nella scheda del singolo file (meta.uri)
   const linkOf = m => m && (m.download_uri || Object.entries(m).find(([k, v]) => /download/i.test(k) && typeof v === 'string' && v.startsWith('http'))?.[1])
   if (!linkOf(meta) && meta?.uri) meta = await (await fetchImpl(meta.uri, { headers: HEADERS, signal: AbortSignal.timeout(30000) })).json()

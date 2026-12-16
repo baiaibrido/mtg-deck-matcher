@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scanner carte</title>
+<!--
+  SCANNER CARTE v0.2.0
+  Si apre con doppio clic in Chrome. Video e collezione restano su questo computer.
+  Da internet arrivano solo le impronte del colore scelto (preparate ogni settimana da scripts/impronte.mjs).
+
+  Com'è diviso questo file:
+    1. STILE         aspetto della pagina
+    2. PAGINA        pulsanti, riquadri, liste
+    3. MOTORE        riconosce la carta confrontando l'illustrazione
+    4. ARCHIVIO      salva la collezione nel browser
+    5. IMPRONTE      scarica quelle del colore scelto
+    6. WEBCAM        guarda il video e capisce quando c'è una carta nuova
+    7. COLLEZIONE    lista, correzioni, esportazione
+-->
+
+<!-- ═════════ 1. STILE ═════════ -->
+<style>
+  :root { --carta:#f4f1ea; --foglio:#fffdf8; --inchiostro:#22201c; --tenue:#6b665c; --riga:#d8d2c4; --ok:#1c7a43; --errore:#b3341f; }
+  * { box-sizing:border-box; }
+  [hidden] { display:none !important; }
+  body { margin:0; background:var(--carta); color:var(--inchiostro); font:16px/1.45 "Segoe UI",system-ui,sans-serif; }
+  button, select, input { font:inherit; color:inherit; }
+  button, select { min-height:40px; padding:0 14px; border:1px solid var(--inchiostro); border-radius:4px; background:var(--foglio); cursor:pointer; }
+  button.forte { background:var(--inchiostro); color:var(--foglio); }
+  button:disabled { opacity:.45; cursor:default; }
+  :focus-visible { outline:3px solid #2f6fd0; outline-offset:2px; }
+  h1 { margin:0; font-size:20px; } h2 { margin:0 0 8px; font-size:17px; } p { margin:0 0 12px; }
+  .tenue { color:var(--tenue); }
+  header { display:flex; flex-wrap:wrap; gap:8px 20px; align-items:center; padding:12px 20px; border-bottom:1px solid var(--riga); }
+  header .tenue { margin-right:auto; }
+  main { display:grid; grid-template-columns:minmax(0,1fr) 400px; gap:20px; padding:20px; align-items:start; }
+  @media (max-width:950px) { main { grid-template-columns:minmax(0,1fr); } }
+
+  /* scelta del colore */
+  #colori { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:12px; }
+  #colori button { display:flex; align-items:center; gap:8px; }
+  #colori i { width:16px; height:16px; border-radius:50%; border:1px solid #0005; background:var(--c); }
+  #colori [aria-pressed=true] { background:var(--inchiostro); color:var(--foglio); }
+
+  /* video */
+  #schermo { display:block; width:100%; max-height:68vh; object-fit:contain; background:#111; border-radius:4px; cursor:move; touch-action:none; }
+  #esito { display:flex; align-items:center; min-height:64px; padding:8px 0; font-size:26px; font-weight:600; overflow-wrap:anywhere; }
+  #esito.ok { color:var(--ok); } #esito.errore { color:var(--errore); }
+  .comandi { display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; margin-bottom:12px; }
+  .comandi label { display:flex; align-items:center; gap:8px; }
+
+  /* colonna a destra */
+  aside section { background:var(--foglio); border:1px solid var(--riga); border-radius:4px; padding:14px; margin-bottom:16px; }
+  ul { list-style:none; margin:0; padding:0; }
+  li { padding:8px 0; border-top:1px solid var(--riga); }
+  #lista { max-height:52vh; overflow:auto; }
+  #lista li { display:flex; align-items:center; gap:6px; }
+  #lista span { flex:1; min-width:0; overflow-wrap:anywhere; }
+  #lista b { min-width:28px; text-align:center; font-variant-numeric:tabular-nums; }
+  #lista button { min-height:32px; width:36px; padding:0; }
+  #dubbi { max-height:46vh; overflow:auto; }
+  #dubbi li { display:flex; gap:12px; }
+  #dubbi img { width:96px; align-self:start; border-radius:4px; }
+  #dubbi div { flex:1; min-width:0; display:grid; gap:6px; }
+  #dubbi button { min-height:34px; text-align:left; }
+  input[type=text] { width:100%; min-height:38px; padding:0 10px; border:1px solid var(--tenue); border-radius:4px; background:#fff; }
+  #ultima { width:100%; max-width:200px; display:block; border-radius:9px; margin:0 auto; }
+</style>
+</head>
+
+<!-- ═════════ 2. PAGINA ═════════ -->
+<body>
+<header>
+  <h1>Scanner carte</h1>
+  <span class="tenue" id="conteggio"></span>
+  <button id="annulla">Annulla ultima (Backspace)</button>
+  <button id="esporta" class="forte">Esporta per Netdeckable</button>
+</header>
+
+<main>
+  <div>
+    <div id="colori" role="group" aria-label="Colore che stai scansionando"></div>
+    <canvas id="schermo" width="1280" height="720"></canvas>
+    <div id="esito" role="status">Scegli il colore che vuoi scansionare</div>
+    <div class="comandi">
+      <button id="avvia" class="forte">Avvia webcam</button>
+      <button id="pausa" disabled>Pausa (Spazio)</button>
+      <select id="webcam" aria-label="Webcam" hidden></select>
+      <button id="ruota">Ruota immagine</button>
+      <label>Riquadro <input id="misura" type="range" min="20" max="98" step="0.5"></label>
+      <label><input id="suoni" type="checkbox" checked> Suoni</label>
+    </div>
+    <p class="tenue">Regola il riquadro finché combacia con la carta: trascinalo sul video e usa il cursore per la grandezza. Poi metti le carte una sopra l'altra nello stesso punto. Ogni volta che la mano passa, lo scanner conta una carta nuova.</p>
+  </div>
+  <aside>
+    <section id="boxUltima" hidden><h2>Ultima carta</h2><img id="ultima" alt=""></section>
+    <section id="boxDubbi" hidden><h2>Da controllare (<span id="nDubbi"></span>)</h2><ul id="dubbi"></ul></section>
+    <section>
+      <h2>Carte scansionate</h2>
+      <input id="cerca" type="text" placeholder="Cerca nella lista" aria-label="Cerca nella lista">
+      <ul id="lista"></ul>
+      <div class="comandi" style="margin:12px 0 0"><button id="svuota">Svuota</button></div>
+    </section>
+  </aside>
+</main>
+
+<!-- ═════════ 3. MOTORE ═════════
+  Idea: di ogni carta si guarda solo l'illustrazione, in bianco e nero.
+   a) "impronta" di 64 bit: confronto velocissimo, sceglie le candidate
+   b) "miniatura" 28x20: confronto preciso, decide la vincitrice
+  La carta può essere un po' spostata, storta, più vicina: si provano tante posizioni. -->
+<script id="motore">
+const CARTA_L = 88, CARTA_A = 123                       // misura di lavoro della carta (pixel)
+const MINI_L = 28, MINI_A = 20, MINI = MINI_L * MINI_A   // misura della miniatura
+const ART_L = .82 * CARTA_L, ART_A = .43 * CARTA_A, ART_Y = (.335 - .5) * CARTA_A // dove sta l'illustrazione
+const SOGLIA = .88, SOGLIA_ALTA = .91, DISTACCO = .05    // quanto deve essere sicuro (alta = quando si cerca in zona ampia o negli altri colori)
+
+// Da immagine a colori a bianco e nero leggermente sfocato
+function grigio(rgba, l, a) {
+  const g = new Float32Array(l * a), out = new Float32Array(l * a)
+  for (let i = 0, j = 0; i < g.length; i++, j += 4) g[i] = .299 * rgba[j] + .587 * rgba[j + 1] + .114 * rgba[j + 2]
+  for (let y = 0; y < a; y++) for (let x = 0; x < l; x++) {
+    let s = 0, n = 0
+    for (let yy = Math.max(0, y - 1); yy <= Math.min(a - 1, y + 1); yy++)
+      for (let xx = Math.max(0, x - 1); xx <= Math.min(l - 1, x + 1); xx++) { s += g[yy * l + xx]; n++ }
+    out[y * l + x] = s / n
+  }
+  return { d: out, l, a }
+}
+
+// Legge l'illustrazione come griglia nx per ny. posa = centro x, centro y, scala, angolo
+function leggi(img, posa, nx, ny, out) {
+  const [cx, cy, s, ang] = posa, c = Math.cos(ang) * s, k = Math.sin(ang) * s, { d, l, a } = img
+  for (let j = 0, i = 0; j < ny; j++) {
+    const v = ART_Y + ((j + .5) / ny - .5) * ART_A
+    for (let q = 0; q < nx; q++, i++) {
+      const u = ((q + .5) / nx - .5) * ART_L
+      let x = cx + c * u - k * v, y = cy + k * u + c * v
+      x = x < 0 ? 0 : x > l - 1.001 ? l - 1.001 : x; y = y < 0 ? 0 : y > a - 1.001 ? a - 1.001 : y
+      const xi = x | 0, yi = y | 0, fx = x - xi, fy = y - yi, p = yi * l + xi
+      out[i] = (d[p] * (1 - fx) + d[p + 1] * fx) * (1 - fy) + (d[p + l] * (1 - fx) + d[p + l + 1] * fx) * fy
+    }
+  }
+  return out
+}
+
+// Impronta: 64 sì/no sulle forme principali dell'immagine (trasformata coseno 8x8)
+const N = 24, COS = Array.from({ length: 9 }, (_, f) => Float32Array.from({ length: N }, (_, i) => Math.cos(Math.PI * f * (i + .5) / N)))
+const bufH = new Float32Array(N * N), righe = new Float32Array(N * 8), coef = new Float32Array(64)
+function impronta(img, posa) {
+  leggi(img, posa, N, N, bufH)
+  for (let y = 0; y < N; y++) for (let f = 0; f < 8; f++) {
+    let s = 0; const w = COS[f]; for (let x = 0; x < N; x++) s += bufH[y * N + x] * w[x]
+    righe[y * 8 + f] = s
+  }
+  for (let g = 0; g < 8; g++) for (let f = 0; f < 8; f++) {
+    // la casella 0,0 è solo la luminosità media: al suo posto si usa una forma in più
+    const gg = g || f ? g : 8; let s = 0; const w = COS[gg]
+    for (let y = 0; y < N; y++) s += righe[y * 8 + f] * w[y]
+    coef[g * 8 + f] = s
+  }
+  const med = Float32Array.from(coef).sort()[32]
+  let a = 0, b = 0
+  for (let i = 0; i < 32; i++) { if (coef[i] > med) a |= 1 << i; if (coef[i + 32] > med) b |= 1 << i }
+  return [a, b]
+}
+
+// Miniatura resa indipendente da luce e contrasto
+function normalizza(v) {
+  let m = 0, q = 0; for (const x of v) m += x; m /= v.length
+  for (let i = 0; i < v.length; i++) { v[i] -= m; q += v[i] * v[i] }
+  q = Math.sqrt(q) || 1; for (let i = 0; i < v.length; i++) v[i] /= q
+  return v
+}
+const bufM = new Float32Array(MINI)
+const somiglianza = (img, posa, mini, da) => { // 1 = identica, 0 = niente in comune
+  normalizza(leggi(img, posa, MINI_L, MINI_A, bufM)); let s = 0
+  for (let i = 0; i < MINI; i++) s += bufM[i] * mini[da + i]
+  return s
+}
+
+// Scheda di una carta da salvare: impronta + miniatura
+const POSA_FERMA = [(CARTA_L - 1) / 2, (CARTA_A - 1) / 2, 1, 0]
+function scheda(rgba) {
+  const img = grigio(rgba, CARTA_L, CARTA_A)
+  return { h: impronta(img, POSA_FERMA), m: Uint8Array.from(leggi(img, POSA_FERMA, MINI_L, MINI_A, new Float32Array(MINI))) }
+}
+
+// Posizioni da provare attorno all'ultima buona
+function pose(base, ampia) {
+  const out = [], G = Math.PI / 180, r = ampia ? 4 : 2
+  for (const giro of ampia ? [0, Math.PI] : [0]) for (const s of [.94, 1, 1.06]) for (const g of ampia ? [-8, -4, 0, 4, 8] : [-4, 0, 4])
+    for (let y = -r; y <= r; y++) for (let x = -r; x <= r; x++) out.push([base[0] + x * 3, base[1] + y * 3, base[2] * s, base[3] + g * G + giro])
+  return out
+}
+
+const bit = v => { v -= v >>> 1 & 0x55555555; v = (v & 0x33333333) + (v >>> 2 & 0x33333333); return Math.imul(v + (v >>> 4) & 0x0f0f0f0f, 0x01010101) >>> 24 }
+
+/* Cerca la carta. db = { h0, h1, mini, nomi }, indici = carte del colore scelto
+   Risponde { ok, i, voto, posa, candidate } */
+function riconosci(img, db, indici, base, ampia, soglia) {
+  const P = pose(base, ampia), n = P.length, A = new Int32Array(n), B = new Int32Array(n)
+  P.forEach((p, j) => { [A[j], B[j]] = impronta(img, p) })
+  // a) distanza minima fra impronte, per ogni carta
+  const dist = new Uint8Array(indici.length), dove = new Uint16Array(indici.length), quante = new Uint32Array(65)
+  for (let q = 0; q < indici.length; q++) {
+    const i = indici[q], h0 = db.h0[i], h1 = db.h1[i]; let m = 65, w = 0
+    for (let j = 0; j < n; j++) { const d = bit(h0 ^ A[j]) + bit(h1 ^ B[j]); if (d < m) { m = d; w = j } }
+    dist[q] = m; dove[q] = w; quante[m]++
+  }
+  let lim = 0, tot = 0; while (lim < 64 && (tot += quante[lim]) < 80) lim++
+  const scelte = []
+  for (let q = 0; q < indici.length && scelte.length < 400; q++) if (dist[q] <= lim) {
+    const i = indici[q], posa = P[dove[q]]; scelte.push({ i, posa, voto: somiglianza(img, posa, db.mini, i * MINI) })
+  }
+  // b) le migliori 16 si controllano con precisione, aggiustando la posizione poco a poco
+  scelte.sort((x, y) => y.voto - x.voto)
+  const finali = scelte.slice(0, 16)
+  for (const c of finali) for (let passo = [1.5, 1.5, .03, .035], giro = 0; giro < 4; giro++) {
+    for (let k = 0; k < 4; k++) for (const segno of [1, -1]) {
+      const p = [...c.posa]; p[k] += passo[k] * segno; const v = somiglianza(img, p, db.mini, c.i * MINI)
+      if (v > c.voto) { c.voto = v; c.posa = p; break }
+    }
+    if (giro) passo = passo.map(x => x / 2)
+  }
+  finali.sort((x, y) => y.voto - x.voto)
+  const candidate = finali.filter((c, k) => finali.findIndex(d => db.nomi[d.i] === db.nomi[c.i]) === k) // un solo posto per nome
+  const [prima, seconda] = candidate
+  if (!prima) return { ok: false, voto: 0, candidate }
+  return { ...prima, ok: prima.voto >= soglia && prima.voto - (seconda?.voto ?? 0) >= DISTACCO, candidate }
+}
+
+// Apre il file binario di un colore: prima tutte le impronte (2 numeri a carta), poi tutte le miniature
+function apriImpronte(bin) {
+  const n = bin.byteLength / (8 + MINI), h = new Int32Array(bin, 0, n * 2), m = new Uint8Array(bin, n * 8)
+  const out = { h0: new Int32Array(n), h1: new Int32Array(n), mini: new Float32Array(n * MINI) }
+  for (let i = 0; i < n; i++) { out.h0[i] = h[i * 2]; out.h1[i] = h[i * 2 + 1]; out.mini.set(normalizza(Float32Array.from(m.subarray(i * MINI, (i + 1) * MINI))), i * MINI) }
+  return out
+}
+
+// In che mazzetto va la carta: W U B R G, M = multicolore, C = incolore/artefatti, T = terre
+function gruppo(c) {
+  const f = c.card_faces?.[0], col = c.colors ?? f?.colors ?? []
+  if (!col.length && /\bLand\b/.test(f?.type_line || c.type_line || '')) return 'T'
+  return col.length > 1 ? 'M' : col[0] || 'C'
+}
+</script>
+
+<script>
+const $ = id => document.getElementById(id)
+
+// ═════════ 4. ARCHIVIO (dentro il browser) ═════════
+const apriDb = new Promise((ok, no) => {
+  const r = indexedDB.open('scanner-carte', 2)
+  r.onupgradeneeded = () => { // la v0.1 teneva qui le impronte: si liberano
+    const d = r.result.objectStoreNames
+    if (d.contains('impronte')) r.result.deleteObjectStore('impronte')
+    if (!d.contains('stato')) r.result.createObjectStore('stato')
+  }
+  r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error)
+})
+const archivio = async (nome, modo, fai) => {
+  const t = (await apriDb).transaction(nome, modo), r = fai(t.objectStore(nome))
+  return new Promise((ok, no) => { t.oncomplete = () => ok(r.result); t.onerror = t.onabort = () => no(t.error) })
+}
+const leggiStato = k => archivio('stato', 'readonly', s => s.get(k))
+const salvaStato = (k, v) => archivio('stato', 'readwrite', s => s.put(v, k))
+
+// ═════════ 5. IMPRONTE ═════════
+const IMPRONTE = 'https://raw.githubusercontent.com/baiaibrido/mtg-deck-matcher/impronte/'
+const GRUPPI = ['W', 'U', 'B', 'R', 'G', 'M', 'C', 'T']
+const blocchi = {} // colori già scaricati in questa sessione
+let db = { nomi: [], id: [] }, perColore = {}
+
+async function scaricaColore(c) {
+  if (blocchi[c]) return
+  const prendi = async (file, come) => { const r = await fetch(IMPRONTE + file); if (!r.ok) throw new Error('risposta ' + r.status); return r[come]() }
+  const [info, bin] = await Promise.all([prendi(c + '.json', 'json'), prendi(c + '.bin', 'arrayBuffer')])
+  if (bin.byteLength !== info.nomi.length * (8 + MINI)) throw new Error('file in aggiornamento, riprova fra qualche minuto')
+  blocchi[c] = { ...info, ...apriImpronte(bin) }
+}
+
+// Unisce i colori scaricati in un'unica tabella
+function unisci() {
+  const pronti = Object.entries(blocchi), n = pronti.reduce((s, [, b]) => s + b.nomi.length, 0)
+  db = { nomi: [], id: [], h0: new Int32Array(n), h1: new Int32Array(n), mini: new Float32Array(n * MINI) }
+  perColore = { tutte: Array.from({ length: n }, (_, i) => i) }
+  let p = 0
+  for (const [c, b] of pronti) {
+    perColore[c] = b.nomi.map((_, k) => p + k)
+    for (let k = 0; k < b.nomi.length; k++) { db.nomi.push(b.nomi[k]); db.id.push(b.id[k]) }
+    db.h0.set(b.h0, p); db.h1.set(b.h1, p); db.mini.set(b.mini, p * MINI); p += b.nomi.length
+  }
+}
+const immagine = id => `https://cards.scryfall.io/small/front/${id[0]}/${id[1]}/${id}.jpg`
+
+// ═════════ 6. WEBCAM ═════════
+const COLORI = [['W', 'Bianco', '#f5eec2'], ['U', 'Blu', '#2f7fc4'], ['B', 'Nero', '#3a3532'], ['R', 'Rosso', '#d0472f'], ['G', 'Verde', '#2f8a4e'],
+  ['M', 'Multicolore', '#d9b23c'], ['C', 'Artefatti e incolori', '#a9a7a2'], ['T', 'Terre', '#a0765a'], ['tutte', 'Tutte (circa 30 MB)', 'conic-gradient(#f5eec2,#2f7fc4,#3a3532,#d0472f,#2f8a4e,#f5eec2)']]
+const opz = { colore: '', giri: 0, misura: 80, x: .5, y: .5, webcam: '', suoni: true } // riquadro: misura = altezza in % del video
+const salvaOpz = () => salvaStato('opzioni', { ...opz })
+
+const LAV_L = 140, LAV_A = 176, CENTRO = [(LAV_L - 1) / 2, (LAV_A - 1) / 2, 1, 0] // zona guardata: la carta più un margine attorno
+const video = Object.assign(document.createElement('video'), { muted: true, playsInline: true })
+const quadro = $('schermo').getContext('2d')
+const lavoro = Object.assign(document.createElement('canvas'), { width: LAV_L, height: LAV_A }).getContext('2d', { willReadFrequently: true })
+lavoro.imageSmoothingQuality = 'high'
+
+let pronto = false // le impronte del colore scelto sono arrivate
+let attivo = false, inPausa = false, posa = CENTRO, prima = null, letta = null, fermi = 0, tentativi = 0, verde = 0, partita = false
+
+const misureSchermo = () => opz.giri % 2 ? [video.videoHeight, video.videoWidth] : [video.videoWidth, video.videoHeight]
+function riquadro() { // posizione della guida sullo schermo, in pixel
+  const [l, a] = misureSchermo(), h = a * opz.misura / 100, w = h * 63 / 88
+  return { x: opz.x * l - w / 2, y: opz.y * a - h / 2, w, h }
+}
+
+// Quanto è cambiata la scena fra due fotogrammi (0 = uguale). Si toglie la luce media: la webcam la cambia da sola
+function cambio(a, b) {
+  let ma = 0, mb = 0, s = 0, n = 0
+  for (let i = 0; i < a.length; i += 7) { ma += a[i]; mb += b[i]; n++ }
+  ma /= n; mb /= n
+  for (let i = 0; i < a.length; i += 7) s += Math.abs(a[i] - ma - b[i] + mb)
+  return s / n
+}
+
+function fotogramma() {
+  if (!attivo) return
+  const [l, a] = misureSchermo(), cv = quadro.canvas
+  if (cv.width !== l || cv.height !== a) { cv.width = l; cv.height = a }
+  quadro.save(); quadro.translate(l / 2, a / 2); quadro.rotate(opz.giri * Math.PI / 2)
+  quadro.drawImage(video, -video.videoWidth / 2, -video.videoHeight / 2); quadro.restore()
+
+  const r = riquadro(), k = r.w / CARTA_L
+  lavoro.fillRect(0, 0, LAV_L, LAV_A)
+  lavoro.drawImage(cv, r.x + r.w / 2 - LAV_L * k / 2, r.y + r.h / 2 - LAV_A * k / 2, LAV_L * k, LAV_A * k, 0, 0, LAV_L, LAV_A)
+  if (pronto && !inPausa) guarda(grigio(lavoro.getImageData(0, 0, LAV_L, LAV_A).data, LAV_L, LAV_A))
+
+  quadro.lineWidth = Math.max(3, a / 200); quadro.strokeStyle = performance.now() < verde ? '#35d07a' : '#fff'
+  quadro.strokeRect(r.x, r.y, r.w, r.h)
+  video.requestVideoFrameCallback(fotogramma)
+}
+
+/* Decide cosa fare a ogni fotogramma:
+   carta già letta  -> aspetta che la scena cambi molto (mano o carta nuova)
+   scena ferma      -> prova a riconoscere, allargando la ricerca a ogni tentativo
+   tutti falliti    -> la mette in "Da controllare" e va avanti */
+function guarda(img) {
+  const mosso = prima ? cambio(img.d, prima) : 99
+  prima = img.d
+  if (letta) { if (cambio(img.d, letta) < 14) return; letta = null; fermi = tentativi = 0 }
+  if (mosso > 5) { fermi = tentativi = 0; return }
+  if (++fermi < 2) return
+  const indici = perColore[opz.colore]
+  //            carte da guardare, zona ampia?, soglia
+  const PROVE = [[indici, false, SOGLIA], [indici, true, SOGLIA_ALTA], [indici, false, SOGLIA], [perColore.tutte, false, SOGLIA_ALTA], [perColore.tutte, true, SOGLIA_ALTA]]
+  const [quali, ampia, soglia] = PROVE[tentativi]
+  const e = riconosci(img, db, quali, ampia ? CENTRO : posa, ampia, soglia)
+  if (e.ok) {
+    if (Math.abs(e.posa[3]) < 1) posa = e.posa // la prossima si cerca prima qui
+    letta = img.d; partita = true; aggiungi(e.i)
+  } else if (tentativi === 1) { guarda.candidate = e.candidate }
+  if (!e.ok && ++tentativi === PROVE.length) {
+    letta = img.d; posa = CENTRO
+    // finché non ha letto la prima carta, può essere il tavolo vuoto: non segna nulla
+    if (!partita) return esito('Metti una carta nel riquadro. Se c\'è già, regola il riquadro o la luce')
+    nuovoDubbio([...e.candidate.slice(0, 2), ...(guarda.candidate || []).slice(0, 2)])
+  }
+}
+
+async function avviaWebcam() {
+  try {
+    attivo = false; video.srcObject?.getTracks().forEach(t => t.stop())
+    const s = await navigator.mediaDevices.getUserMedia({ video: { width: { ideal: 1920 }, height: { ideal: 1080 }, frameRate: { ideal: 30 }, ...(opz.webcam ? { deviceId: { ideal: opz.webcam } } : {}) } })
+    video.srcObject = s; await video.play()
+    s.getVideoTracks()[0].onended = () => { attivo = false; esito('Webcam scollegata', 'errore'); $('pausa').disabled = true }
+    const usata = s.getVideoTracks()[0].getSettings().deviceId
+    const elenco = (await navigator.mediaDevices.enumerateDevices()).filter(d => d.kind === 'videoinput')
+    $('webcam').replaceChildren(...elenco.map(d => new Option(d.label || 'Webcam', d.deviceId, false, d.deviceId === usata)))
+    $('webcam').hidden = elenco.length < 2; $('avvia').hidden = true; $('pausa').disabled = false
+    ricomincia(); attivo = true; metteInPausa(false); video.requestVideoFrameCallback(fotogramma)
+  } catch (e) {
+    $('avvia').hidden = false
+    esito(e.name === 'NotAllowedError' ? 'Chrome non ha il permesso di usare la webcam' : e.name === 'NotReadableError' ? 'Webcam occupata da un altro programma (OBS?)' : 'Nessuna webcam trovata', 'errore')
+  }
+}
+const ricomincia = () => { posa = CENTRO; prima = letta = null; fermi = tentativi = 0; partita = false }
+function metteInPausa(v) { inPausa = v; if (!v) ricomincia(); $('pausa').textContent = v ? 'Riprendi (Spazio)' : 'Pausa (Spazio)'; esito(v ? 'In pausa' : pronto ? 'Metti una carta nel riquadro' : 'Scegli il colore che vuoi scansionare') }
+
+let audio
+function suona(...note) { // ogni nota: [frequenza, durata]
+  if (!opz.suoni) return
+  audio ??= new AudioContext(); let t = audio.currentTime
+  for (const [f, d] of note) {
+    const o = audio.createOscillator(), g = audio.createGain(); o.frequency.value = f
+    g.gain.setValueAtTime(.2, t); g.gain.exponentialRampToValueAtTime(.001, t + d); o.connect(g).connect(audio.destination); o.start(t); o.stop(t + d); t += d
+  }
+}
+function esito(testo, tipo = '') { $('esito').textContent = testo; $('esito').className = tipo }
+
+// ═════════ 7. COLLEZIONE ═════════
+let carte = {}, storia = [], dubbi = [] // carte = { nome: copie }, storia = per "Annulla ultima"
+const salva = () => salvaStato('collezione', { carte, storia: storia.slice(-200), dubbi }).catch(() => esito('Non riesco a salvare: esporta subito la lista', 'errore'))
+
+function aggiungi(i) {
+  const nome = db.nomi[i], uguale = storia.at(-1)?.nome === nome
+  carte[nome] = (carte[nome] || 0) + 1; storia.push({ nome }); verde = performance.now() + 400
+  esito(uguale ? `${nome}, copia ${carte[nome]}` : nome, 'ok')
+  suona(...(uguale ? [[880, .07], [1175, .09]] : [[880, .08]])) // doppio suono = uguale alla precedente
+  $('ultima').src = immagine(db.id[i]); $('ultima').alt = nome; $('boxUltima').hidden = false
+  salva(); disegna()
+}
+function nuovoDubbio(candidate) {
+  const id = Date.now()
+  dubbi.push({ id, foto: lavoro.canvas.toDataURL('image/jpeg', .85), nomi: [...new Set(candidate.map(c => db.nomi[c.i]))] })
+  storia.push({ dubbio: id }); esito('Non sicura: messa in "Da controllare"', 'errore'); suona([220, .2]); salva(); disegna()
+}
+function annullaUltima() {
+  const u = storia.pop(); if (!u) return
+  if (u.dubbio) dubbi = dubbi.filter(d => d.id !== u.dubbio); else cambiaCopie(u.nome, -1)
+  esito(u.nome ? `Tolta: ${u.nome}` : 'Tolta dalle carte da controllare'); salva(); disegna()
+}
+function cambiaCopie(nome, q) { carte[nome] = (carte[nome] || 0) + q; if (carte[nome] <= 0) delete carte[nome] }
+function risolvi(id, nome) {
+  dubbi = dubbi.filter(d => d.id !== id); storia = storia.filter(s => s.dubbio !== id)
+  if (nome) { cambiaCopie(nome, 1); storia.push({ nome }) }
+  salva(); disegna()
+}
+
+const crea = (tag, prop, ...figli) => { const e = Object.assign(document.createElement(tag), prop); e.append(...figli); return e }
+function disegna() {
+  const nomi = Object.keys(carte), tot = nomi.reduce((s, n) => s + carte[n], 0), filtro = $('cerca').value.toLowerCase()
+  $('conteggio').textContent = `${tot.toLocaleString('it')} carte, ${nomi.length.toLocaleString('it')} diverse`
+  $('esporta').disabled = !tot; $('annulla').disabled = !storia.length; $('svuota').disabled = !tot && !dubbi.length
+  // le più recenti in alto; si mostrano al massimo 100 righe per restare veloci
+  const recenti = [...new Set([...storia.slice(-200).reverse().map(s => s.nome).filter(n => n in carte), ...nomi.sort()])].filter(n => n.toLowerCase().includes(filtro))
+  $('lista').replaceChildren(...recenti.slice(0, 100).map(n => crea('li', {}, crea('span', { textContent: n }),
+    crea('button', { textContent: '−', ariaLabel: `Togli una copia di ${n}`, onclick() { cambiaCopie(n, -1); salva(); disegna() } }), crea('b', { textContent: carte[n] }),
+    crea('button', { textContent: '+', ariaLabel: `Aggiungi una copia di ${n}`, onclick() { cambiaCopie(n, 1); salva(); disegna() } }))),
+    ...(recenti.length > 100 ? [crea('li', { className: 'tenue', textContent: `Altre ${recenti.length - 100}: usa la ricerca` })] : []))
+  $('boxDubbi').hidden = !dubbi.length; $('nDubbi').textContent = dubbi.length
+  // se stai scrivendo un nome, la lista non si ridisegna sotto le dita
+  if (!$('dubbi').contains(document.activeElement) || document.activeElement.tagName !== 'INPUT') disegnaDubbi()
+}
+// Nome scritto a mano: lo controlla Scryfall, che corregge anche piccoli errori
+async function nomeGiusto(testo) {
+  if (!testo) return null
+  try {
+    const r = await fetch('https://api.scryfall.com/cards/named?fuzzy=' + encodeURIComponent(testo), { headers: { Accept: 'application/json' } })
+    return r.ok ? (await r.json()).name.split(' // ')[0] : null
+  } catch { return null }
+}
+function disegnaDubbi() {
+  $('dubbi').replaceChildren(...dubbi.slice(0, 30).map(d => crea('li', {}, crea('img', { src: d.foto, alt: 'Carta da controllare' }), crea('div', {},
+    ...d.nomi.map(n => crea('button', { textContent: n, onclick: () => risolvi(d.id, n) })),
+    crea('input', { type: 'text', placeholder: 'Oppure scrivi il nome', ariaLabel: 'Nome della carta', oninput() { this.setCustomValidity('') }, async onkeydown(ev) {
+      if (ev.key !== 'Enter') return
+      const n = await nomeGiusto(this.value.trim())
+      if (n) { this.blur(); risolvi(d.id, n) } else { this.setCustomValidity('Nome non trovato su Scryfall'); this.reportValidity() }
+    } }),
+    crea('button', { textContent: 'Scarta', onclick: () => risolvi(d.id) })))))
+}
+
+function esporta() { // formato che Netdeckable legge con "Importa da file"
+  const csv = 'Name,Quantity\n' + Object.keys(carte).sort().map(n => `"${n.replaceAll('"', '""')}",${carte[n]}`).join('\n')
+  const a = crea('a', { href: URL.createObjectURL(new Blob(['﻿' + csv], { type: 'text/csv' })), download: `collezione-${new Date().toLocaleDateString('sv')}.csv` })
+  a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000)
+  if (dubbi.length) esito(`Esportata. Restano ${dubbi.length} carte da controllare, non incluse`)
+}
+
+// ── Pulsanti e avvio ──
+async function scegliColore(c) {
+  opz.colore = c; pronto = false; ricomincia(); salvaOpz()
+  for (const b of $('colori').children) b.setAttribute('aria-pressed', b.value === c)
+  esito('Carico le impronte…')
+  try {
+    await Promise.all((c === 'tutte' ? GRUPPI : [c]).map(scaricaColore))
+    if (opz.colore !== c) return // nel frattempo hai scelto un altro colore
+    unisci(); pronto = true
+    esito(attivo ? inPausa ? 'In pausa' : 'Metti una carta nel riquadro' : 'Pronto: avvia la webcam')
+  } catch (e) { if (opz.colore === c) esito(`Impronte non scaricate (${e.message}). Controlla internet e ripremi il colore`, 'errore') }
+}
+
+$('avvia').onclick = avviaWebcam
+$('pausa').onclick = () => metteInPausa(!inPausa)
+$('annulla').onclick = annullaUltima
+$('esporta').onclick = esporta
+$('cerca').oninput = disegna
+$('webcam').onchange = e => { opz.webcam = e.target.value; salvaOpz(); avviaWebcam() }
+$('ruota').onclick = () => { opz.giri = (opz.giri + 1) % 4; ricomincia(); salvaOpz() }
+$('misura').oninput = e => { opz.misura = +e.target.value; ricomincia(); salvaOpz() }
+$('suoni').onchange = e => { opz.suoni = e.target.checked; salvaOpz() }
+$('svuota').onclick = () => { if (confirm('Cancellare tutte le carte scansionate? Non si può annullare. Se non l\'hai fatto, esporta prima.')) { carte = {}; storia = []; dubbi = []; salva(); disegna() } }
+$('schermo').onpointerdown = e => e.target.setPointerCapture(e.pointerId)
+$('schermo').onpointermove = e => { // trascina il riquadro
+  if (!e.buttons || !attivo) return
+  const b = e.target.getBoundingClientRect(), cv = e.target, s = Math.min(b.width / cv.width, b.height / cv.height), lim = v => Math.min(.95, Math.max(.05, v))
+  opz.x = lim(opz.x + e.movementX / s / cv.width); opz.y = lim(opz.y + e.movementY / s / cv.height); ricomincia(); salvaOpz()
+}
+document.onkeydown = e => {
+  if (e.target.matches('input[type=text], select')) return
+  if (e.key === 'Backspace') { e.preventDefault(); annullaUltima() }
+  if (e.key === ' ' && attivo) { e.preventDefault(); metteInPausa(!inPausa) }
+}
+
+;(async () => {
+  Object.assign(opz, await leggiStato('opzioni'))
+  const c = await leggiStato('collezione'); if (c) ({ carte, storia, dubbi } = c)
+  $('misura').value = opz.misura; $('suoni').checked = opz.suoni
+  $('colori').append(...COLORI.map(([v, testo, tinta]) => { const b = crea('button', { value: v, onclick: () => { scegliColore(v); b.blur() } }, crea('i', {}), testo); b.style.setProperty('--c', tinta); return b }))
+  disegna()
+  if (opz.colore && opz.colore !== 'tutte') scegliColore(opz.colore) // riparte dall'ultimo colore usato
+})().catch(e => { document.body.prepend('Il browser non permette di salvare i dati (' + e.message + '). Apri il file con Chrome, non in incognito.') })
+</script>
+</body>
+</html>
