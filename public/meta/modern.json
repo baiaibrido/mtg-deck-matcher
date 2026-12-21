@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20",
- "prevDate": "2026-12-19",
+ "updated": "2026-12-21",
+ "prevDate": "2026-12-20",
  "source": "MTGODecklistCache",
  "period": "ultimi 2 mesi",
  "sourceNote": "tornei MTGO, melee.gg e CardsRealm",
- "decksAnalyzed": 5953,
+ "decksAnalyzed": 5854,
  "unknownPct": 0.4,
  "rogue": [
   {
@@ -316,6 +316,48 @@
    ]
   },
   {
+   "id": "modern-rogue-izzet-control",
+   "name": "Izzet Control",
+   "rogue": true,
+   "results": 1,
+   "best": "5-0",
+   "signature": "Divining Duelist",
+   "share": 0.2,
+   "title": "thepensword · Modern League (5-0)",
+   "url": "https://www.mtgo.com/decklist/modern-league-2026-12-0811337#deck_thepensword",
+   "main": [
+    "2 Blood Moon",
+    "2 Consult the Star Charts",
+    "3 Counterspell",
+    "4 Divining Duelist",
+    "4 Flame of Anor",
+    "2 Flare of Denial",
+    "4 Flooded Strand",
+    "2 Galvanic Discharge",
+    "5 Island",
+    "4 Lightning Bolt",
+    "1 Lórien Revealed",
+    "1 Misty Rainforest",
+    "4 Scalding Tarn",
+    "2 Sink into Stupor",
+    "2 Snapcaster Mage",
+    "2 Spell Snare",
+    "3 Splinter Twin",
+    "4 Steam Vents",
+    "4 Tamiyo, Inquisitive Student",
+    "2 Thundering Falls",
+    "4 Thundertrap Trainer"
+   ],
+   "side": [
+    "4 Consign to Memory",
+    "1 Fire Magic",
+    "2 Meltdown",
+    "3 Mystical Dispute",
+    "3 Obsidian Charmaw",
+    "2 Relic of Progenitus"
+   ]
+  },
+  {
    "id": "modern-rogue-grixis-wizards",
    "name": "Grixis Wizards",
    "rogue": true,
@@ -499,53 +541,6 @@
     "1 Scavenging Ooze",
     "1 Soulless Jailer"
    ]
-  },
-  {
-   "id": "modern-rogue-sultai-reanimator",
-   "name": "Sultai Reanimator",
-   "rogue": true,
-   "results": 1,
-   "best": "5-0",
-   "signature": "Gran-Gran",
-   "share": 0,
-   "title": "TomCairns · Modern League (5-0)",
-   "url": "https://www.mtgo.com/decklist/modern-league-2026-12-0911337#deck_TomCairns",
-   "main": [
-    "3 Abhorrent Oculus",
-    "4 Archon of Cruelty",
-    "2 Bitter Triumph",
-    "1 Breeding Pool",
-    "1 Cephalid Coliseum",
-    "2 Emperor of Bones",
-    "3 Fallaji Archaeologist",
-    "4 Fatal Push",
-    "4 Flare of Denial",
-    "4 Gran-Gran",
-    "1 Island",
-    "1 Misty Rainforest",
-    "1 Otawara, Soaring City",
-    "4 Persist",
-    "4 Polluted Delta",
-    "4 Psychic Frog",
-    "2 Swamp",
-    "4 Thoughtseize",
-    "2 Undercity Sewers",
-    "1 Underground Mortuary",
-    "2 Unearth",
-    "4 Verdant Catacombs",
-    "2 Watery Grave"
-   ],
-   "side": [
-    "2 Boseiju, Who Endures",
-    "4 Consign to Memory",
-    "1 Culling Ritual",
-    "1 Engineered Explosives",
-    "1 Grist, the Hunger Tide",
-    "2 Mystical Dispute",
-    "2 Orcish Bowmasters",
-    "1 Requiting Hex",
-    "1 Surgical Extraction"
-   ]
   }
  ],
  "historyWeeks": [
@@ -569,7 +564,7 @@
     10.9,
     3.3,
     [
-     0,
+     null,
      0,
      0,
      0,
@@ -588,7 +583,7 @@
     34.6,
     28.3,
     [
-     31.7,
+     null,
      30.3,
      34.2,
      31.9,
@@ -607,7 +602,7 @@
     23.1,
     16.9,
     [
-     13.3,
+     null,
      17.4,
      15.3,
      20.3,
@@ -626,7 +621,7 @@
     18.4,
     12.7,
     [
-     19.2,
+     null,
      19.9,
      21.1,
      19.5,
@@ -645,7 +640,7 @@
     15.1,
     9.5,
     [
-     10.8,
+     null,
      12.9,
      9.8,
      8.7,
@@ -664,7 +659,7 @@
     12.1,
     6.6,
     [
-     0.8,
+     null,
      5,
      5.1,
      5.8,
@@ -683,7 +678,7 @@
     29.3,
     24.4,
     [
-     22.5,
+     null,
      25.2,
      22.7,
      25.1,
@@ -702,7 +697,7 @@
     31.1,
     26.4,
     [
-     19.2,
+     null,
      22.7,
      19.8,
      28.3,
@@ -721,7 +716,7 @@
     15.6,
     10.9,
     [
-     12.5,
+     null,
      11.8,
      10.7,
      11.3,
@@ -740,7 +735,7 @@
     6.7,
     2.1,
     [
-     0.8,
+     null,
      2.1,
      1.7,
      1.3,
@@ -761,7 +756,7 @@
     1,
     16.7,
     [
-     20,
+     null,
      18.5,
      20.9,
      13.8,
@@ -780,7 +775,7 @@
     2.6,
     12.3,
     [
-     20.8,
+     null,
      14.2,
      16.9,
      11.2,
@@ -799,7 +794,7 @@
     1.1,
     9.9,
     [
-     20,
+     null,
      13.1,
      15.8,
      9.9,
@@ -818,7 +813,7 @@
     1.3,
     9.8,
     [
-     17.5,
+     null,
      13,
      14.7,
      8.6,
@@ -837,7 +832,7 @@
     0.7,
     9.1,
     [
-     17.5,
+     null,
      13.1,
      15.5,
      9.2,
@@ -856,7 +851,7 @@
     0.7,
     9.1,
     [
-     17.5,
+     null,
      13.1,
      15.5,
      9.2,
@@ -875,7 +870,7 @@
     1.3,
     9.6,
     [
-     18.3,
+     null,
      13.5,
      15.7,
      9.6,
@@ -894,7 +889,7 @@
     3.1,
     11.1,
     [
-     19.2,
+     null,
      15.2,
      18.2,
      11.6,
@@ -913,7 +908,7 @@
     2.3,
     10.2,
     [
-     21.7,
+     null,
      16.3,
      16.5,
      11,
@@ -932,7 +927,7 @@
     2.7,
     10.6,
     [
-     6.7,
+     null,
      7.8,
      12.7,
      10.6,
@@ -1057,7 +1052,7 @@
    "name": "Rakdos Midrange",
    "share": 8.3,
    "tier": 1,
-   "count": 497,
+   "count": 485,
    "title": "GabbaGandalf · Modern League (5-0)",
    "url": "https://www.mtgo.com/decklist/modern-league-2026-12-1311337#deck_GabbaGandalf",
    "main": [
@@ -1091,7 +1086,7 @@
     "1 Steel Wrecking Ball"
    ],
    "history": [
-    0.8,
+    null,
     1.8,
     2.8,
     11.6,
@@ -1105,15 +1100,15 @@
     4.1
    ],
    "field": [
-    412,
-    327,
+    409,
+    325,
     43
    ],
    "mu": [
     [
      "Broodscale",
      54,
-     50,
+     49,
      2
     ],
     [
@@ -1124,7 +1119,7 @@
     ],
     [
      "Prowess",
-     38,
+     37,
      36,
      2
     ],
@@ -1148,7 +1143,7 @@
     ],
     [
      "Amulet Titan",
-     19,
+     18,
      14,
      0
     ],
@@ -1201,14 +1196,14 @@
      0
     ],
     [
-     "Samwise",
-     3,
+     "Devoted Combo",
+     8,
      2,
      0
     ],
     [
-     "Devoted Combo",
-     8,
+     "Samwise",
+     3,
      2,
      0
     ],
@@ -1231,9 +1226,9 @@
      0
     ],
     [
-     "Black Eldrazi",
+     "Necrodominance",
      1,
-     3,
+     2,
      0
     ],
     [
@@ -1243,33 +1238,21 @@
      0
     ],
     [
-     "Necrodominance",
+     "Black Eldrazi",
      1,
-     2,
+     3,
      0
     ],
     [
      "Azorius Blink",
-     3,
-     1,
-     0
-    ],
-    [
-     "Golgari Graveyard",
-     1,
      2,
+     1,
      0
     ],
     [
      "Jeskai Blink",
      1,
      2,
-     0
-    ],
-    [
-     "Hollow One",
-     2,
-     1,
      0
     ],
     [
@@ -1291,9 +1274,21 @@
      0
     ],
     [
+     "Golgari Graveyard",
+     1,
+     2,
+     0
+    ],
+    [
      "Simic Ritual",
      4,
      0,
+     0
+    ],
+    [
+     "Hollow One",
+     2,
+     1,
      0
     ],
     [
@@ -1327,7 +1322,7 @@
      0
     ]
    ],
-   "metaWr": 52.6,
+   "metaWr": 52.5,
    "core": [
     [
      "Mishra's Bauble",
@@ -1404,7 +1399,7 @@
     ],
     [
      "Fatal Push",
-     65,
+     66,
      1.2
     ],
     [
@@ -1429,12 +1424,12 @@
     ],
     [
      "Blood Moon",
-     43,
+     44,
      1
     ],
     [
      "Flare of Malice",
-     41,
+     40,
      3.5
     ],
     [
@@ -1448,20 +1443,20 @@
      1.1
     ]
    ],
-   "lists": 497,
+   "lists": 485,
    "conv": [
-    8.7,
-    9.2,
-    93
+    8.6,
+    9.1,
+    91
    ],
-   "prev": 8.6
+   "prev": 8.3
   },
   {
    "id": "modern-broodscale",
    "name": "Broodscale",
-   "share": 7.9,
+   "share": 7.8,
    "tier": 1,
-   "count": 473,
+   "count": 457,
    "title": "mlex · Modern League (5-0)",
    "url": "https://www.mtgo.com/decklist/modern-league-2026-11-3011337#deck_mlex",
    "main": [
@@ -1501,7 +1496,7 @@
     "1 Warping Wail"
    ],
    "history": [
-    17.5,
+    null,
     13.1,
     15.4,
     9.2,
@@ -1515,14 +1510,14 @@
     0
    ],
    "field": [
-    513,
-    405,
+    509,
+    404,
     93
    ],
    "mu": [
     [
      "Rakdos Midrange",
-     50,
+     49,
      54,
      2
     ],
@@ -1540,13 +1535,13 @@
     ],
     [
      "Azorius Control",
-     38,
+     36,
      41,
      42
     ],
     [
      "Affinity",
-     29,
+     28,
      30,
      2
     ],
@@ -1655,13 +1650,7 @@
     [
      "Grixis Affinity",
      3,
-     3,
-     0
-    ],
-    [
-     "Golgari Graveyard",
-     4,
-     0,
+     2,
      0
     ],
     [
@@ -1677,6 +1666,12 @@
      0
     ],
     [
+     "Golgari Graveyard",
+     4,
+     0,
+     0
+    ],
+    [
      "Cosmo Fling",
      2,
      2,
@@ -1689,12 +1684,6 @@
      0
     ],
     [
-     "Hollow One",
-     2,
-     3,
-     0
-    ],
-    [
      "Burn",
      3,
      0,
@@ -1703,6 +1692,12 @@
     [
      "Simic Ritual",
      1,
+     3,
+     0
+    ],
+    [
+     "Hollow One",
+     2,
      3,
      0
     ],
@@ -1731,7 +1726,7 @@
      2
     ]
    ],
-   "metaWr": 53.5,
+   "metaWr": 53.4,
    "core": [
     [
      "Forest",
@@ -1829,7 +1824,7 @@
     ],
     [
      "Cavern of Souls",
-     38,
+     39,
      1
     ],
     [
@@ -1838,20 +1833,20 @@
      1
     ]
    ],
-   "lists": 473,
+   "lists": 457,
    "conv": [
-    9,
-    12,
-    122
+    8.9,
+    11.8,
+    118
    ],
-   "prev": 8.1
+   "prev": 7.9
   },
   {
    "id": "modern-boros-energy",
    "name": "Boros Energy",
    "share": 7.3,
    "tier": 1,
-   "count": 435,
+   "count": 427,
    "title": "HAKUmtg7gLmn · Modern League (5-0)",
    "url": "https://www.mtgo.com/decklist/modern-league-2026-12-1311337#deck_HAKUmtg7gLmn",
    "main": [
@@ -1890,7 +1885,7 @@
     "2 Wrath of the Skies"
    ],
    "history": [
-    5,
+    null,
     6,
     5,
     5.6,
@@ -2000,14 +1995,14 @@
      0
     ],
     [
-     "Samwise",
-     2,
+     "Devoted Combo",
+     4,
      3,
      0
     ],
     [
-     "Devoted Combo",
-     4,
+     "Samwise",
+     2,
      3,
      0
     ],
@@ -2030,12 +2025,6 @@
      0
     ],
     [
-     "Golgari Graveyard",
-     2,
-     1,
-     0
-    ],
-    [
      "Jeskai Blink",
      4,
      5,
@@ -2048,15 +2037,21 @@
      0
     ],
     [
-     "Hollow One",
-     1,
+     "Golgari Graveyard",
      2,
+     1,
      0
     ],
     [
      "Simic Ritual",
      7,
      0,
+     0
+    ],
+    [
+     "Hollow One",
+     1,
+     2,
      0
     ],
     [
@@ -2157,34 +2152,34 @@
     ],
     [
      "Blood Moon",
-     59,
+     58,
      1.3
     ],
     [
      "Captain James T. Kirk",
-     50,
+     51,
      2.9
     ],
     [
      "Ranger-Captain of Eos",
-     47,
+     46,
      1.4
     ],
     [
      "Haliya, Guided by Light",
-     37,
+     36,
      1
     ],
     [
      "Windswept Heath",
      28,
-     2.9
+     2.8
     ]
    ],
-   "lists": 435,
+   "lists": 427,
    "conv": [
     7.6,
-    7.2,
+    7.3,
     73
    ],
    "prev": 7.3
@@ -2192,9 +2187,9 @@
   {
    "id": "modern-prowess",
    "name": "Prowess",
-   "share": 6.5,
+   "share": 6.6,
    "tier": 1,
-   "count": 389,
+   "count": 386,
    "title": "kogamo · Modern League (5-0)",
    "url": "https://www.mtgo.com/decklist/modern-league-2026-12-1211337#deck_kogamo",
    "main": [
@@ -2231,7 +2226,7 @@
     "3 Unholy Heat"
    ],
    "history": [
-    12.5,
+    null,
     10.5,
     9.8,
     7.1,
@@ -2246,14 +2241,14 @@
    ],
    "field": [
     303,
-    400,
+    399,
     30
    ],
    "mu": [
     [
      "Rakdos Midrange",
      36,
-     38,
+     37,
      2
     ],
     [
@@ -2419,15 +2414,15 @@
      2
     ],
     [
-     "Hollow One",
-     1,
-     2,
-     0
-    ],
-    [
      "Simic Ritual",
      1,
      5,
+     0
+    ],
+    [
+     "Hollow One",
+     1,
+     2,
      0
     ],
     [
@@ -2534,7 +2529,7 @@
     ],
     [
      "Unholy Heat",
-     37,
+     38,
      1.3
     ],
     [
@@ -2543,11 +2538,11 @@
      2.6
     ]
    ],
-   "lists": 389,
+   "lists": 386,
    "conv": [
     6.1,
     5.5,
-    56
+    55
    ],
    "prev": 6.5
   },
@@ -2556,7 +2551,7 @@
    "name": "Azorius Control",
    "share": 5.9,
    "tier": 1,
-   "count": 352,
+   "count": 346,
    "title": "nezumiz03 · SAF 5ML Modern (2st Place)",
    "url": "https://melee.gg/Decklist/View/c72b03c3-0612-46f5-94ff-b51f0102748a",
    "main": [
@@ -2602,7 +2597,7 @@
     "2 The Wandering Emperor"
    ],
    "history": [
-    5.8,
+    null,
     4,
     7,
     4.8,
@@ -2616,8 +2611,8 @@
     4.8
    ],
    "field": [
-    305,
-    270,
+    304,
+    267,
     113
    ],
    "mu": [
@@ -2630,7 +2625,7 @@
     [
      "Broodscale",
      41,
-     38,
+     36,
      42
     ],
     [
@@ -2647,7 +2642,7 @@
     ],
     [
      "Affinity",
-     15,
+     14,
      20,
      4
     ],
@@ -2712,15 +2707,15 @@
      0
     ],
     [
-     "Samwise",
-     3,
-     2,
-     0
-    ],
-    [
      "Devoted Combo",
      3,
      1,
+     0
+    ],
+    [
+     "Samwise",
+     3,
+     2,
      0
     ],
     [
@@ -2742,34 +2737,22 @@
      0
     ],
     [
-     "Black Eldrazi",
-     2,
-     1,
-     0
-    ],
-    [
-     "Grixis Affinity",
-     2,
-     3,
-     0
-    ],
-    [
      "Necrodominance",
      2,
      4,
      2
     ],
     [
-     "Azorius Blink",
-     3,
-     1,
+     "Grixis Affinity",
+     2,
+     2,
      0
     ],
     [
-     "Golgari Graveyard",
+     "Black Eldrazi",
      2,
      1,
-     2
+     0
     ],
     [
      "Jeskai Blink",
@@ -2784,10 +2767,16 @@
      0
     ],
     [
-     "Hollow One",
+     "Azorius Blink",
      3,
-     3,
+     1,
      0
+    ],
+    [
+     "Golgari Graveyard",
+     2,
+     1,
+     2
     ],
     [
      "Esper Reanimator",
@@ -2808,6 +2797,12 @@
      3
     ],
     [
+     "Hollow One",
+     3,
+     3,
+     0
+    ],
+    [
      "Yawgmoth",
      4,
      2,
@@ -2818,6 +2813,12 @@
      4,
      1,
      2
+    ],
+    [
+     "Hammer Time",
+     1,
+     6,
+     0
     ],
     [
      "Omnath Ritual",
@@ -2850,7 +2851,7 @@
     ],
     [
      "Silence",
-     4
+     3
     ],
     [
      "Day's Undoing",
@@ -2931,7 +2932,7 @@
     ],
     [
      "Mystic Gate",
-     54,
+     53,
      1
     ],
     [
@@ -2946,7 +2947,7 @@
     ],
     [
      "Floodfarm Verge",
-     45,
+     44,
      1
     ],
     [
@@ -2965,20 +2966,20 @@
      1.1
     ]
    ],
-   "lists": 352,
+   "lists": 346,
    "conv": [
     6.3,
-    7.7,
-    78
+    7.5,
+    75
    ],
-   "prev": 6
+   "prev": 5.9
   },
   {
    "id": "modern-affinity",
    "name": "Affinity",
    "share": 5.6,
    "tier": 1,
-   "count": 334,
+   "count": 329,
    "title": "suyasome · Modern League (5-0)",
    "url": "https://www.mtgo.com/decklist/modern-league-2026-12-1311337#deck_suyasome",
    "main": [
@@ -3015,7 +3016,7 @@
     "1 Whipflare"
    ],
    "history": [
-    6.7,
+    null,
     4.4,
     5.7,
     4.8,
@@ -3030,7 +3031,7 @@
    ],
    "field": [
     223,
-    212,
+    210,
     32
    ],
    "mu": [
@@ -3043,7 +3044,7 @@
     [
      "Broodscale",
      30,
-     29,
+     28,
      2
     ],
     [
@@ -3061,7 +3062,7 @@
     [
      "Azorius Control",
      20,
-     15,
+     14,
      4
     ],
     [
@@ -3125,12 +3126,6 @@
      2
     ],
     [
-     "Samwise",
-     1,
-     2,
-     0
-    ],
-    [
      "Devoted Combo",
      1,
      4,
@@ -3141,6 +3136,12 @@
      0,
      1,
      2
+    ],
+    [
+     "Samwise",
+     1,
+     2,
+     0
     ],
     [
      "Esper Midrange",
@@ -3155,15 +3156,15 @@
      4
     ],
     [
-     "Black Eldrazi",
-     2,
-     2,
-     0
-    ],
-    [
      "Necrodominance",
      2,
      3,
+     0
+    ],
+    [
+     "Black Eldrazi",
+     2,
+     2,
      0
     ],
     [
@@ -3179,12 +3180,6 @@
      0
     ],
     [
-     "Hollow One",
-     1,
-     2,
-     0
-    ],
-    [
      "Murktide",
      4,
      1,
@@ -3197,13 +3192,25 @@
      0
     ],
     [
+     "Hollow One",
+     1,
+     2,
+     0
+    ],
+    [
      "Fight Rigging Eldrazi",
      5,
      1,
      0
+    ],
+    [
+     "Hammer Time",
+     2,
+     1,
+     0
     ]
    ],
-   "metaWr": 49.4,
+   "metaWr": 49.6,
    "core": [
     [
      "Kappa Cannoneer",
@@ -3260,12 +3267,12 @@
     ],
     [
      "Claws of Gix",
-     84,
+     83,
      2.9
     ],
     [
      "Weapons Manufacturing",
-     84,
+     83,
      4
     ],
     [
@@ -3275,12 +3282,12 @@
     ],
     [
      "Steam Vents",
-     81,
+     80,
      1.2
     ],
     [
      "Shivan Reef",
-     81,
+     80,
      1.9
     ],
     [
@@ -3290,7 +3297,7 @@
     ],
     [
      "Welding Jar",
-     77,
+     76,
      1.8
     ],
     [
@@ -3300,25 +3307,25 @@
     ],
     [
      "Sink into Stupor",
-     68,
+     67,
      1.4
     ],
     [
      "Preordain",
-     54,
+     53,
      1.9
     ],
     [
      "Arcbound Ravager",
-     37,
-     1.8
+     36,
+     1.9
     ]
    ],
-   "lists": 334,
+   "lists": 329,
    "conv": [
     5.7,
-    6.4,
-    65
+    6.3,
+    63
    ],
    "prev": 5.6
   },
@@ -3327,7 +3334,7 @@
    "name": "Tron",
    "share": 5.4,
    "tier": 1,
-   "count": 320,
+   "count": 316,
    "title": "LegacyGrinder · Modern Challenge 32 (1st Place)",
    "url": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1312861758#deck_LegacyGrinder",
    "main": [
@@ -3367,7 +3374,7 @@
     "1 Walking Ballista"
    ],
    "history": [
-    5.8,
+    null,
     4.6,
     3.6,
     5.1,
@@ -3382,7 +3389,7 @@
    ],
    "field": [
     145,
-    143,
+    142,
     18
    ],
    "mu": [
@@ -3465,16 +3472,16 @@
      0
     ],
     [
-     "Samwise",
-     1,
-     2,
-     0
-    ],
-    [
      "Devoted Combo",
      0,
      3,
      2
+    ],
+    [
+     "Samwise",
+     1,
+     2,
+     0
     ],
     [
      "Boros Ponza",
@@ -3489,7 +3496,7 @@
      2
     ]
    ],
-   "metaWr": 50.2,
+   "metaWr": 50.3,
    "core": [
     [
      "Karn, the Great Creator",
@@ -3541,17 +3548,17 @@
     ],
     [
      "Thought-Knot Seer",
-     70,
+     69,
      3
     ],
     [
      "Glaring Fleshraker",
-     61,
+     60,
      2.9
     ],
     [
      "Mind Stone",
-     60,
+     59,
      4
     ],
     [
@@ -3571,7 +3578,7 @@
     ],
     [
      "All Is Dust",
-     45,
+     46,
      1
     ],
     [
@@ -3591,7 +3598,7 @@
     ],
     [
      "Sire of Seven Deaths",
-     32,
+     31,
      1.3
     ],
     [
@@ -3600,20 +3607,20 @@
      1.5
     ]
    ],
-   "lists": 320,
+   "lists": 316,
    "conv": [
     4.3,
     4.3,
-    44
+    43
    ],
-   "prev": 5.3
+   "prev": 5.4
   },
   {
    "id": "modern-amulet-titan",
    "name": "Amulet Titan",
    "share": 5.2,
    "tier": 1,
-   "count": 311,
+   "count": 306,
    "title": "axelino · Modern Challenge 32 (6th Place)",
    "url": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1312861758#deck_axelino",
    "main": [
@@ -3655,7 +3662,7 @@
     "2 Vexing Bauble"
    ],
    "history": [
-    0,
+    null,
     3.9,
     3,
     2.6,
@@ -3670,14 +3677,14 @@
    ],
    "field": [
     187,
-    137,
+    136,
     16
    ],
    "mu": [
     [
      "Rakdos Midrange",
      14,
-     19,
+     18,
      0
     ],
     [
@@ -3759,12 +3766,6 @@
      0
     ],
     [
-     "Samwise",
-     2,
-     1,
-     0
-    ],
-    [
      "Devoted Combo",
      4,
      1,
@@ -3774,6 +3775,12 @@
      "Jeskai Energy",
      3,
      2,
+     0
+    ],
+    [
+     "Samwise",
+     2,
+     1,
      0
     ],
     [
@@ -3789,10 +3796,14 @@
      0
     ]
    ],
-   "metaWr": 55.4,
+   "metaWr": 55.5,
    "core": [
     [
      "Amulet of Vigor",
+     4
+    ],
+    [
+     "Spelunking",
      4
     ],
     [
@@ -3801,10 +3812,6 @@
     ],
     [
      "Arboreal Grazer",
-     4
-    ],
-    [
-     "Spelunking",
      4
     ],
     [
@@ -3894,12 +3901,12 @@
     ],
     [
      "Genesis Device",
-     47,
+     48,
      2.3
     ],
     [
      "Aftermath Analyst",
-     30,
+     29,
      1
     ],
     [
@@ -3908,11 +3915,11 @@
      1
     ]
    ],
-   "lists": 311,
+   "lists": 306,
    "conv": [
     5.6,
     6,
-    61
+    60
    ],
    "prev": 5.2
   },
@@ -3921,7 +3928,7 @@
    "name": "Ruby Storm",
    "share": 3.6,
    "tier": 2,
-   "count": 212,
+   "count": 210,
    "title": "cs2376jr · Modern League (5-0)",
    "url": "https://www.mtgo.com/decklist/modern-league-2026-12-1311337#deck_cs2376jr",
    "main": [
@@ -3961,7 +3968,7 @@
     "2 Vexing Bauble"
    ],
    "history": [
-    2.5,
+    null,
     4.2,
     2.8,
     2.6,
@@ -4071,16 +4078,16 @@
      0
     ],
     [
-     "Samwise",
-     2,
-     0,
-     2
-    ],
-    [
      "Devoted Combo",
      1,
      3,
      0
+    ],
+    [
+     "Samwise",
+     2,
+     0,
+     2
     ],
     [
      "Boros Ponza",
@@ -4095,15 +4102,15 @@
      0
     ],
     [
-     "Azorius Blink",
-     0,
-     3,
-     0
-    ],
-    [
      "Jeskai Blink",
      1,
      2,
+     0
+    ],
+    [
+     "Azorius Blink",
+     0,
+     3,
      0
     ],
     [
@@ -4197,17 +4204,17 @@
     ],
     [
      "Arid Mesa",
-     85,
+     86,
      2.5
     ],
     [
      "Scalding Tarn",
-     84,
+     85,
      2.3
     ],
     [
      "Elegant Parlor",
-     77,
+     78,
      1.2
     ],
     [
@@ -4227,7 +4234,7 @@
     ],
     [
      "Grapeshot",
-     43,
+     44,
      1
     ],
     [
@@ -4237,7 +4244,7 @@
     ],
     [
      "Commercial District",
-     33,
+     32,
      1.5
     ],
     [
@@ -4251,20 +4258,20 @@
      1.2
     ]
    ],
-   "lists": 212,
+   "lists": 210,
    "conv": [
     3.8,
-    4.5,
+    4.6,
     46
    ],
-   "prev": 3.5
+   "prev": 3.6
   },
   {
    "id": "modern-living-end",
    "name": "Living End",
    "share": 3.1,
    "tier": 2,
-   "count": 186,
+   "count": 183,
    "title": "Wilberto Molina · SAF 5ML Modern (1st Place)",
    "url": "https://melee.gg/Decklist/View/30b70c81-6c04-4602-bdf8-b51f01055c3c",
    "main": [
@@ -4305,7 +4312,7 @@
     "3 Teferi, Time Raveler"
    ],
    "history": [
-    0,
+    null,
     2,
     1.7,
     2.5,
@@ -4491,7 +4498,7 @@
    "flex": [
     [
      "Sink into Stupor",
-     87,
+     86,
      1.2
     ],
     [
@@ -4506,12 +4513,12 @@
     ],
     [
      "Steam Vents",
-     82,
+     83,
      1
     ],
     [
      "Violent Outburst",
-     82,
+     83,
      4
     ],
     [
@@ -4521,7 +4528,7 @@
     ],
     [
      "Commercial District",
-     78,
+     79,
      1
     ],
     [
@@ -4560,7 +4567,7 @@
      1.1
     ]
    ],
-   "lists": 186,
+   "lists": 183,
    "conv": [
     3,
     3.5,
@@ -4571,9 +4578,9 @@
   {
    "id": "modern-dimir-frog",
    "name": "Dimir Frog",
-   "share": 2.9,
+   "share": 3,
    "tier": 2,
-   "count": 175,
+   "count": 173,
    "title": "ETBJezus · Modern Challenge 32 (2nd Place)",
    "url": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1312861753#deck_ETBJezus",
    "main": [
@@ -4615,7 +4622,7 @@
     "1 Toxic Deluge"
    ],
    "history": [
-    0.8,
+    null,
     2.1,
     1.7,
     1.3,
@@ -4810,14 +4817,14 @@
      2.8
     ],
     [
+     "Kaito, Bane of Nightmares",
+     86,
+     1.3
+    ],
+    [
      "Murktide Regent",
      86,
      1.1
-    ],
-    [
-     "Kaito, Bane of Nightmares",
-     85,
-     1.3
     ],
     [
      "Drown in the Loch",
@@ -4851,7 +4858,7 @@
     ],
     [
      "Harbinger of the Seas",
-     60,
+     61,
      1.5
     ],
     [
@@ -4860,7 +4867,7 @@
      1.1
     ]
    ],
-   "lists": 175,
+   "lists": 173,
    "conv": [
     3,
     3,
@@ -4873,7 +4880,7 @@
    "name": "Goryo Reanimator",
    "share": 2.7,
    "tier": 2,
-   "count": 158,
+   "count": 156,
    "title": "Redman1034 · Modern Challenge 32 (1st Place)",
    "url": "https://www.mtgo.com/decklist/modern-challenge-32-2026-12-1312861753#deck_Redman1034",
    "main": [
@@ -4916,7 +4923,7 @@
     "2 Thoughtseize"
    ],
    "history": [
-    5,
+    null,
     3.7,
     3.4,
     3.2,
@@ -5074,7 +5081,7 @@
      2
     ]
    ],
-   "metaWr": 48,
+   "metaWr": 48.1,
    "core": [
     [
      "Atraxa, Grand Unifier",
@@ -5179,17 +5186,17 @@
     ],
     [
      "Breeding Pool",
-     52,
+     51,
      1
     ],
     [
      "Consign to Memory",
-     38,
+     37,
      1.1
     ],
     [
      "Fallaji Archaeologist",
-     34,
+     33,
      2.7
     ],
     [
@@ -5199,21 +5206,26 @@
     ],
     [
      "Emperor of Bones",
-     27,
+     28,
      2.3
     ],
     [
      "Overgrown Tomb",
-     27,
+     28,
      1
     ],
     [
      "Wrath of the Skies",
-     26,
+     25,
      1
+    ],
+    [
+     "Otherworldly Gaze",
+     25,
+     1.6
     ]
    ],
-   "lists": 158,
+   "lists": 156,
    "conv": [
     2.4,
     2.5,
@@ -5226,7 +5238,7 @@
    "name": "Domain Zoo",
    "share": 2.6,
    "tier": 2,
-   "count": 157,
+   "count": 152,
    "title": "UnbanUroPlease · Modern League (5-0)",
    "url": "https://www.mtgo.com/decklist/modern-league-2026-12-1311337#deck_UnbanUroPlease",
    "main": [
@@ -5263,7 +5275,7 @@
     "3 Wear // Tear"
    ],
    "history": [
-    3.3,
+    null,
     4.3,
     5.7,
     6.5,
@@ -5403,12 +5415,6 @@
      0
     ],
     [
-     "Hollow One",
-     1,
-     2,
-     0
-    ],
-    [
      "Jeskai Blink",
      2,
      2,
@@ -5421,9 +5427,21 @@
      0
     ],
     [
+     "Hollow One",
+     1,
+     2,
+     0
+    ],
+    [
      "Fight Rigging Eldrazi",
      1,
      2,
+     0
+    ],
+    [
+     "Hammer Time",
+     1,
+     3,
      0
     ]
    ],
@@ -5469,17 +5487,17 @@
    "flex": [
     [
      "Quantum Riddler",
-     87,
+     86,
      2.7
     ],
     [
      "Mountain",
-     87,
+     86,
      1
     ],
     [
      "Blood Crypt",
-     85,
+     84,
      1.2
     ],
     [
@@ -5494,17 +5512,17 @@
     ],
     [
      "Thundering Falls",
-     82,
+     81,
      1
     ],
     [
      "Indatha Triome",
-     81,
+     80,
      1
     ],
     [
      "Plains",
-     81,
+     80,
      1
     ],
     [
@@ -5514,7 +5532,7 @@
     ],
     [
      "Lush Portico",
-     63,
+     62,
      1
     ],
     [
@@ -5524,23 +5542,23 @@
     ],
     [
      "Tribal Flames",
-     54,
+     53,
      4
     ],
     [
      "Wild Nacatl",
-     52,
+     51,
      4
     ],
     [
      "Consign to Memory",
-     45,
+     44,
      1.5
     ]
    ],
-   "lists": 157,
+   "lists": 152,
    "conv": [
-    2.5,
+    2.4,
     1.9,
     19
    ],
@@ -5551,7 +5569,7 @@
    "name": "Esper Blink",
    "share": 2.5,
    "tier": 2,
-   "count": 150,
+   "count": 148,
    "title": "Pleyboy · Modern League (5-0)",
    "url": "https://www.mtgo.com/decklist/modern-league-2026-12-1311337#deck_Pleyboy",
    "main": [
@@ -5589,7 +5607,7 @@
     "3 Wrath of the Skies"
    ],
    "history": [
-    1.7,
+    null,
     5,
     4.3,
     3.7,
@@ -5739,6 +5757,12 @@
      2,
      3,
      0
+    ],
+    [
+     "Hammer Time",
+     3,
+     0,
+     0
     ]
    ],
    "metaWr": 44.5,
@@ -5748,11 +5772,11 @@
      4
     ],
     [
-     "Phelia, Exuberant Shepherd",
+     "Overlord of the Balemurk",
      4
     ],
     [
-     "Overlord of the Balemurk",
+     "Phelia, Exuberant Shepherd",
      4
     ],
     [
@@ -5839,7 +5863,7 @@
    "flex": [
     [
      "Consign to Memory",
-     61,
+     60,
      1.4
     ],
     [
@@ -5858,7 +5882,7 @@
      1.1
     ]
    ],
-   "lists": 150,
+   "lists": 148,
    "conv": [
     2.6,
     2.4,
@@ -5871,7 +5895,7 @@
    "name": "Neobrand",
    "share": 1.7,
    "tier": 2,
-   "count": 101,
+   "count": 100,
    "title": "Belon · Modern League (5-0)",
    "url": "https://www.mtgo.com/decklist/modern-league-2026-12-1111337#deck_Belon",
    "main": [
@@ -5918,7 +5942,7 @@
     "2 Veil of Summer"
    ],
    "history": [
-    0.8,
+    null,
     0.7,
     1.2,
     1.5,
@@ -6063,6 +6087,10 @@
      1
     ],
     [
+     "Endurance",
+     1
+    ],
+    [
      "Hooting Mandrills",
      1
     ],
@@ -6089,13 +6117,8 @@
    ],
    "flex": [
     [
-     "Endurance",
-     89,
-     1.1
-    ],
-    [
      "Bridgeworks Battle",
-     84,
+     85,
      1.1
     ],
     [
@@ -6125,7 +6148,7 @@
     ],
     [
      "Wooded Foothills",
-     50,
+     49,
      1
     ],
     [
@@ -6147,9 +6170,14 @@
      "Forest",
      33,
      1.2
+    ],
+    [
+     "Island",
+     25,
+     1
     ]
    ],
-   "lists": 101,
+   "lists": 100,
    "conv": [
     2,
     1.7,
@@ -6162,7 +6190,7 @@
    "name": "Grixis Reanimator",
    "share": 1.5,
    "tier": 2,
-   "count": 90,
+   "count": 89,
    "title": "Mazzakre · Modern League (5-0)",
    "url": "https://www.mtgo.com/decklist/modern-league-2026-12-1311337#deck_Mazzakre",
    "main": [
@@ -6199,7 +6227,7 @@
     "2 Spell Snare"
    ],
    "history": [
-    0,
+    null,
     1.4,
     0.3,
     0.9,
@@ -6303,7 +6331,7 @@
      0
     ]
    ],
-   "metaWr": 46.7,
+   "metaWr": 46.6,
    "core": [
     [
      "Abhorrent Oculus",
@@ -6406,7 +6434,7 @@
      1.4
     ]
    ],
-   "lists": 90,
+   "lists": 89,
    "conv": [
     1.7,
     1.5,
@@ -6417,9 +6445,9 @@
   {
    "id": "modern-samwise",
    "name": "Samwise",
-   "share": 1.3,
+   "share": 1.2,
    "tier": 2,
-   "count": 75,
+   "count": 73,
    "title": "Trinax72 · Modern League (5-0)",
    "url": "https://www.mtgo.com/decklist/modern-league-2026-12-1111337#deck_Trinax72",
    "main": [
@@ -6467,7 +6495,7 @@
     "1 Vexing Bauble"
    ],
    "history": [
-    0.8,
+    null,
     0.8,
     0.4,
     0.9,
@@ -6639,8 +6667,13 @@
     ],
     [
      "Delighted Halfling",
-     79,
+     78,
      2
+    ],
+    [
+     "Misty Rainforest",
+     78,
+     1.1
     ],
     [
      "Ajani, Nacatl Pariah",
@@ -6653,18 +6686,13 @@
      1
     ],
     [
-     "Misty Rainforest",
-     77,
-     1.1
-    ],
-    [
      "Yawgmoth, Thran Physician",
-     76,
+     75,
      1
     ],
     [
      "Goblin Bombardment",
-     76,
+     75,
      2.7
     ],
     [
@@ -6675,43 +6703,43 @@
     [
      "Viscera Seer",
      44,
-     1.2
+     1.3
     ],
     [
      "Wooded Foothills",
-     43,
+     42,
      1.4
     ],
     [
      "Sylvan Safekeeper",
-     39,
-     1
-    ],
-    [
-     "Explosive Prodigy",
-     37,
+     38,
      1
     ],
     [
      "Underground Mortuary",
-     35,
+     36,
+     1
+    ],
+    [
+     "Explosive Prodigy",
+     36,
      1
     ]
    ],
-   "lists": 75,
+   "lists": 73,
    "conv": [
     1.3,
     1.4,
     14
    ],
-   "prev": 1.2
+   "prev": 1.3
   },
   {
    "id": "modern-jeskai-energy",
    "name": "Jeskai Energy",
    "share": 1.2,
    "tier": 2,
-   "count": 73,
+   "count": 72,
    "title": "shigure1020 · Modern League (5-0)",
    "url": "https://www.mtgo.com/decklist/modern-league-2026-12-1311337#deck_shigure1020",
    "main": [
@@ -6751,7 +6779,7 @@
     "2 Wrath of the Skies"
    ],
    "history": [
-    2.5,
+    null,
     0.6,
     1,
     0.9,
@@ -6916,12 +6944,12 @@
     ],
     [
      "Teferi, Time Raveler",
-     62,
+     61,
      1
     ],
     [
      "Marsh Flats",
-     52,
+     51,
      1.1
     ],
     [
@@ -6935,7 +6963,7 @@
      1
     ]
    ],
-   "lists": 73,
+   "lists": 72,
    "conv": [
     1.5,
     1.6,
@@ -6991,7 +7019,7 @@
     "2 Witherbloom Charm"
    ],
    "history": [
-    6.7,
+    null,
     5.6,
     3.6,
     2.2,
@@ -7291,7 +7319,7 @@
     "3 Wrath of the Skies"
    ],
    "history": [
-    2.5,
+    null,
     1.9,
     0.9,
     0.6,
@@ -7425,7 +7453,7 @@
      0
     ]
    ],
-   "metaWr": 45.4,
+   "metaWr": 45.5,
    "core": [
     [
      "Psychic Frog",
@@ -7572,7 +7600,7 @@
     1.5,
     15
    ],
-   "prev": 1.2
+   "prev": 1.1
   },
   {
    "id": "modern-boros-ponza",
@@ -7613,7 +7641,7 @@
     "2 Wear // Tear"
    ],
    "history": [
-    0.8,
+    null,
     1.3,
     1.2,
     0.4,
@@ -7810,191 +7838,9 @@
    "prev": 1.1
   },
   {
-   "id": "modern-black-eldrazi",
-   "name": "Black Eldrazi",
-   "share": 0.9,
-   "tier": 2,
-   "count": 51,
-   "title": "preve94 · Modern League (5-0)",
-   "url": "https://www.mtgo.com/decklist/modern-league-2026-12-1011337#deck_preve94",
-   "main": [
-    "4 Eldrazi Temple",
-    "4 Emperor of Bones",
-    "4 Fatal Push",
-    "4 Ifnir Deadlands",
-    "2 Inquisition of Kozilek",
-    "4 Kozilek's Command",
-    "4 Mishra's Bauble",
-    "4 Nethergoyf",
-    "1 Nihil Spellbomb",
-    "3 Orcish Bowmasters",
-    "1 Pithing Needle",
-    "4 Prismatic Vista",
-    "1 Sephiroth, Fabled SOLDIER",
-    "1 Shadowspear",
-    "4 Swamp",
-    "4 Thought-Knot Seer",
-    "4 Thoughtseize",
-    "2 Urborg, Tomb of Yawgmoth",
-    "4 Urza's Saga",
-    "1 Wastes"
-   ],
-   "side": [
-    "1 Ashiok, Dream Render",
-    "2 Break the Ice",
-    "2 Damping Sphere",
-    "1 Dismember",
-    "1 Dreams of Steel and Oil",
-    "1 Force of Despair",
-    "1 Grafdigger's Cage",
-    "1 Phyrexian Crusader",
-    "1 Pithing Needle",
-    "1 Shoot the Sheriff",
-    "1 Surgical Extraction",
-    "2 Toxic Deluge"
-   ],
-   "history": [
-    0.8,
-    0.4,
-    0.3,
-    0.6,
-    0.6,
-    0.6,
-    1.4,
-    0.9,
-    1.1,
-    0.6,
-    0.7,
-    1.3
-   ],
-   "field": [
-    16,
-    17,
-    0
-   ],
-   "mu": [
-    [
-     "Rakdos Midrange",
-     3,
-     1,
-     0
-    ],
-    [
-     "Azorius Control",
-     1,
-     2,
-     0
-    ],
-    [
-     "Affinity",
-     2,
-     2,
-     0
-    ]
-   ],
-   "metaWr": null,
-   "core": [
-    [
-     "Eldrazi Temple",
-     4
-    ],
-    [
-     "Kozilek's Command",
-     4
-    ],
-    [
-     "Thought-Knot Seer",
-     4
-    ],
-    [
-     "Fatal Push",
-     4
-    ]
-   ],
-   "flex": [
-    [
-     "Emperor of Bones",
-     86,
-     4
-    ],
-    [
-     "Ifnir Deadlands",
-     86,
-     4
-    ],
-    [
-     "Inquisition of Kozilek",
-     86,
-     2
-    ],
-    [
-     "Mishra's Bauble",
-     86,
-     4
-    ],
-    [
-     "Nethergoyf",
-     86,
-     4
-    ],
-    [
-     "Nihil Spellbomb",
-     86,
-     1
-    ],
-    [
-     "Orcish Bowmasters",
-     86,
-     3
-    ],
-    [
-     "Pithing Needle",
-     86,
-     1
-    ],
-    [
-     "Prismatic Vista",
-     86,
-     4
-    ],
-    [
-     "Shadowspear",
-     86,
-     1
-    ],
-    [
-     "Swamp",
-     86,
-     4
-    ],
-    [
-     "Thoughtseize",
-     86,
-     4
-    ],
-    [
-     "Urborg, Tomb of Yawgmoth",
-     86,
-     2
-    ],
-    [
-     "Urza's Saga",
-     86,
-     4
-    ]
-   ],
-   "lists": 51,
-   "conv": [
-    1.2,
-    0.7,
-    7
-   ],
-   "prev": 0.9
-  },
-  {
    "id": "modern-necrodominance",
    "name": "Necrodominance",
-   "share": 0.8,
+   "share": 0.9,
    "tier": 2,
    "count": 50,
    "title": "HomelessWizard · Modern League (5-0)",
@@ -8028,7 +7874,7 @@
     "2 Sheoldred's Edict"
    ],
    "history": [
-    0.8,
+    null,
     0.6,
     0.6,
     1.2,
@@ -8224,6 +8070,184 @@
    "prev": 0.8
   },
   {
+   "id": "modern-black-eldrazi",
+   "name": "Black Eldrazi",
+   "share": 0.8,
+   "tier": 2,
+   "count": 49,
+   "title": "preve94 · Modern League (5-0)",
+   "url": "https://www.mtgo.com/decklist/modern-league-2026-12-1011337#deck_preve94",
+   "main": [
+    "4 Eldrazi Temple",
+    "4 Emperor of Bones",
+    "4 Fatal Push",
+    "4 Ifnir Deadlands",
+    "2 Inquisition of Kozilek",
+    "4 Kozilek's Command",
+    "4 Mishra's Bauble",
+    "4 Nethergoyf",
+    "1 Nihil Spellbomb",
+    "3 Orcish Bowmasters",
+    "1 Pithing Needle",
+    "4 Prismatic Vista",
+    "1 Sephiroth, Fabled SOLDIER",
+    "1 Shadowspear",
+    "4 Swamp",
+    "4 Thought-Knot Seer",
+    "4 Thoughtseize",
+    "2 Urborg, Tomb of Yawgmoth",
+    "4 Urza's Saga",
+    "1 Wastes"
+   ],
+   "side": [
+    "1 Ashiok, Dream Render",
+    "2 Break the Ice",
+    "2 Damping Sphere",
+    "1 Dismember",
+    "1 Dreams of Steel and Oil",
+    "1 Force of Despair",
+    "1 Grafdigger's Cage",
+    "1 Phyrexian Crusader",
+    "1 Pithing Needle",
+    "1 Shoot the Sheriff",
+    "1 Surgical Extraction",
+    "2 Toxic Deluge"
+   ],
+   "history": [
+    null,
+    0.4,
+    0.3,
+    0.6,
+    0.6,
+    0.6,
+    1.4,
+    0.9,
+    1.1,
+    0.6,
+    0.7,
+    1.3
+   ],
+   "field": [
+    16,
+    17,
+    0
+   ],
+   "mu": [
+    [
+     "Rakdos Midrange",
+     3,
+     1,
+     0
+    ],
+    [
+     "Azorius Control",
+     1,
+     2,
+     0
+    ],
+    [
+     "Affinity",
+     2,
+     2,
+     0
+    ]
+   ],
+   "metaWr": null,
+   "core": [
+    [
+     "Eldrazi Temple",
+     4
+    ],
+    [
+     "Kozilek's Command",
+     4
+    ],
+    [
+     "Fatal Push",
+     4
+    ]
+   ],
+   "flex": [
+    [
+     "Thought-Knot Seer",
+     90,
+     3.9
+    ],
+    [
+     "Emperor of Bones",
+     86,
+     4
+    ],
+    [
+     "Ifnir Deadlands",
+     86,
+     4
+    ],
+    [
+     "Inquisition of Kozilek",
+     86,
+     2
+    ],
+    [
+     "Mishra's Bauble",
+     86,
+     4
+    ],
+    [
+     "Nethergoyf",
+     86,
+     4
+    ],
+    [
+     "Nihil Spellbomb",
+     86,
+     1
+    ],
+    [
+     "Orcish Bowmasters",
+     86,
+     3
+    ],
+    [
+     "Pithing Needle",
+     86,
+     1
+    ],
+    [
+     "Prismatic Vista",
+     86,
+     4
+    ],
+    [
+     "Shadowspear",
+     86,
+     1
+    ],
+    [
+     "Swamp",
+     86,
+     4
+    ],
+    [
+     "Thoughtseize",
+     86,
+     4
+    ],
+    [
+     "Urborg, Tomb of Yawgmoth",
+     86,
+     2
+    ]
+   ],
+   "lists": 49,
+   "conv": [
+    1.1,
+    0.7,
+    7
+   ],
+   "prev": 0.9
+  },
+  {
    "id": "modern-blue-belcher",
    "name": "Blue Belcher",
    "share": 0.8,
@@ -8260,7 +8284,7 @@
     "1 Tormod's Crypt"
    ],
    "history": [
-    1.7,
+    null,
     1.5,
     0.8,
     0.6,
@@ -8409,7 +8433,7 @@
    "name": "Grixis Affinity",
    "share": 0.8,
    "tier": 2,
-   "count": 45,
+   "count": 44,
    "title": "kePs · Modern League (5-0)",
    "url": "https://www.mtgo.com/decklist/modern-league-2026-11-2811337#deck_kePs",
    "main": [
@@ -8445,7 +8469,7 @@
     "4 Thoughtseize"
    ],
    "history": [
-    0.8,
+    null,
     0.1,
     0.2,
     0.3,
@@ -8459,20 +8483,20 @@
     0.2
    ],
    "field": [
-    18,
+    15,
     11,
     0
    ],
    "mu": [
     [
      "Broodscale",
-     3,
+     2,
      3,
      0
     ],
     [
      "Azorius Control",
-     3,
+     2,
      2,
      0
     ]
@@ -8569,18 +8593,18 @@
     ]
    ],
    "flex": [],
-   "lists": 45,
+   "lists": 44,
    "conv": [
     0.8,
-    1.4,
-    14
+    1.3,
+    13
    ],
    "prev": 0.8
   },
   {
    "id": "modern-izzet-cutter",
    "name": "Izzet Cutter",
-   "share": 0.7,
+   "share": 0.8,
    "tier": 2,
    "count": 44,
    "title": "Triflic · Modern League (5-0)",
@@ -8623,7 +8647,7 @@
     "2 Unholy Heat"
    ],
    "history": [
-    0,
+    null,
     0.2,
     0.4,
     0.3,
@@ -8791,187 +8815,11 @@
    "prev": 0.7
   },
   {
-   "id": "modern-rakdos-graveyard",
-   "name": "Rakdos Graveyard",
-   "share": 0.6,
-   "tier": 2,
-   "count": 34,
-   "title": "DragonFodder · Modern Challenge 32 (8th Place)",
-   "url": "https://www.mtgo.com/decklist/modern-challenge-32-2026-11-1412858103#deck_DragonFodder",
-   "main": [
-    "3 Blood Crypt",
-    "4 Bloodghast",
-    "4 Bloodstained Mire",
-    "1 Case of the Crimson Pulse",
-    "2 Corrupted Conviction",
-    "4 Faithless Looting",
-    "2 Fatal Push",
-    "4 Flare of Malice",
-    "4 Lightning Bolt",
-    "4 Mishra's Bauble",
-    "4 Moonshadow",
-    "2 Mountain",
-    "4 Nethergoyf",
-    "2 Orcish Bowmasters",
-    "2 Polluted Delta",
-    "2 Raucous Theater",
-    "1 Spymaster's Vault",
-    "4 Stitcher's Supplier",
-    "3 Swamp",
-    "2 Unholy Heat",
-    "2 Village Rites",
-    "1 Wooded Foothills"
-   ],
-   "side": [
-    "2 Brotherhood's End",
-    "2 Extract the Truth",
-    "2 Magus of the Moon",
-    "3 Obsidian Charmaw",
-    "1 Path of Peril",
-    "3 Rakdos Charm",
-    "2 Vexing Bauble"
-   ],
-   "history": [
-    0,
-    0.1,
-    0.4,
-    0.9,
-    0.5,
-    1,
-    0.6,
-    0.7,
-    0.4,
-    0.8,
-    0,
-    0.6
-   ],
-   "field": [
-    0,
-    2,
-    0
-   ],
-   "mu": [],
-   "metaWr": null,
-   "core": [
-    [
-     "Bloodghast",
-     4
-    ],
-    [
-     "Flare of Malice",
-     4
-    ],
-    [
-     "Bloodstained Mire",
-     4
-    ],
-    [
-     "Faithless Looting",
-     4
-    ],
-    [
-     "Stitcher's Supplier",
-     4
-    ],
-    [
-     "Blood Crypt",
-     3
-    ],
-    [
-     "Swamp",
-     3
-    ],
-    [
-     "Raucous Theater",
-     2
-    ]
-   ],
-   "flex": [
-    [
-     "Polluted Delta",
-     85,
-     2
-    ],
-    [
-     "Mountain",
-     79,
-     1.9
-    ],
-    [
-     "Lightning Bolt",
-     76,
-     2.4
-    ],
-    [
-     "Nethergoyf",
-     76,
-     4
-    ],
-    [
-     "Dark Matter Manipulator",
-     74,
-     3
-    ],
-    [
-     "Corrupted Conviction",
-     74,
-     2
-    ],
-    [
-     "Fatal Push",
-     74,
-     2
-    ],
-    [
-     "Orcish Bowmasters",
-     74,
-     2.4
-    ],
-    [
-     "Village Rites",
-     74,
-     2
-    ],
-    [
-     "Wooded Foothills",
-     74,
-     1
-    ],
-    [
-     "Moonshadow",
-     62,
-     3.9
-    ],
-    [
-     "Unholy Heat",
-     62,
-     1.7
-    ],
-    [
-     "Mishra's Bauble",
-     50,
-     4
-    ],
-    [
-     "Spymaster's Vault",
-     44,
-     1.5
-    ]
-   ],
-   "lists": 34,
-   "conv": [
-    0.6,
-    0.2,
-    2
-   ],
-   "prev": 0.6
-  },
-  {
    "id": "modern-azorius-blink",
    "name": "Azorius Blink",
-   "share": 0.6,
+   "share": 0.5,
    "tier": 2,
-   "count": 33,
+   "count": 32,
    "title": "JestRight · Modern League (5-0)",
    "url": "https://www.mtgo.com/decklist/modern-league-2026-12-0211337#deck_JestRight",
    "main": [
@@ -9013,7 +8861,7 @@
     "2 Wrath of the Skies"
    ],
    "history": [
-    0,
+    null,
     0.2,
     0.3,
     0.7,
@@ -9027,15 +8875,15 @@
     0.3
    ],
    "field": [
-    23,
     22,
+    21,
     0
    ],
    "mu": [
     [
      "Rakdos Midrange",
      1,
-     3,
+     2,
      0
     ],
     [
@@ -9112,285 +8960,83 @@
    ],
    "flex": [
     [
-     "Witch Enchanter",
-     88,
-     3.1
-    ],
-    [
      "Teferi, Time Raveler",
-     85,
+     88,
      2
     ],
     [
+     "Witch Enchanter",
+     88,
+     3.2
+    ],
+    [
      "Consign to Memory",
-     82,
+     81,
      1.9
     ],
     [
      "Guide of Souls",
-     79,
+     78,
      4
     ],
     [
      "Ocelot Pride",
-     79,
+     78,
      4
     ],
     [
      "Arid Mesa",
-     73,
+     72,
      2.3
     ],
     [
      "Prismatic Ending",
-     73,
+     72,
      2
     ],
     [
      "Starfield Shepherd",
-     67,
+     66,
      3
     ],
     [
      "Flagstones of Trokair",
-     58,
+     56,
      3.2
     ],
     [
      "White Orchid Phantom",
-     58,
+     56,
      3.8
     ],
     [
      "Marsh Flats",
-     52,
-     1.9
+     50,
+     2
     ],
     [
      "Island",
-     45,
+     47,
      1.4
     ],
     [
      "Mockingbird",
-     45,
+     47,
      1
     ],
     [
      "Sacred Foundry",
-     36,
+     34,
      1
     ]
    ],
-   "lists": 33,
+   "lists": 32,
    "conv": [
     0.5,
-    0.6,
-    6
-   ],
-   "prev": 0.5
-  },
-  {
-   "id": "modern-golgari-graveyard",
-   "name": "Golgari Graveyard",
-   "share": 0.6,
-   "tier": 2,
-   "count": 33,
-   "title": "andresrib · FINAL MML - Mont Modern League (2st Place)",
-   "url": "https://melee.gg/Decklist/View/4f5fc7db-d1b4-44c8-955c-b517001e9ddf",
-   "main": [
-    "4 Salt Vampire",
-    "4 Marionette Apprentice",
-    "4 Eyetwitch",
-    "2 Boseiju, Who Endures",
-    "2 Overgrown Tomb",
-    "1 Phyrexian Tower",
-    "4 Polluted Delta",
-    "2 Spymaster's Vault",
-    "3 Swamp",
-    "2 Underground Mortuary",
-    "4 Verdant Catacombs",
-    "4 Gravecrawler",
-    "4 Unearth",
-    "2 Boggart Trawler",
-    "4 Flare of Malice",
-    "3 Orcish Bowmasters",
-    "4 Warren Soultrader",
-    "2 Sephiroth, Fabled SOLDIER",
-    "1 Grist, the Hunger Tide",
-    "4 Stitcher's Supplier"
-   ],
-   "side": [
-    "2 Dauthi Voidwalker",
-    "1 Decorum Dissertation",
-    "2 Fatal Push",
-    "1 Origin of Metalbending",
-    "1 Ruinous Waterbending",
-    "2 Thoughtseize",
-    "1 True Ancestry",
-    "2 Culling Ritual",
-    "1 Witherbloom Charm",
-    "2 Break the Ice"
-   ],
-   "history": [
-    0,
-    0,
-    0.1,
     0.5,
-    0.8,
-    1.1,
-    0.8,
-    0.7,
-    0.2,
-    0.2,
-    0.3,
-    0
+    5
    ],
-   "field": [
-    10,
-    13,
-    4
-   ],
-   "mu": [
-    [
-     "Rakdos Midrange",
-     2,
-     1,
-     0
-    ],
-    [
-     "Broodscale",
-     0,
-     4,
-     0
-    ],
-    [
-     "Boros Energy",
-     1,
-     2,
-     0
-    ],
-    [
-     "Azorius Control",
-     1,
-     2,
-     2
-    ],
-    [
-     "Dimir Frog",
-     2,
-     1,
-     2
-    ]
-   ],
-   "metaWr": null,
-   "core": [
-    [
-     "Dark Matter Manipulator",
-     4
-    ],
-    [
-     "Darklight Phoenix",
-     4
-    ],
-    [
-     "Eyetwitch",
-     4
-    ],
-    [
-     "Flare of Malice",
-     4
-    ],
-    [
-     "Stitcher's Supplier",
-     4
-    ],
-    [
-     "Vengevine",
-     4
-    ],
-    [
-     "Phyrexian Tower",
-     3
-    ],
-    [
-     "Timeline Culler",
-     3
-    ],
-    [
-     "Spymaster's Vault",
-     3
-    ],
-    [
-     "Bloodstained Mire",
-     3
-    ],
-    [
-     "Verdant Catacombs",
-     3
-    ],
-    [
-     "Swamp",
-     2
-    ],
-    [
-     "Overgrown Tomb",
-     2
-    ],
-    [
-     "Underground Mortuary",
-     2
-    ]
-   ],
-   "flex": [
-    [
-     "Marsh Flats",
-     82,
-     2.6
-    ],
-    [
-     "Bone Shards",
-     79,
-     3.2
-    ],
-    [
-     "Carrion Feeder",
-     76,
-     4
-    ],
-    [
-     "Malevolent Rumble",
-     73,
-     4
-    ],
-    [
-     "Overlord of the Balemurk",
-     36,
-     2.7
-    ],
-    [
-     "Bloodghast",
-     27,
-     2.9
-    ],
-    [
-     "Buried Alive",
-     27,
-     2.3
-    ],
-    [
-     "Polluted Delta",
-     27,
-     2.3
-    ]
-   ],
-   "lists": 33,
-   "conv": [
-    0.3,
-    0,
-    0
-   ],
-   "prev": 0.5
+   "prev": 0.6
   },
   {
    "id": "modern-esper-reanimator",
@@ -9432,7 +9078,7 @@
     "2 Wrath of the Skies"
    ],
    "history": [
-    0,
+    null,
     0.5,
     0.1,
     0.1,
@@ -9565,11 +9211,379 @@
    "prev": 0.5
   },
   {
+   "id": "modern-rakdos-graveyard",
+   "name": "Rakdos Graveyard",
+   "share": 0.5,
+   "tier": 2,
+   "count": 32,
+   "title": "DragonFodder · Modern Challenge 32 (8th Place)",
+   "url": "https://www.mtgo.com/decklist/modern-challenge-32-2026-11-1412858103#deck_DragonFodder",
+   "main": [
+    "3 Blood Crypt",
+    "4 Bloodghast",
+    "4 Bloodstained Mire",
+    "1 Case of the Crimson Pulse",
+    "2 Corrupted Conviction",
+    "4 Faithless Looting",
+    "2 Fatal Push",
+    "4 Flare of Malice",
+    "4 Lightning Bolt",
+    "4 Mishra's Bauble",
+    "4 Moonshadow",
+    "2 Mountain",
+    "4 Nethergoyf",
+    "2 Orcish Bowmasters",
+    "2 Polluted Delta",
+    "2 Raucous Theater",
+    "1 Spymaster's Vault",
+    "4 Stitcher's Supplier",
+    "3 Swamp",
+    "2 Unholy Heat",
+    "2 Village Rites",
+    "1 Wooded Foothills"
+   ],
+   "side": [
+    "2 Brotherhood's End",
+    "2 Extract the Truth",
+    "2 Magus of the Moon",
+    "3 Obsidian Charmaw",
+    "1 Path of Peril",
+    "3 Rakdos Charm",
+    "2 Vexing Bauble"
+   ],
+   "history": [
+    null,
+    0.1,
+    0.4,
+    0.9,
+    0.5,
+    1,
+    0.6,
+    0.7,
+    0.4,
+    0.8,
+    0,
+    0.6
+   ],
+   "field": [
+    0,
+    2,
+    0
+   ],
+   "mu": [],
+   "metaWr": null,
+   "core": [
+    [
+     "Bloodghast",
+     4
+    ],
+    [
+     "Flare of Malice",
+     4
+    ],
+    [
+     "Bloodstained Mire",
+     4
+    ],
+    [
+     "Faithless Looting",
+     4
+    ],
+    [
+     "Stitcher's Supplier",
+     4
+    ],
+    [
+     "Blood Crypt",
+     3
+    ],
+    [
+     "Swamp",
+     3
+    ],
+    [
+     "Raucous Theater",
+     2
+    ]
+   ],
+   "flex": [
+    [
+     "Polluted Delta",
+     88,
+     2
+    ],
+    [
+     "Mountain",
+     81,
+     2
+    ],
+    [
+     "Corrupted Conviction",
+     78,
+     2
+    ],
+    [
+     "Fatal Push",
+     78,
+     2
+    ],
+    [
+     "Lightning Bolt",
+     78,
+     2.4
+    ],
+    [
+     "Nethergoyf",
+     78,
+     4
+    ],
+    [
+     "Orcish Bowmasters",
+     78,
+     2.4
+    ],
+    [
+     "Village Rites",
+     78,
+     2
+    ],
+    [
+     "Wooded Foothills",
+     78,
+     1
+    ],
+    [
+     "Dark Matter Manipulator",
+     72,
+     2.9
+    ],
+    [
+     "Unholy Heat",
+     66,
+     1.7
+    ],
+    [
+     "Moonshadow",
+     63,
+     3.9
+    ],
+    [
+     "Mishra's Bauble",
+     50,
+     4
+    ],
+    [
+     "Spymaster's Vault",
+     44,
+     1.4
+    ]
+   ],
+   "lists": 32,
+   "conv": [
+    0.7,
+    0.2,
+    2
+   ],
+   "prev": 0.6
+  },
+  {
+   "id": "modern-golgari-graveyard",
+   "name": "Golgari Graveyard",
+   "share": 0.5,
+   "tier": 2,
+   "count": 31,
+   "title": "andresrib · FINAL MML - Mont Modern League (2st Place)",
+   "url": "https://melee.gg/Decklist/View/4f5fc7db-d1b4-44c8-955c-b517001e9ddf",
+   "main": [
+    "4 Salt Vampire",
+    "4 Marionette Apprentice",
+    "4 Eyetwitch",
+    "2 Boseiju, Who Endures",
+    "2 Overgrown Tomb",
+    "1 Phyrexian Tower",
+    "4 Polluted Delta",
+    "2 Spymaster's Vault",
+    "3 Swamp",
+    "2 Underground Mortuary",
+    "4 Verdant Catacombs",
+    "4 Gravecrawler",
+    "4 Unearth",
+    "2 Boggart Trawler",
+    "4 Flare of Malice",
+    "3 Orcish Bowmasters",
+    "4 Warren Soultrader",
+    "2 Sephiroth, Fabled SOLDIER",
+    "1 Grist, the Hunger Tide",
+    "4 Stitcher's Supplier"
+   ],
+   "side": [
+    "2 Dauthi Voidwalker",
+    "1 Decorum Dissertation",
+    "2 Fatal Push",
+    "1 Origin of Metalbending",
+    "1 Ruinous Waterbending",
+    "2 Thoughtseize",
+    "1 True Ancestry",
+    "2 Culling Ritual",
+    "1 Witherbloom Charm",
+    "2 Break the Ice"
+   ],
+   "history": [
+    null,
+    0,
+    0.1,
+    0.5,
+    0.8,
+    1.1,
+    0.8,
+    0.7,
+    0.2,
+    0.2,
+    0.3,
+    0
+   ],
+   "field": [
+    10,
+    13,
+    4
+   ],
+   "mu": [
+    [
+     "Rakdos Midrange",
+     2,
+     1,
+     0
+    ],
+    [
+     "Broodscale",
+     0,
+     4,
+     0
+    ],
+    [
+     "Boros Energy",
+     1,
+     2,
+     0
+    ],
+    [
+     "Azorius Control",
+     1,
+     2,
+     2
+    ],
+    [
+     "Dimir Frog",
+     2,
+     1,
+     2
+    ]
+   ],
+   "metaWr": null,
+   "core": [
+    [
+     "Dark Matter Manipulator",
+     4
+    ],
+    [
+     "Darklight Phoenix",
+     4
+    ],
+    [
+     "Eyetwitch",
+     4
+    ],
+    [
+     "Flare of Malice",
+     4
+    ],
+    [
+     "Stitcher's Supplier",
+     4
+    ],
+    [
+     "Vengevine",
+     4
+    ],
+    [
+     "Phyrexian Tower",
+     3
+    ],
+    [
+     "Timeline Culler",
+     3
+    ],
+    [
+     "Spymaster's Vault",
+     3
+    ],
+    [
+     "Verdant Catacombs",
+     3
+    ],
+    [
+     "Bloodstained Mire",
+     3
+    ],
+    [
+     "Swamp",
+     2
+    ],
+    [
+     "Overgrown Tomb",
+     2
+    ],
+    [
+     "Underground Mortuary",
+     2
+    ]
+   ],
+   "flex": [
+    [
+     "Bone Shards",
+     84,
+     3.2
+    ],
+    [
+     "Marsh Flats",
+     81,
+     2.6
+    ],
+    [
+     "Malevolent Rumble",
+     77,
+     4
+    ],
+    [
+     "Carrion Feeder",
+     74,
+     4
+    ],
+    [
+     "Overlord of the Balemurk",
+     32,
+     2.4
+    ],
+    [
+     "Buried Alive",
+     29,
+     2.3
+    ]
+   ],
+   "lists": 31,
+   "conv": [
+    0.3,
+    0,
+    0
+   ],
+   "prev": 0.6
+  },
+  {
    "id": "modern-burn",
    "name": "Burn",
    "share": 0.5,
    "tier": 2,
-   "count": 31,
+   "count": 30,
    "title": "booobyfischer · Modern League (5-0)",
    "url": "https://www.mtgo.com/decklist/modern-league-2026-12-0311337#deck_booobyfischer",
    "main": [
@@ -9602,7 +9616,7 @@
     "4 Smash to Smithereens"
    ],
    "history": [
-    0.8,
+    null,
     0.6,
     0.5,
     0.7,
@@ -9703,11 +9717,11 @@
      3
     ],
     [
-     "Wooded Foothills",
+     "Arid Mesa",
      2
     ],
     [
-     "Arid Mesa",
+     "Wooded Foothills",
      2
     ]
    ],
@@ -9719,12 +9733,12 @@
     ],
     [
      "Bloodstained Mire",
-     81,
+     83,
      1.9
     ],
     [
      "Sunbaked Canyon",
-     81,
+     80,
      3.3
     ],
     [
@@ -9734,46 +9748,46 @@
     ],
     [
      "Boros Charm",
-     74,
+     73,
      4
     ],
     [
      "Inspiring Vantage",
-     74,
+     73,
      3.2
     ],
     [
      "Elegant Parlor",
-     68,
+     67,
      1
     ],
     [
      "Rift Bolt",
-     58,
+     60,
      3.9
     ],
     [
      "Skullcrack",
-     42,
+     40,
      3.8
     ],
     [
      "Lightning Helix",
-     39,
+     40,
      4
     ],
     [
      "Scalding Tarn",
-     35,
+     37,
      1.6
     ],
     [
      "Forked Bolt",
-     26,
+     27,
      1
     ]
    ],
-   "lists": 31,
+   "lists": 30,
    "conv": [
     0.5,
     0.2,
@@ -9830,7 +9844,7 @@
     "1 Wrath of the Skies"
    ],
    "history": [
-    2.5,
+    null,
     0.8,
     1.9,
     2.2,
@@ -9904,7 +9918,7 @@
      2
     ]
    ],
-   "metaWr": null,
+   "metaWr": 47.7,
    "core": [
     [
      "Quantum Riddler",
@@ -10092,7 +10106,7 @@
     "2 Obsidian Charmaw"
    ],
    "history": [
-    2.5,
+    null,
     2,
     0.6,
     0.8,
@@ -10311,7 +10325,7 @@
     "4 Sorin, Imperious Bloodlord"
    ],
    "history": [
-    0,
+    null,
     0.1,
     0.7,
     0.4,
@@ -10515,7 +10529,7 @@
     "2 Vexing Bauble"
    ],
    "history": [
-    0,
+    null,
     0,
     0.1,
     0,
@@ -10662,7 +10676,7 @@
     0.5,
     5
    ],
-   "prev": 0.4
+   "prev": 0.5
   },
   {
    "id": "modern-5-color-creativity",
@@ -10704,7 +10718,7 @@
     "3 Leyline of the Void"
    ],
    "history": [
-    0,
+    null,
     1.2,
     0.4,
     1.5,
@@ -10903,14 +10917,14 @@
     0.7,
     7
    ],
-   "prev": 0.4
+   "prev": 0.5
   },
   {
    "id": "modern-hollow-one",
    "name": "Hollow One",
-   "share": 0.5,
+   "share": 0.4,
    "tier": 2,
-   "count": 27,
+   "count": 26,
    "title": "parabol336 · Modern League (5-0)",
    "url": "https://www.mtgo.com/decklist/modern-league-2026-12-0311337#deck_parabol336",
    "main": [
@@ -10945,7 +10959,7 @@
     "2 Wear // Tear"
    ],
    "history": [
-    2.5,
+    null,
     0.6,
     0.6,
     0.6,
@@ -11051,8 +11065,8 @@
    "flex": [
     [
      "Lightning Bolt",
-     89,
-     3.3
+     88,
+     3.2
     ],
     [
      "Blazing Rootwalla",
@@ -11067,7 +11081,7 @@
     [
      "Arid Mesa",
      81,
-     2.9
+     3
     ],
     [
      "Arena of Glory",
@@ -11076,223 +11090,52 @@
     ],
     [
      "Scalding Tarn",
-     74,
+     73,
      2.4
     ],
     [
      "Elegant Parlor",
-     74,
+     73,
      1
     ],
     [
      "Hardened Academic",
-     74,
+     73,
      4
     ],
     [
      "Sacred Foundry",
-     74,
+     73,
      3.7
     ],
     [
      "Practiced Offense",
-     70,
+     69,
      1.9
     ],
     [
      "Wooded Foothills",
-     59,
-     2.6
+     58,
+     2.7
     ],
     [
      "Ox of Agonas",
-     56,
+     58,
      1.1
     ],
     [
      "Blood Crypt",
-     26,
+     27,
      3
     ]
    ],
-   "lists": 27,
+   "lists": 26,
    "conv": [
     0.4,
     0.2,
     2
    ],
-   "prev": 0.4
-  },
-  {
-   "id": "modern-ramp-eldrazi",
-   "name": "Ramp Eldrazi",
-   "share": 0.4,
-   "tier": 2,
-   "count": 26,
-   "title": "volopt · Modern League (5-0)",
-   "url": "https://www.mtgo.com/decklist/modern-league-2026-12-1311337#deck_volopt",
-   "main": [
-    "4 Ancient Stirrings",
-    "1 Ba Sing Se",
-    "1 Boseiju, Who Endures",
-    "4 Devoted Druid",
-    "4 Devourer of Destiny",
-    "2 Dismember",
-    "4 Eldrazi Temple",
-    "4 Emrakul, the Promised End",
-    "6 Forest",
-    "1 Haywire Mite",
-    "4 Kozilek's Command",
-    "1 Luxior, Giada's Gift",
-    "1 Shifting Woodland",
-    "1 Sire of Seven Deaths",
-    "1 Soul-Guide Lantern",
-    "4 Sowing Mycospawn",
-    "3 Talisman of Resilience",
-    "1 Temporal Anomaly",
-    "3 Thought-Knot Seer",
-    "4 Ugin's Labyrinth",
-    "4 Urza's Saga",
-    "1 Vexing Bauble",
-    "1 Walking Ballista"
-   ],
-   "side": [
-    "2 Chalice of the Void",
-    "2 Force of Vigor",
-    "1 Grafdigger's Cage",
-    "1 Pithing Needle",
-    "1 Sire of Seven Deaths",
-    "2 Surgical Extraction",
-    "1 Thought-Knot Seer",
-    "3 Torpor Orb",
-    "2 Trinisphere"
-   ],
-   "history": [
-    0.8,
-    0.8,
-    0.4,
-    0.8,
-    0.3,
-    0.4,
-    0.5,
-    0,
-    0.7,
-    0.5,
-    0.3,
-    1
-   ],
-   "field": [
-    4,
-    11,
-    0
-   ],
-   "mu": [],
-   "metaWr": null,
-   "core": [
-    [
-     "Forest",
-     4
-    ],
-    [
-     "Eldrazi Temple",
-     4
-    ],
-    [
-     "Kozilek's Command",
-     4
-    ],
-    [
-     "Sowing Mycospawn",
-     4
-    ],
-    [
-     "Ugin's Labyrinth",
-     4
-    ],
-    [
-     "Emrakul, the Promised End",
-     3
-    ]
-   ],
-   "flex": [
-    [
-     "Devourer of Destiny",
-     88,
-     2
-    ],
-    [
-     "Utopia Sprawl",
-     81,
-     4
-    ],
-    [
-     "Sire of Seven Deaths",
-     81,
-     1.9
-    ],
-    [
-     "Sanctum of Ugin",
-     73,
-     1.2
-    ],
-    [
-     "Wooded Foothills",
-     73,
-     1.5
-    ],
-    [
-     "Shifting Woodland",
-     73,
-     1
-    ],
-    [
-     "Boseiju, Who Endures",
-     69,
-     1.1
-    ],
-    [
-     "Talisman of Impulse",
-     69,
-     3.3
-    ],
-    [
-     "Malevolent Rumble",
-     69,
-     4
-    ],
-    [
-     "Stomping Ground",
-     69,
-     1.9
-    ],
-    [
-     "Commercial District",
-     69,
-     1
-    ],
-    [
-     "Kozilek's Return",
-     69,
-     2.3
-    ],
-    [
-     "World Breaker",
-     65,
-     1.3
-    ],
-    [
-     "Ugin, Eye of the Storms",
-     65,
-     1.5
-    ]
-   ],
-   "lists": 26,
-   "conv": [
-    0.5,
-    0.3,
-    3
-   ],
-   "prev": 0.4
+   "prev": 0.5
   },
   {
    "id": "modern-simic-ritual",
@@ -11338,7 +11181,7 @@
     "2 Sanctum Prelate"
    ],
    "history": [
-    0,
+    null,
     0.6,
     0.5,
     0.5,
@@ -11521,6 +11364,177 @@
    "prev": 0.4
   },
   {
+   "id": "modern-ramp-eldrazi",
+   "name": "Ramp Eldrazi",
+   "share": 0.4,
+   "tier": 2,
+   "count": 25,
+   "title": "volopt · Modern League (5-0)",
+   "url": "https://www.mtgo.com/decklist/modern-league-2026-12-1311337#deck_volopt",
+   "main": [
+    "4 Ancient Stirrings",
+    "1 Ba Sing Se",
+    "1 Boseiju, Who Endures",
+    "4 Devoted Druid",
+    "4 Devourer of Destiny",
+    "2 Dismember",
+    "4 Eldrazi Temple",
+    "4 Emrakul, the Promised End",
+    "6 Forest",
+    "1 Haywire Mite",
+    "4 Kozilek's Command",
+    "1 Luxior, Giada's Gift",
+    "1 Shifting Woodland",
+    "1 Sire of Seven Deaths",
+    "1 Soul-Guide Lantern",
+    "4 Sowing Mycospawn",
+    "3 Talisman of Resilience",
+    "1 Temporal Anomaly",
+    "3 Thought-Knot Seer",
+    "4 Ugin's Labyrinth",
+    "4 Urza's Saga",
+    "1 Vexing Bauble",
+    "1 Walking Ballista"
+   ],
+   "side": [
+    "2 Chalice of the Void",
+    "2 Force of Vigor",
+    "1 Grafdigger's Cage",
+    "1 Pithing Needle",
+    "1 Sire of Seven Deaths",
+    "2 Surgical Extraction",
+    "1 Thought-Knot Seer",
+    "3 Torpor Orb",
+    "2 Trinisphere"
+   ],
+   "history": [
+    null,
+    0.8,
+    0.4,
+    0.8,
+    0.3,
+    0.4,
+    0.5,
+    0,
+    0.7,
+    0.5,
+    0.3,
+    1
+   ],
+   "field": [
+    4,
+    11,
+    0
+   ],
+   "mu": [],
+   "metaWr": null,
+   "core": [
+    [
+     "Forest",
+     4
+    ],
+    [
+     "Eldrazi Temple",
+     4
+    ],
+    [
+     "Kozilek's Command",
+     4
+    ],
+    [
+     "Sowing Mycospawn",
+     4
+    ],
+    [
+     "Ugin's Labyrinth",
+     4
+    ],
+    [
+     "Emrakul, the Promised End",
+     3
+    ]
+   ],
+   "flex": [
+    [
+     "Devourer of Destiny",
+     88,
+     2
+    ],
+    [
+     "Utopia Sprawl",
+     80,
+     4
+    ],
+    [
+     "Sire of Seven Deaths",
+     80,
+     1.9
+    ],
+    [
+     "Sanctum of Ugin",
+     72,
+     1.2
+    ],
+    [
+     "Wooded Foothills",
+     72,
+     1.5
+    ],
+    [
+     "Shifting Woodland",
+     72,
+     1
+    ],
+    [
+     "Boseiju, Who Endures",
+     68,
+     1.1
+    ],
+    [
+     "Talisman of Impulse",
+     68,
+     3.4
+    ],
+    [
+     "Malevolent Rumble",
+     68,
+     4
+    ],
+    [
+     "Stomping Ground",
+     68,
+     1.9
+    ],
+    [
+     "Commercial District",
+     68,
+     1
+    ],
+    [
+     "Kozilek's Return",
+     68,
+     2.4
+    ],
+    [
+     "World Breaker",
+     64,
+     1.3
+    ],
+    [
+     "Ugin, Eye of the Storms",
+     64,
+     1.6
+    ]
+   ],
+   "lists": 25,
+   "conv": [
+    0.5,
+    0.3,
+    3
+   ],
+   "prev": 0.4
+  },
+  {
    "id": "modern-orzhov-blink",
    "name": "Orzhov Blink",
    "share": 0.4,
@@ -11561,7 +11575,7 @@
     "3 Wrath of the Skies"
    ],
    "history": [
-    0.8,
+    null,
     0.1,
     0.1,
     0.3,
@@ -11692,534 +11706,7 @@
     0.1,
     1
    ],
-   "prev": 0.3
-  },
-  {
-   "id": "modern-selesnya-ritual",
-   "name": "Selesnya Ritual",
-   "share": 0.4,
-   "tier": 2,
-   "count": 21,
-   "title": "thekidmandude · Modern League (5-0)",
-   "url": "https://www.mtgo.com/decklist/modern-league-2026-11-2911337#deck_thekidmandude",
-   "main": [
-    "2 Arid Mesa",
-    "4 Badgermole Cub",
-    "4 Birthing Ritual",
-    "4 Brightglass Gearhulk",
-    "2 Ephemerate",
-    "4 Flagstones of Trokair",
-    "1 Forest",
-    "4 Guide of Souls",
-    "2 Lush Portico",
-    "4 Ocelot Pride",
-    "3 Plains",
-    "4 Ranger-Captain of Eos",
-    "3 Skyclave Apparition",
-    "4 Solitude",
-    "1 Starfield Shepherd",
-    "4 Temple Garden",
-    "4 White Orchid Phantom",
-    "4 Windswept Heath",
-    "2 Witch Enchanter"
-   ],
-   "side": [
-    "2 Aven Mindcensor",
-    "2 Boromir, Warden of the Tower",
-    "1 Deafening Silence",
-    "2 Gaddock Teeg",
-    "2 Haywire Mite",
-    "3 Sanctifier en-Vec",
-    "3 Vexing Bauble"
-   ],
-   "history": [
-    0,
-    0,
-    0,
-    0,
-    0.1,
-    0.7,
-    0.8,
-    0.6,
-    0,
-    0.6,
-    0.1,
-    0
-   ],
-   "field": [
-    3,
-    3,
-    0
-   ],
-   "mu": [],
-   "metaWr": null,
-   "core": [
-    [
-     "Birthing Ritual",
-     4
-    ],
-    [
-     "Flagstones of Trokair",
-     4
-    ],
-    [
-     "Guide of Souls",
-     4
-    ],
-    [
-     "Ocelot Pride",
-     4
-    ],
-    [
-     "Ranger-Captain of Eos",
-     4
-    ],
-    [
-     "Solitude",
-     4
-    ],
-    [
-     "White Orchid Phantom",
-     4
-    ],
-    [
-     "Windswept Heath",
-     4
-    ],
-    [
-     "Plains",
-     3
-    ],
-    [
-     "Ephemerate",
-     3
-    ],
-    [
-     "Arid Mesa",
-     3
-    ],
-    [
-     "Temple Garden",
-     2
-    ],
-    [
-     "Skyclave Apparition",
-     2
-    ],
-    [
-     "Witch Enchanter",
-     2
-    ],
-    [
-     "Lush Portico",
-     2
-    ],
-    [
-     "Forest",
-     1
-    ]
-   ],
-   "flex": [
-    [
-     "Abandoned Air Temple",
-     81,
-     2
-    ],
-    [
-     "Enlightened Confidant",
-     81,
-     4
-    ],
-    [
-     "Flickering Hound",
-     81,
-     1
-    ],
-    [
-     "Recruiter of the Guard",
-     81,
-     2
-    ],
-    [
-     "Delney, Streetwise Lookout",
-     71,
-     1
-    ]
-   ],
-   "lists": 21,
-   "conv": [
-    0.3,
-    0.2,
-    2
-   ],
-   "prev": 0.3
-  },
-  {
-   "id": "modern-mono-white-scam",
-   "name": "Mono White Scam",
-   "share": 0.4,
-   "tier": 2,
-   "count": 21,
-   "title": "Realitysmashr1 · Modern League (5-0)",
-   "url": "https://www.mtgo.com/decklist/modern-league-2026-12-1011337#deck_Realitysmashr1",
-   "main": [
-    "4 Abandoned Air Temple",
-    "4 Ephemerate",
-    "4 Flagstones of Trokair",
-    "4 Guide of Souls",
-    "2 March of Otherworldly Light",
-    "4 Ocelot Pride",
-    "1 Phelia, Exuberant Shepherd",
-    "10 Plains",
-    "4 Ranger-Captain of Eos",
-    "3 Skyclave Apparition",
-    "4 Solitude",
-    "4 Starfield Shepherd",
-    "2 Thraben Charm",
-    "3 Voice of Victory",
-    "4 White Orchid Phantom",
-    "3 Witch Enchanter"
-   ],
-   "side": [
-    "4 Aven Interrupter",
-    "4 Sanctifier en-Vec",
-    "3 Selfless Spirit",
-    "4 Wrath of the Skies"
-   ],
-   "history": [
-    0,
-    0,
-    0,
-    0,
-    0.1,
-    0.1,
-    0.8,
-    0.7,
-    1.2,
-    0.2,
-    0,
-    0.2
-   ],
-   "field": [
-    1,
-    2,
-    0
-   ],
-   "mu": [],
-   "metaWr": null,
-   "core": [
-    [
-     "Plains",
-     12
-    ],
-    [
-     "Guide of Souls",
-     4
-    ],
-    [
-     "Ocelot Pride",
-     4
-    ],
-    [
-     "Solitude",
-     4
-    ],
-    [
-     "Ranger-Captain of Eos",
-     4
-    ],
-    [
-     "Ephemerate",
-     4
-    ],
-    [
-     "Witch Enchanter",
-     3
-    ],
-    [
-     "Abandoned Air Temple",
-     3
-    ]
-   ],
-   "flex": [
-    [
-     "Enlightened Confidant",
-     86,
-     3.2
-    ],
-    [
-     "Starfield Shepherd",
-     86,
-     3.7
-    ],
-    [
-     "March of Otherworldly Light",
-     81,
-     2.5
-    ],
-    [
-     "Voice of Victory",
-     76,
-     2.9
-    ],
-    [
-     "Phelia, Exuberant Shepherd",
-     52,
-     2
-    ],
-    [
-     "White Orchid Phantom",
-     43,
-     3.9
-    ],
-    [
-     "Mishra's Factory",
-     38,
-     1
-    ]
-   ],
-   "lists": 21,
-   "conv": [
-    0.1,
-    0.2,
-    2
-   ],
-   "prev": 0.3
-  },
-  {
-   "id": "modern-yawgmoth",
-   "name": "Yawgmoth",
-   "share": 0.3,
-   "tier": 2,
-   "count": 20,
-   "title": "NickBolas90 · Modern League (5-0)",
-   "url": "https://www.mtgo.com/decklist/modern-league-2026-12-1111337#deck_NickBolas90",
-   "main": [
-    "4 Agatha's Soul Cauldron",
-    "1 Ba Sing Se",
-    "4 Badgermole Cub",
-    "2 Boseiju, Who Endures",
-    "4 Delighted Halfling",
-    "4 Dredger's Insight",
-    "1 Dryad Arbor",
-    "1 Endurance",
-    "2 Forest",
-    "1 Formidable Speaker",
-    "1 Ghost Quarter",
-    "4 Green Sun's Zenith",
-    "1 Grist, the Hunger Tide",
-    "1 Icetill Explorer",
-    "1 Mole Man, Moloid Master",
-    "2 Orcish Bowmasters",
-    "1 Ouroboroid",
-    "3 Overgrown Tomb",
-    "1 Shifting Woodland",
-    "2 Spymaster's Vault",
-    "1 Strangleroot Geist",
-    "1 Swamp",
-    "1 Underground Mortuary",
-    "4 Verdant Catacombs",
-    "3 Walking Ballista",
-    "3 Windswept Heath",
-    "3 Yawgmoth, Thran Physician",
-    "3 Young Wolf"
-   ],
-   "side": [
-    "2 Abrupt Decay",
-    "2 Fatal Push",
-    "2 Force of Vigor",
-    "1 Ghost Quarter",
-    "1 Guerrilla Gorilla",
-    "1 Soulless Jailer",
-    "3 Thoughtseize",
-    "1 Thrun, Breaker of Silence",
-    "2 Vexing Bauble"
-   ],
-   "history": [
-    0,
-    0.1,
-    0.9,
-    0.2,
-    0.4,
-    0.6,
-    0.2,
-    0,
-    0.2,
-    0.2,
-    0,
-    0.8
-   ],
-   "field": [
-    15,
-    18,
-    3
-   ],
-   "mu": [
-    [
-     "Rakdos Midrange",
-     1,
-     4,
-     0
-    ],
-    [
-     "Broodscale",
-     3,
-     4,
-     0
-    ],
-    [
-     "Azorius Control",
-     2,
-     4,
-     0
-    ]
-   ],
-   "metaWr": null,
-   "core": [
-    [
-     "Badgermole Cub",
-     4
-    ],
-    [
-     "Delighted Halfling",
-     4
-    ],
-    [
-     "Verdant Catacombs",
-     4
-    ],
-    [
-     "Agatha's Soul Cauldron",
-     4
-    ],
-    [
-     "Young Wolf",
-     4
-    ],
-    [
-     "Dredger's Insight",
-     3
-    ],
-    [
-     "Windswept Heath",
-     3
-    ],
-    [
-     "Yawgmoth, Thran Physician",
-     3
-    ],
-    [
-     "Walking Ballista",
-     3
-    ],
-    [
-     "Overgrown Tomb",
-     3
-    ],
-    [
-     "Green Sun's Zenith",
-     3
-    ],
-    [
-     "Spymaster's Vault",
-     3
-    ],
-    [
-     "Forest",
-     2
-    ],
-    [
-     "Boseiju, Who Endures",
-     2
-    ],
-    [
-     "Formidable Speaker",
-     1
-    ],
-    [
-     "Underground Mortuary",
-     1
-    ],
-    [
-     "Endurance",
-     1
-    ],
-    [
-     "Grist, the Hunger Tide",
-     1
-    ],
-    [
-     "Dryad Arbor",
-     1
-    ],
-    [
-     "Strangleroot Geist",
-     1
-    ],
-    [
-     "Swamp",
-     1
-    ]
-   ],
-   "flex": [
-    [
-     "Ouroboroid",
-     85,
-     1
-    ],
-    [
-     "Malevolent Rumble",
-     75,
-     3.3
-    ],
-    [
-     "Orcish Bowmasters",
-     55,
-     2.6
-    ],
-    [
-     "Ghost Quarter",
-     30,
-     1
-    ],
-    [
-     "Mole Man, Moloid Master",
-     30,
-     1
-    ],
-    [
-     "Shifting Woodland",
-     30,
-     1
-    ],
-    [
-     "Haywire Mite",
-     25,
-     1
-    ],
-    [
-     "Wooded Foothills",
-     25,
-     2.2
-    ],
-    [
-     "Icetill Explorer",
-     25,
-     1
-    ],
-    [
-     "Ba Sing Se",
-     25,
-     1
-    ]
-   ],
-   "lists": 20,
-   "conv": [
-    0.2,
-    0,
-    0
-   ],
-   "prev": 0.3
+   "prev": 0.4
   },
   {
    "id": "modern-aggro-eldrazi",
@@ -12263,7 +11750,7 @@
     "2 Void Mirror"
    ],
    "history": [
-    0,
+    null,
     0,
     0.2,
     0.3,
@@ -12461,7 +11948,7 @@
     "2 Obsidian Charmaw"
    ],
    "history": [
-    0,
+    null,
     0,
     0.1,
     0.1,
@@ -12603,6 +12090,543 @@
    "prev": 0.3
   },
   {
+   "id": "modern-selesnya-ritual",
+   "name": "Selesnya Ritual",
+   "share": 0.3,
+   "tier": 2,
+   "count": 20,
+   "title": "thekidmandude · Modern League (5-0)",
+   "url": "https://www.mtgo.com/decklist/modern-league-2026-11-2911337#deck_thekidmandude",
+   "main": [
+    "2 Arid Mesa",
+    "4 Badgermole Cub",
+    "4 Birthing Ritual",
+    "4 Brightglass Gearhulk",
+    "2 Ephemerate",
+    "4 Flagstones of Trokair",
+    "1 Forest",
+    "4 Guide of Souls",
+    "2 Lush Portico",
+    "4 Ocelot Pride",
+    "3 Plains",
+    "4 Ranger-Captain of Eos",
+    "3 Skyclave Apparition",
+    "4 Solitude",
+    "1 Starfield Shepherd",
+    "4 Temple Garden",
+    "4 White Orchid Phantom",
+    "4 Windswept Heath",
+    "2 Witch Enchanter"
+   ],
+   "side": [
+    "2 Aven Mindcensor",
+    "2 Boromir, Warden of the Tower",
+    "1 Deafening Silence",
+    "2 Gaddock Teeg",
+    "2 Haywire Mite",
+    "3 Sanctifier en-Vec",
+    "3 Vexing Bauble"
+   ],
+   "history": [
+    null,
+    0,
+    0,
+    0,
+    0.1,
+    0.7,
+    0.8,
+    0.6,
+    0,
+    0.6,
+    0.1,
+    0
+   ],
+   "field": [
+    3,
+    3,
+    0
+   ],
+   "mu": [],
+   "metaWr": null,
+   "core": [
+    [
+     "Birthing Ritual",
+     4
+    ],
+    [
+     "Flagstones of Trokair",
+     4
+    ],
+    [
+     "Guide of Souls",
+     4
+    ],
+    [
+     "Ocelot Pride",
+     4
+    ],
+    [
+     "Ranger-Captain of Eos",
+     4
+    ],
+    [
+     "Solitude",
+     4
+    ],
+    [
+     "White Orchid Phantom",
+     4
+    ],
+    [
+     "Windswept Heath",
+     4
+    ],
+    [
+     "Plains",
+     3
+    ],
+    [
+     "Ephemerate",
+     3
+    ],
+    [
+     "Arid Mesa",
+     3
+    ],
+    [
+     "Temple Garden",
+     2
+    ],
+    [
+     "Skyclave Apparition",
+     2
+    ],
+    [
+     "Witch Enchanter",
+     2
+    ],
+    [
+     "Lush Portico",
+     2
+    ],
+    [
+     "Forest",
+     1
+    ]
+   ],
+   "flex": [
+    [
+     "Abandoned Air Temple",
+     80,
+     2
+    ],
+    [
+     "Enlightened Confidant",
+     80,
+     4
+    ],
+    [
+     "Flickering Hound",
+     80,
+     1
+    ],
+    [
+     "Recruiter of the Guard",
+     80,
+     2
+    ],
+    [
+     "Delney, Streetwise Lookout",
+     75,
+     1
+    ]
+   ],
+   "lists": 20,
+   "conv": [
+    0.3,
+    0.2,
+    2
+   ],
+   "prev": 0.4
+  },
+  {
+   "id": "modern-yawgmoth",
+   "name": "Yawgmoth",
+   "share": 0.3,
+   "tier": 2,
+   "count": 19,
+   "title": "NickBolas90 · Modern League (5-0)",
+   "url": "https://www.mtgo.com/decklist/modern-league-2026-12-1111337#deck_NickBolas90",
+   "main": [
+    "4 Agatha's Soul Cauldron",
+    "1 Ba Sing Se",
+    "4 Badgermole Cub",
+    "2 Boseiju, Who Endures",
+    "4 Delighted Halfling",
+    "4 Dredger's Insight",
+    "1 Dryad Arbor",
+    "1 Endurance",
+    "2 Forest",
+    "1 Formidable Speaker",
+    "1 Ghost Quarter",
+    "4 Green Sun's Zenith",
+    "1 Grist, the Hunger Tide",
+    "1 Icetill Explorer",
+    "1 Mole Man, Moloid Master",
+    "2 Orcish Bowmasters",
+    "1 Ouroboroid",
+    "3 Overgrown Tomb",
+    "1 Shifting Woodland",
+    "2 Spymaster's Vault",
+    "1 Strangleroot Geist",
+    "1 Swamp",
+    "1 Underground Mortuary",
+    "4 Verdant Catacombs",
+    "3 Walking Ballista",
+    "3 Windswept Heath",
+    "3 Yawgmoth, Thran Physician",
+    "3 Young Wolf"
+   ],
+   "side": [
+    "2 Abrupt Decay",
+    "2 Fatal Push",
+    "2 Force of Vigor",
+    "1 Ghost Quarter",
+    "1 Guerrilla Gorilla",
+    "1 Soulless Jailer",
+    "3 Thoughtseize",
+    "1 Thrun, Breaker of Silence",
+    "2 Vexing Bauble"
+   ],
+   "history": [
+    null,
+    0.1,
+    0.9,
+    0.2,
+    0.4,
+    0.6,
+    0.2,
+    0,
+    0.2,
+    0.2,
+    0,
+    0.8
+   ],
+   "field": [
+    15,
+    18,
+    3
+   ],
+   "mu": [
+    [
+     "Rakdos Midrange",
+     1,
+     4,
+     0
+    ],
+    [
+     "Broodscale",
+     3,
+     4,
+     0
+    ],
+    [
+     "Azorius Control",
+     2,
+     4,
+     0
+    ]
+   ],
+   "metaWr": null,
+   "core": [
+    [
+     "Badgermole Cub",
+     4
+    ],
+    [
+     "Delighted Halfling",
+     4
+    ],
+    [
+     "Verdant Catacombs",
+     4
+    ],
+    [
+     "Agatha's Soul Cauldron",
+     4
+    ],
+    [
+     "Young Wolf",
+     4
+    ],
+    [
+     "Dredger's Insight",
+     3
+    ],
+    [
+     "Windswept Heath",
+     3
+    ],
+    [
+     "Yawgmoth, Thran Physician",
+     3
+    ],
+    [
+     "Walking Ballista",
+     3
+    ],
+    [
+     "Overgrown Tomb",
+     3
+    ],
+    [
+     "Green Sun's Zenith",
+     3
+    ],
+    [
+     "Spymaster's Vault",
+     3
+    ],
+    [
+     "Forest",
+     2
+    ],
+    [
+     "Boseiju, Who Endures",
+     2
+    ],
+    [
+     "Formidable Speaker",
+     1
+    ],
+    [
+     "Underground Mortuary",
+     1
+    ],
+    [
+     "Endurance",
+     1
+    ],
+    [
+     "Grist, the Hunger Tide",
+     1
+    ],
+    [
+     "Dryad Arbor",
+     1
+    ],
+    [
+     "Strangleroot Geist",
+     1
+    ],
+    [
+     "Swamp",
+     1
+    ]
+   ],
+   "flex": [
+    [
+     "Ouroboroid",
+     84,
+     1
+    ],
+    [
+     "Malevolent Rumble",
+     74,
+     3.4
+    ],
+    [
+     "Orcish Bowmasters",
+     53,
+     2.6
+    ],
+    [
+     "Ghost Quarter",
+     32,
+     1
+    ],
+    [
+     "Mole Man, Moloid Master",
+     32,
+     1
+    ],
+    [
+     "Shifting Woodland",
+     32,
+     1
+    ],
+    [
+     "Haywire Mite",
+     26,
+     1
+    ],
+    [
+     "Icetill Explorer",
+     26,
+     1
+    ],
+    [
+     "Ba Sing Se",
+     26,
+     1
+    ]
+   ],
+   "lists": 19,
+   "conv": [
+    0.2,
+    0,
+    0
+   ],
+   "prev": 0.3
+  },
+  {
+   "id": "modern-mono-white-scam",
+   "name": "Mono White Scam",
+   "share": 0.3,
+   "tier": 2,
+   "count": 19,
+   "title": "Realitysmashr1 · Modern League (5-0)",
+   "url": "https://www.mtgo.com/decklist/modern-league-2026-12-1011337#deck_Realitysmashr1",
+   "main": [
+    "4 Abandoned Air Temple",
+    "4 Ephemerate",
+    "4 Flagstones of Trokair",
+    "4 Guide of Souls",
+    "2 March of Otherworldly Light",
+    "4 Ocelot Pride",
+    "1 Phelia, Exuberant Shepherd",
+    "10 Plains",
+    "4 Ranger-Captain of Eos",
+    "3 Skyclave Apparition",
+    "4 Solitude",
+    "4 Starfield Shepherd",
+    "2 Thraben Charm",
+    "3 Voice of Victory",
+    "4 White Orchid Phantom",
+    "3 Witch Enchanter"
+   ],
+   "side": [
+    "4 Aven Interrupter",
+    "4 Sanctifier en-Vec",
+    "3 Selfless Spirit",
+    "4 Wrath of the Skies"
+   ],
+   "history": [
+    null,
+    0,
+    0,
+    0,
+    0.1,
+    0.1,
+    0.8,
+    0.7,
+    1.2,
+    0.2,
+    0,
+    0.2
+   ],
+   "field": [
+    1,
+    2,
+    0
+   ],
+   "mu": [],
+   "metaWr": null,
+   "core": [
+    [
+     "Plains",
+     12
+    ],
+    [
+     "Solitude",
+     4
+    ],
+    [
+     "Witch Enchanter",
+     3
+    ]
+   ],
+   "flex": [
+    [
+     "Abandoned Air Temple",
+     89,
+     3.1
+    ],
+    [
+     "Ephemerate",
+     89,
+     3.6
+    ],
+    [
+     "Guide of Souls",
+     89,
+     4
+    ],
+    [
+     "Ocelot Pride",
+     89,
+     4
+    ],
+    [
+     "Ranger-Captain of Eos",
+     89,
+     3.8
+    ],
+    [
+     "Starfield Shepherd",
+     89,
+     3.6
+    ],
+    [
+     "Enlightened Confidant",
+     84,
+     3.1
+    ],
+    [
+     "March of Otherworldly Light",
+     84,
+     2.5
+    ],
+    [
+     "Voice of Victory",
+     74,
+     3
+    ],
+    [
+     "Phelia, Exuberant Shepherd",
+     58,
+     2
+    ],
+    [
+     "White Orchid Phantom",
+     42,
+     3.9
+    ],
+    [
+     "Mishra's Factory",
+     42,
+     1
+    ],
+    [
+     "Clarion Conqueror",
+     26,
+     1.4
+    ],
+    [
+     "Haliya, Guided by Light",
+     26,
+     2.8
+    ]
+   ],
+   "lists": 19,
+   "conv": [
+    0.1,
+    0.2,
+    2
+   ],
+   "prev": 0.4
+  },
+  {
    "id": "modern-fight-rigging-eldrazi",
    "name": "Fight Rigging Eldrazi",
    "share": 0.3,
@@ -12641,7 +12665,7 @@
     "1 Warping Wail"
    ],
    "history": [
-    0,
+    null,
     0.2,
     1.1,
     0.5,
@@ -12879,7 +12903,7 @@
     "1 Terrasymbiosis"
    ],
    "history": [
-    0,
+    null,
     0,
     0,
     0,
@@ -13051,7 +13075,7 @@
     "2 Temporary Lockdown"
    ],
    "history": [
-    0,
+    null,
     0,
     0,
     0,
@@ -13251,7 +13275,7 @@
     "1 Twinshot Sniper"
    ],
    "history": [
-    0,
+    null,
     0.4,
     0.6,
     0.6,
@@ -13426,175 +13450,208 @@
     0.2,
     2
    ],
-   "prev": 0.2
+   "prev": 0.3
   },
   {
-   "id": "modern-izzet-control",
-   "name": "Izzet Control",
+   "id": "modern-hammer-time",
+   "name": "Hammer Time",
    "share": 0.3,
    "tier": 2,
    "count": 15,
-   "title": "thepensword · Modern League (5-0)",
-   "url": "https://www.mtgo.com/decklist/modern-league-2026-12-0811337#deck_thepensword",
+   "title": "Snoff · Modern League (5-0)",
+   "url": "https://www.mtgo.com/decklist/modern-league-2026-11-2711337#deck_Snoff",
    "main": [
-    "2 Blood Moon",
-    "2 Consult the Star Charts",
-    "3 Counterspell",
-    "4 Divining Duelist",
-    "4 Flame of Anor",
-    "2 Flare of Denial",
+    "4 Colossus Hammer",
+    "1 Cryptic Coat",
+    "4 Esper Sentinel",
     "4 Flooded Strand",
-    "2 Galvanic Discharge",
-    "5 Island",
-    "4 Lightning Bolt",
-    "1 Lórien Revealed",
-    "1 Misty Rainforest",
-    "4 Scalding Tarn",
-    "2 Sink into Stupor",
-    "2 Snapcaster Mage",
-    "2 Spell Snare",
-    "3 Splinter Twin",
-    "4 Steam Vents",
-    "4 Tamiyo, Inquisitive Student",
-    "2 Thundering Falls",
-    "4 Thundertrap Trainer"
+    "3 Hallowed Fountain",
+    "2 Inkmoth Nexus",
+    "1 Kappa Cannoneer",
+    "3 Kíli the Resourceful",
+    "1 Lavaspur Boots",
+    "4 Leyline Axe",
+    "3 Marsh Flats",
+    "4 Metallic Rebuke",
+    "1 Meticulous Archive",
+    "4 Mox Opal",
+    "4 Ornithopter",
+    "1 Paradise Mantle",
+    "3 Plains",
+    "4 Puresteel Paladin",
+    "1 Shadowspear",
+    "4 Stoneforge Mystic",
+    "4 Urza's Saga"
    ],
    "side": [
-    "4 Consign to Memory",
-    "1 Fire Magic",
-    "2 Meltdown",
-    "3 Mystical Dispute",
-    "3 Obsidian Charmaw",
-    "2 Relic of Progenitus"
+    "1 Assimilation Aegis",
+    "3 Consign to Memory",
+    "1 Erode",
+    "1 Grafdigger's Cage",
+    "1 Pithing Needle",
+    "2 Sanctifier en-Vec",
+    "2 Surge of Salvation",
+    "2 Teferi, Time Raveler",
+    "1 Tormod's Crypt",
+    "1 Vexing Bauble"
    ],
    "history": [
-    0,
-    0.1,
-    0.1,
-    0.1,
-    0.2,
-    0.1,
-    0.3,
-    0.4,
-    0.2,
+    null,
     0.6,
-    0.1,
-    0.2
-   ],
-   "field": [
+    0.4,
+    0.4,
+    0.4,
+    0.6,
+    0.2,
+    0.2,
     0,
-    1,
+    0.2,
+    0.1,
     0
    ],
-   "mu": [],
+   "field": [
+    20,
+    18,
+    0
+   ],
+   "mu": [
+    [
+     "Azorius Control",
+     6,
+     1,
+     0
+    ],
+    [
+     "Affinity",
+     1,
+     2,
+     0
+    ],
+    [
+     "Domain Zoo",
+     3,
+     1,
+     0
+    ],
+    [
+     "Esper Blink",
+     0,
+     3,
+     0
+    ]
+   ],
    "metaWr": null,
    "core": [
     [
-     "Island",
+     "Colossus Hammer",
      4
     ],
     [
-     "Scalding Tarn",
+     "Leyline Axe",
      4
     ],
     [
-     "Counterspell",
+     "Mox Opal",
      4
     ],
     [
-     "Lightning Bolt",
+     "Puresteel Paladin",
      4
     ],
     [
-     "Flooded Strand",
+     "Urza's Saga",
+     4
+    ],
+    [
+     "Plains",
      3
     ],
     [
-     "Steam Vents",
-     3
-    ],
-    [
-     "Thundering Falls",
+     "Inkmoth Nexus",
      2
+    ],
+    [
+     "Shadowspear",
+     1
     ]
    ],
    "flex": [
     [
-     "Galvanic Discharge",
-     80,
-     2.8
-    ],
-    [
-     "Lórien Revealed",
-     73,
-     3
-    ],
-    [
-     "Otawara, Soaring City",
-     67,
-     1.1
-    ],
-    [
-     "Force of Negation",
-     67,
-     3.8
-    ],
-    [
-     "Spell Snare",
-     60,
-     2.2
-    ],
-    [
-     "Murktide Regent",
-     60,
-     3.8
-    ],
-    [
-     "Prismari Charm",
-     60,
-     3.6
-    ],
-    [
-     "Subtlety",
-     53,
-     3.8
-    ],
-    [
-     "Consider",
-     53,
+     "Stoneforge Mystic",
+     87,
      4
     ],
     [
-     "Polluted Delta",
-     47,
-     2.6
+     "Ornithopter",
+     87,
+     3.7
     ],
     [
-     "Flow State",
-     47,
-     4
+     "Lavaspur Boots",
+     87,
+     1
     ],
     [
-     "Preordain",
-     47,
+     "Cryptic Coat",
+     87,
+     1
+    ],
+    [
+     "Super-Soldier Serum",
+     87,
+     1.8
+    ],
+    [
+     "Metallic Rebuke",
+     87,
      3.9
     ],
     [
-     "Sink into Stupor",
-     40,
+     "Hallowed Fountain",
+     87,
+     2.4
+    ],
+    [
+     "Flooded Strand",
+     80,
+     3.8
+    ],
+    [
+     "Marsh Flats",
+     73,
      2.3
     ],
     [
-     "Divining Duelist",
-     40,
-     3.7
+     "Kíli the Resourceful",
+     67,
+     3.3
+    ],
+    [
+     "Meticulous Archive",
+     67,
+     1.4
+    ],
+    [
+     "Esper Sentinel",
+     60,
+     4
+    ],
+    [
+     "Arid Mesa",
+     53,
+     3
+    ],
+    [
+     "Paradise Mantle",
+     47,
+     1
     ]
    ],
    "lists": 15,
    "conv": [
     0.2,
-    0,
-    0
+    0.1,
+    1
    ],
    "prev": null
   }
