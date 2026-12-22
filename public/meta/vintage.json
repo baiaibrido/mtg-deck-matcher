@@ -1,14 +1,13 @@
 {
- "updated": "2026-12-21",
- "prevDate": "2026-12-20",
+ "updated": "2026-12-22",
+ "prevDate": "2026-12-21",
  "source": "MTGODecklistCache",
  "period": "ultimi 2 mesi",
  "sourceNote": "tornei MTGO, melee.gg e CardsRealm",
- "decksAnalyzed": 2711,
- "unknownPct": 4.8,
+ "decksAnalyzed": 2799,
+ "unknownPct": 4.7,
  "rogue": [],
  "historyWeeks": [
-  "2026-09-21",
   "2026-09-28",
   "2026-10-05",
   "2026-10-12",
@@ -19,323 +18,17 @@
   "2026-11-16",
   "2026-11-23",
   "2026-11-30",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-14"
  ],
  "stats": {
   "cardsUp": [
    [
-    "Thoughtseize",
-    27.9,
-    18.3,
-    [
-     null,
-     12.7,
-     20.9,
-     29,
-     19.2,
-     42.4,
-     21.7,
-     15.4,
-     16,
-     19,
-     32.9,
-     8.8
-    ]
-   ],
-   [
-    "Bloodstained Mire",
-    11.3,
-    1.9,
-    [
-     null,
-     0.6,
-     12.1,
-     14.5,
-     0.6,
-     37.7,
-     0.6,
-     0.6,
-     1.2,
-     3.1,
-     13.7,
-     1.8
-    ]
-   ],
-   [
-    "Verdant Catacombs",
-    12.3,
-    2.9,
-    [
-     null,
-     1.8,
-     12.6,
-     16.9,
-     1.8,
-     38.5,
-     0.6,
-     0,
-     3.1,
-     4.8,
-     15.3,
-     0.9
-    ]
-   ],
-   [
-    "Marsh Flats",
-    10.3,
-    1.4,
-    [
-     null,
-     1.2,
-     10.7,
-     15,
-     0,
-     34.3,
-     0,
-     0.6,
-     1.8,
-     2.1,
-     13,
-     0
-    ]
-   ],
-   [
-    "Barrowgoyf",
-    9.4,
-    1.2,
-    [
-     null,
-     0,
-     4.9,
-     5.3,
-     0.6,
-     17.1,
-     0.6,
-     0,
-     0,
-     2.4,
-     11.6,
-     0.9
-    ]
-   ],
-   [
-    "Wooded Foothills",
-    8.3,
-    0.3,
-    [
-     null,
-     0,
-     11.2,
-     13.5,
-     0.6,
-     31.6,
-     0,
-     0.6,
-     0,
-     0.5,
-     10.3,
-     0.9
-    ]
-   ],
-   [
-    "Lotus Petal",
-    17.4,
-    9.7,
-    [
-     null,
-     7.3,
-     11.7,
-     16.4,
-     10.8,
-     22.3,
-     7,
-     10.5,
-     6.7,
-     11.6,
-     18.3,
-     14.2
-    ]
-   ],
-   [
-    "Dauthi Voidwalker",
-    8.9,
-    1.8,
-    [
-     null,
-     0.6,
-     3.9,
-     3.9,
-     1.2,
-     14.7,
-     0.6,
-     0.6,
-     0.6,
-     3.1,
-     11,
-     0.9
-    ]
-   ],
-   [
-    "Windswept Heath",
-    7.6,
-    0.7,
-    [
-     null,
-     0.6,
-     7.8,
-     11.6,
-     0,
-     22.1,
-     0.6,
-     0,
-     0.6,
-     1,
-     9.6,
-     0
-    ]
-   ],
-   [
-    "Polluted Delta",
-    53,
-    46.3,
-    [
-     null,
-     47.9,
-     48.1,
-     51.2,
-     47.9,
-     60.4,
-     45.2,
-     39.5,
-     46.6,
-     49.2,
-     55.9,
-     41.6
-    ]
-   ]
-  ],
-  "cardsDown": [
-   [
-    "Black Lotus",
-    67.7,
-    86.7,
-    [
-     null,
-     89.1,
-     79.1,
-     72.5,
-     92.8,
-     39.6,
-     87.3,
-     92,
-     91.4,
-     82.7,
-     61.9,
-     90.3
-    ]
-   ],
-   [
-    "Mox Jet",
-    67.2,
-    83.2,
-    [
-     null,
-     87.9,
-     77.7,
-     72,
-     89.8,
-     37.8,
-     83.4,
-     85.8,
-     89.6,
-     79.6,
-     61.9,
-     87.6
-    ]
-   ],
-   [
-    "Mox Sapphire",
-    69,
-    85,
-    [
-     null,
-     89.1,
-     78.6,
-     72.9,
-     91,
-     37.9,
-     86.6,
-     88.9,
-     90.2,
-     81,
-     63.9,
-     88.5
-    ]
-   ],
-   [
-    "Mox Pearl",
-    63.3,
-    78.3,
-    [
-     null,
-     80,
-     70.9,
-     66.2,
-     82.6,
-     35.4,
-     82.8,
-     82.7,
-     82.8,
-     73.2,
-     57.5,
-     85.8
-    ]
-   ],
-   [
-    "Mox Ruby",
-    48.8,
-    62.3,
-    [
-     null,
-     68.5,
-     63.1,
-     52.7,
-     73.7,
-     27.7,
-     66.9,
-     69.1,
-     67.5,
-     56.1,
-     42,
-     75.2
-    ]
-   ],
-   [
-    "Urza's Saga",
-    55.4,
-    67.7,
-    [
-     null,
-     68.5,
-     62.1,
-     59.4,
-     76,
-     39.3,
-     72.6,
-     70.4,
-     70.6,
-     63.7,
-     51.1,
-     71.7
-    ]
-   ],
-   [
     "Mox Emerald",
-    50.3,
-    62.5,
+    76.3,
+    54.9,
     [
-     null,
-     73.3,
+     72.8,
      62.6,
      51.7,
      76,
@@ -344,168 +37,475 @@
      72.8,
      66.9,
      55.3,
-     43.4,
-     77
+     43.6,
+     77,
+     75.6
     ]
    ],
    [
-    "Mana Vault",
-    26.5,
-    38.1,
+    "Mox Ruby",
+    74.6,
+    54.2,
     [
-     null,
-     35.8,
-     31.1,
-     30.4,
-     43.7,
-     16.9,
-     38.2,
-     46.3,
-     38,
-     34.9,
-     23.3,
-     38.9
+     67.7,
+     63.1,
+     52.7,
+     73.7,
+     27.7,
+     66.9,
+     69.1,
+     67.5,
+     56.1,
+     42.2,
+     75.2,
+     74
     ]
    ],
    [
-    "Ancestral Recall",
-    50.8,
-    61.9,
+    "Mana Crypt",
+    72.5,
+    54,
     [
-     null,
-     70.9,
-     57.3,
-     57,
-     76,
-     31.3,
-     58,
-     63,
+     65.2,
+     56.8,
+     49.3,
+     69.5,
+     29,
+     60.5,
+     65.4,
      62,
-     62.9,
-     48.6,
-     59.3
+     55.6,
+     45.4,
+     74.3,
+     70.7
     ]
    ],
    [
-    "Karn, the Great Creator",
-    20.3,
-    30.9,
+    "Mox Pearl",
+    86.4,
+    70,
     [
-     null,
-     28.5,
-     28.2,
-     23.7,
-     34.1,
-     12.9,
-     34.4,
+     79.7,
+     70.9,
+     66.2,
+     82.6,
+     35.4,
+     82.8,
+     82.7,
+     82.8,
+     73.2,
+     57.8,
+     85.8,
+     87
+    ]
+   ],
+   [
+    "Sol Ring",
+    63.6,
+    48.4,
+    [
+     52.5,
+     49.5,
+     40.1,
+     64.7,
+     26.3,
+     52.9,
+     61.7,
+     55.8,
+     48.5,
+     40.9,
+     64.6,
+     62.6
+    ]
+   ],
+   [
+    "Mox Jet",
+    88.6,
+    75.2,
+    [
+     88,
+     77.7,
+     72,
+     89.8,
+     37.8,
+     83.4,
+     85.8,
+     89.6,
+     79.6,
+     62,
+     87.6,
+     89.4
+    ]
+   ],
+   [
+    "Black Lotus",
+    90.7,
+    77.4,
+    [
+     89.2,
+     79.1,
+     72.5,
+     92.8,
+     39.6,
+     87.3,
+     92,
+     91.4,
+     82.7,
+     62,
+     90.3,
+     91.1
+    ]
+   ],
+   [
+    "Vexing Bauble",
+    77.5,
+    64.2,
+    [
+     60.1,
+     57.8,
+     50.7,
+     66.5,
+     35.9,
+     64.3,
+     69.1,
+     71.2,
+     63.2,
+     60.9,
+     77.9,
+     77.2
+    ]
+   ],
+   [
+    "Mox Sapphire",
+    89.4,
+    77,
+    [
+     89.2,
+     78.6,
+     72.9,
+     91,
+     37.9,
+     86.6,
+     88.9,
+     90.2,
+     81,
+     64,
+     88.5,
+     90.2
+    ]
+   ],
+   [
+    "Urza's Saga",
+    72.9,
+    61,
+    [
+     69,
+     62.1,
+     59.4,
+     76,
+     39.3,
+     72.6,
+     70.4,
+     70.6,
+     63.7,
+     51.5,
+     71.7,
+     74
+    ]
+   ]
+  ],
+  "cardsDown": [
+   [
+    "Misty Rainforest",
+    30.1,
+    42.4,
+    [
+     44.9,
+     39.8,
+     45.9,
+     39.5,
+     54.7,
+     42,
      38.9,
-     34.4,
-     25.2,
-     17.6,
-     31
+     44.2,
+     37.5,
+     47.6,
+     31.9,
+     28.5
+    ]
+   ],
+   [
+    "Polluted Delta",
+    38.1,
+    49.8,
+    [
+     48.1,
+     48.1,
+     51.2,
+     47.9,
+     60.4,
+     45.2,
+     39.5,
+     46.6,
+     49.2,
+     55.3,
+     41.6,
+     35
+    ]
+   ],
+   [
+    "Thoughtseize",
+    11.9,
+    23.2,
+    [
+     13.3,
+     20.9,
+     29,
+     19.2,
+     42.4,
+     21.7,
+     15.4,
+     16,
+     19,
+     32.6,
+     8.8,
+     14.6
+    ]
+   ],
+   [
+    "Brainstorm",
+    20.3,
+    30.1,
+    [
+     24.1,
+     27.7,
+     36.7,
+     26.3,
+     39.2,
+     28,
+     26.5,
+     28.8,
+     29.7,
+     32.4,
+     17.7,
+     22.8
+    ]
+   ],
+   [
+    "Spell Pierce",
+    13.6,
+    21.4,
+    [
+     20.9,
+     19.9,
+     29,
+     20.4,
+     26.1,
+     24.2,
+     19.1,
+     20.2,
+     22.3,
+     21.8,
+     13.3,
+     13.8
+    ]
+   ],
+   [
+    "Mental Misstep",
+    58.1,
+    65.8,
+    [
+     67.7,
+     51.9,
+     55.6,
+     65.3,
+     53.1,
+     61.1,
+     57.4,
+     62.6,
+     69.1,
+     67,
+     61.9,
+     54.5
+    ]
+   ],
+   [
+    "Fatal Push",
+    3.4,
+    10.7,
+    [
+     16.5,
+     15.5,
+     14.5,
+     9.6,
+     30.6,
+     9.6,
+     2.5,
+     5.5,
+     9.5,
+     16.6,
+     1.8,
+     4.9
+    ]
+   ],
+   [
+    "Dark Ritual",
+    2.1,
+    9.3,
+    [
+     3.2,
+     3.9,
+     9.2,
+     4.2,
+     10.1,
+     3.2,
+     6.2,
+     6.1,
+     9,
+     11.9,
+     1.8,
+     2.4
+    ]
+   ],
+   [
+    "Bilbo, Thief in the Night",
+    16.9,
+    23.9,
+    [
+     25.9,
+     23.8,
+     29,
+     24,
+     23.2,
+     24.2,
+     19.1,
+     22.1,
+     26.6,
+     23.8,
+     18.6,
+     15.4
+    ]
+   ],
+   [
+    "Verdant Catacombs",
+    0.8,
+    7.7,
+    [
+     1.9,
+     12.6,
+     16.9,
+     1.8,
+     38.5,
+     0.6,
+     0,
+     3.1,
+     4.8,
+     15.1,
+     0.9,
+     0.8
     ]
    ]
   ],
   "side": [
    [
     "Null Rod",
-    44.9,
-    8
+    43.7,
+    5.8
    ],
    [
     "Consign to Memory",
-    44.1,
-    6.4
-   ],
-   [
-    "Pithing Needle",
-    40.7,
-    14.7
+    42.8,
+    5.3
    ],
    [
     "Swords to Plowshares",
-    39.8,
-    14.6
+    39.9,
+    14.8
+   ],
+   [
+    "Pithing Needle",
+    39.6,
+    12.5
    ],
    [
     "Containment Priest",
-    35.7,
-    11
-   ],
-   [
-    "Lurrus of the Dream-Den",
-    34.3,
-    10.8
+    36,
+    11.5
    ],
    [
     "Grafdigger's Cage",
-    33.6,
-    6.6
+    34.5,
+    7.1
+   ],
+   [
+    "Lurrus of the Dream-Den",
+    34.2,
+    11.5
    ],
    [
     "Mindbreak Trap",
-    32.7,
-    9.1
+    33.2,
+    9
    ],
    [
     "The Tabernacle at Pendrell Vale",
-    28.8,
-    11
-   ],
-   [
-    "Leyline of the Void",
-    26,
-    8.7
+    27.6,
+    9
    ],
    [
     "Soul-Guide Lantern",
-    25.4,
-    8.4
+    25.7,
+    8.3
+   ],
+   [
+    "Leyline of the Void",
+    25.5,
+    7.3
    ],
    [
     "Dismember",
-    22.6,
-    1.5
+    24,
+    2.7
    ],
    [
     "Force of Negation",
-    21.6,
-    3.9
+    21.9,
+    4.9
    ],
    [
     "Pyroblast",
-    19.9,
-    -11
+    20,
+    -10.8
    ],
    [
     "Mystical Dispute",
-    18,
-    5.6
+    17.2,
+    4.4
    ],
    [
     "Portable Hole",
-    15.6,
-    6.7
-   ],
-   [
-    "Nihil Spellbomb",
-    15.3,
-    -0.4
+    17.1,
+    8.3
    ],
    [
     "Argentum Masticore",
-    14.2,
-    1.5
+    15.9,
+    3.6
+   ],
+   [
+    "Nihil Spellbomb",
+    15,
+    -0.7
    ],
    [
     "Long Goodbye",
-    14.2,
-    5.2
+    13.7,
+    4.4
    ],
    [
     "Force of Vigor",
-    12.6,
-    -3.3
+    12.9,
+    -3.4
    ]
   ]
  },
@@ -514,23 +514,22 @@
   {
    "id": "vintage-esper-lurrus-control",
    "name": "Esper Lurrus Control",
-   "share": 10.4,
+   "share": 10.3,
    "tier": 1,
-   "count": 282,
-   "title": "Montolio · Vintage Challenge 32 (4th Place)",
-   "url": "https://www.mtgo.com/decklist/vintage-challenge-32-2026-12-1312861763#deck_Montolio",
+   "count": 289,
+   "title": "jeunejulio · Vintage Challenge 32 (2nd Place)",
+   "url": "https://www.mtgo.com/decklist/vintage-challenge-32-2026-12-1912862649#deck_jeunejulio",
    "main": [
     "1 Ancestral Recall",
-    "2 Bilbo, Thief in the Night",
+    "3 Bilbo, Thief in the Night",
     "1 Black Lotus",
+    "1 Brainstorm",
     "1 Demonic Tutor",
     "1 Flooded Strand",
     "3 Flow State",
-    "1 Flusterstorm",
     "3 Force of Negation",
     "4 Force of Will",
     "1 Gitaxian Probe",
-    "1 Island",
     "1 Karakas",
     "3 Lórien Revealed",
     "1 Mental Misstep",
@@ -539,8 +538,9 @@
     "1 Mox Jet",
     "1 Mox Pearl",
     "1 Mox Sapphire",
+    "1 Nihil Spellbomb",
     "1 Null Rod",
-    "3 Orcish Bowmasters",
+    "2 Orcish Bowmasters",
     "1 Polluted Delta",
     "1 Prismatic Ending",
     "4 Psychic Frog",
@@ -551,26 +551,27 @@
     "1 Thoughtseize",
     "1 Time Walk",
     "1 Treasure Cruise",
-    "2 Tundra",
+    "3 Tundra",
     "3 Underground Sea",
     "1 Urza's Saga",
-    "1 Vexing Bauble",
     "4 Wasteland"
    ],
    "side": [
     "2 Consign to Memory",
-    "4 Containment Priest",
-    "1 Erode",
+    "3 Containment Priest",
+    "1 Fatal Push",
     "1 Long Goodbye",
     "1 Lurrus of the Dream-Den",
     "1 Mystical Dispute",
-    "2 Nihil Spellbomb",
-    "2 Null Rod",
-    "1 Swords to Plowshares"
+    "1 Nihil Spellbomb",
+    "1 Null Rod",
+    "1 Prismatic Ending",
+    "1 Stony Silence",
+    "1 Swords to Plowshares",
+    "1 The Tabernacle at Pendrell Vale"
    ],
    "history": [
-    null,
-    4.8,
+    5.1,
     6.8,
     10.6,
     10.8,
@@ -579,12 +580,13 @@
     10.5,
     12.9,
     14,
-    13.5,
-    10.6
+    13.3,
+    10.6,
+    8.9
    ],
    "field": [
-    539,
-    454,
+    542,
+    455,
     68
    ],
    "mu": [
@@ -596,8 +598,8 @@
     ],
     [
      "Raker Shops",
-     40,
-     44,
+     41,
+     46,
      2
     ],
     [
@@ -620,15 +622,9 @@
     ],
     [
      "Lurrus Breach",
-     31,
+     32,
      27,
      8
-    ],
-    [
-     "Scam",
-     43,
-     33,
-     6
     ],
     [
      "Dredge",
@@ -637,16 +633,16 @@
      2
     ],
     [
-     "Lurrus PO",
-     31,
-     34,
-     16
+     "Scam",
+     44,
+     33,
+     6
     ],
     [
-     "Other Aggro",
-     28,
-     16,
-     2
+     "Lurrus PO",
+     32,
+     34,
+     16
     ],
     [
      "Other Lurrus",
@@ -655,15 +651,21 @@
      4
     ],
     [
+     "Other Aggro",
+     28,
+     16,
+     2
+    ],
+    [
      "UB Lurrus Control",
-     30,
+     29,
      26,
      6
     ],
     [
      "Countervine",
      25,
-     14,
+     13,
      0
     ],
     [
@@ -739,7 +741,7 @@
      0
     ]
    ],
-   "metaWr": 53,
+   "metaWr": 52.9,
    "core": [
     [
      "Force of Will",
@@ -863,7 +865,7 @@
     ],
     [
      "Orcish Bowmasters",
-     78,
+     79,
      2.3
     ],
     [
@@ -882,18 +884,18 @@
      1
     ],
     [
-     "Brainstorm",
-     66,
-     1
-    ],
-    [
      "Null Rod",
-     66,
+     67,
      1.4
     ],
     [
+     "Brainstorm",
+     67,
+     1
+    ],
+    [
      "Flusterstorm",
-     59,
+     57,
      1.1
     ],
     [
@@ -903,80 +905,79 @@
     ],
     [
      "Undercity Sewers",
-     50,
+     49,
      1
     ]
    ],
-   "lists": 282,
+   "lists": 289,
    "conv": [
     11.7,
-    12.8,
-    37
+    12.5,
+    38
    ],
    "prev": 10.4
   },
   {
    "id": "vintage-blue-control",
    "name": "Blue Control",
-   "share": 9.4,
+   "share": 9.2,
    "tier": 1,
-   "count": 255,
-   "title": "RickyTrooper · Vintage League (5-0)",
-   "url": "https://www.mtgo.com/decklist/vintage-league-2026-12-0511369#deck_RickyTrooper",
+   "count": 257,
+   "title": "pow22 · Vintage League (5-0)",
+   "url": "https://www.mtgo.com/decklist/vintage-league-2026-12-1411369#deck_pow22",
    "main": [
     "1 Ancestral Recall",
+    "2 Ancient Tomb",
     "1 Black Lotus",
     "1 Brainstorm",
-    "1 Consign to Memory",
-    "2 Council of Reeds",
-    "1 Flooded Strand",
+    "4 Flooded Strand",
     "3 Flow State",
-    "3 Force of Negation",
+    "1 Flusterstorm",
+    "2 Force of Negation",
     "4 Force of Will",
     "1 Gitaxian Probe",
     "1 Island",
+    "1 Karakas",
     "1 Karn, the Great Creator",
     "1 Lavinia, Azorius Renegade",
-    "3 Lórien Revealed",
+    "3 Lieutenant Commander Data",
+    "2 Loch Mare",
+    "2 Lórien Revealed",
     "1 Mental Misstep",
+    "1 Merchant Scroll",
     "1 Meticulous Archive",
-    "1 Misty Rainforest",
+    "1 Mindbreak Trap",
     "1 Mox Emerald",
     "1 Mox Jet",
     "1 Mox Pearl",
     "1 Mox Ruby",
     "1 Mox Sapphire",
-    "1 Polluted Delta",
-    "4 Quantum Riddler",
-    "1 Scalding Tarn",
-    "1 Snapcaster Mage",
+    "1 Pithing Needle",
+    "1 Plains",
+    "2 Quantum Riddler",
     "1 Sol Ring",
     "4 Stock Up",
     "1 Strip Mine",
     "3 Swords to Plowshares",
+    "1 Teferi, Time Raveler",
     "1 Time Walk",
     "4 Tundra",
-    "1 Urza's Saga",
-    "1 Vexing Bauble",
-    "4 Wasteland",
-    "1 Wrath of the Skies"
+    "1 Urza's Saga"
    ],
    "side": [
-    "1 Consign to Memory",
+    "1 Commandeer",
+    "2 Consign to Memory",
+    "2 Containment Priest",
     "1 Erode",
-    "2 Flusterstorm",
-    "1 Grafdigger's Cage",
-    "2 Null Rod",
+    "2 Mystical Dispute",
+    "1 Narset, Parter of Veils",
     "1 Overencumbered",
-    "1 Pithing Needle",
     "2 Soul-Guide Lantern",
     "1 Stony Silence",
     "1 Swords to Plowshares",
-    "1 The Tabernacle at Pendrell Vale",
-    "1 Wrath of the Skies"
+    "1 The Tabernacle at Pendrell Vale"
    ],
    "history": [
-    null,
     0,
     5.3,
     8.2,
@@ -986,8 +987,9 @@
     6.2,
     5.5,
     2.4,
-    5.9,
-    0.9
+    5.8,
+    0.9,
+    2.4
    ],
    "field": [
     501,
@@ -1032,16 +1034,16 @@
      2
     ],
     [
-     "Scam",
-     61,
-     73,
-     10
-    ],
-    [
      "Dredge",
      2,
      1,
      0
+    ],
+    [
+     "Scam",
+     61,
+     73,
+     10
     ],
     [
      "Lurrus PO",
@@ -1050,16 +1052,16 @@
      0
     ],
     [
-     "Other Aggro",
-     64,
-     78,
-     14
-    ],
-    [
      "Other Lurrus",
      89,
      85,
      6
+    ],
+    [
+     "Other Aggro",
+     64,
+     78,
+     14
     ],
     [
      "UB Lurrus Control",
@@ -1110,7 +1112,7 @@
      0
     ]
    ],
-   "metaWr": 45.8,
+   "metaWr": 45.7,
    "core": [],
    "flex": [
     [
@@ -1184,10 +1186,10 @@
      1
     ]
    ],
-   "lists": 255,
+   "lists": 257,
    "conv": [
-    10,
-    5.2,
+    9.6,
+    4.9,
     15
    ],
    "prev": 9.4
@@ -1195,18 +1197,18 @@
   {
    "id": "vintage-raker-shops",
    "name": "Raker Shops",
-   "share": 7.4,
+   "share": 8.2,
    "tier": 1,
-   "count": 201,
-   "title": "zippzipp_ · Vintage League (5-0)",
-   "url": "https://www.mtgo.com/decklist/vintage-league-2026-12-1311369#deck_zippzipp_",
+   "count": 230,
+   "title": "pirol94 · Vintage League (5-0)",
+   "url": "https://www.mtgo.com/decklist/vintage-league-2026-12-2011369#deck_pirol94",
    "main": [
     "4 Ancient Tomb",
     "1 Black Lotus",
     "1 Chalice of the Void",
-    "1 City of Traitors",
     "4 Glaring Fleshraker",
     "4 Grim Monolith",
+    "1 Inventors' Fair",
     "1 Karn, the Great Creator",
     "1 Mana Crypt",
     "1 Mana Vault",
@@ -1234,17 +1236,16 @@
    ],
    "side": [
     "2 Argentum Masticore",
-    "1 Defense Grid",
-    "2 Dismember",
-    "3 Grafdigger's Cage",
+    "3 Dismember",
+    "2 Grafdigger's Cage",
     "3 Mindbreak Trap",
     "1 Mycosynth Lattice",
     "1 Pithing Needle",
-    "2 Portable Hole"
+    "2 Portable Hole",
+    "1 Soul-Guide Lantern"
    ],
    "history": [
-    null,
-    5.5,
+    5.7,
     6.8,
     4.3,
     6,
@@ -1253,19 +1254,20 @@
     16,
     12.9,
     8.6,
-    10,
-    15.9
+    10.3,
+    15.9,
+    23.6
    ],
    "field": [
-    279,
-    220,
+    283,
+    223,
     16
    ],
    "mu": [
     [
      "Esper Lurrus Control",
-     44,
-     40,
+     46,
+     41,
      2
     ],
     [
@@ -1277,7 +1279,7 @@
     [
      "Initiative",
      21,
-     14,
+     15,
      0
     ],
     [
@@ -1299,27 +1301,21 @@
      2
     ],
     [
-     "Scam",
-     28,
-     10,
-     0
-    ],
-    [
      "Dredge",
      23,
      8,
      2
     ],
     [
-     "Lurrus PO",
-     20,
-     9,
+     "Scam",
+     28,
+     10,
      0
     ],
     [
-     "Other Aggro",
-     7,
-     14,
+     "Lurrus PO",
+     20,
+     9,
      0
     ],
     [
@@ -1329,9 +1325,15 @@
      0
     ],
     [
+     "Other Aggro",
+     7,
+     14,
+     0
+    ],
+    [
      "UB Lurrus Control",
-     15,
-     10,
+     16,
+     11,
      0
     ],
     [
@@ -1360,7 +1362,7 @@
     ],
     [
      "Jeskai Lurrus",
-     10,
+     11,
      7,
      4
     ],
@@ -1509,7 +1511,7 @@
    "flex": [
     [
      "Inventors' Fair",
-     81,
+     80,
      1
     ],
     [
@@ -1519,17 +1521,17 @@
     ],
     [
      "Trinisphere",
-     65,
+     69,
      1
     ],
     [
      "City of Traitors",
-     47,
+     43,
      1.3
     ],
     [
      "Pithing Needle",
-     44,
+     41,
      1
     ],
     [
@@ -1538,62 +1540,56 @@
      1
     ]
    ],
-   "lists": 201,
+   "lists": 230,
    "conv": [
-    8.8,
-    14.2,
-    41
+    9.8,
+    15.5,
+    47
    ],
    "prev": 7.4
   },
   {
    "id": "vintage-initiative",
    "name": "Initiative",
-   "share": 6.7,
+   "share": 6.9,
    "tier": 1,
-   "count": 182,
-   "title": "Filly · Vintage League (5-0)",
-   "url": "https://www.mtgo.com/decklist/vintage-league-2026-12-1311369#deck_Filly",
+   "count": 192,
+   "title": "Munchlax446 · Vintage Challenge 32 (1st Place)",
+   "url": "https://www.mtgo.com/decklist/vintage-challenge-32-2026-12-2012862662#deck_Munchlax446",
    "main": [
     "4 Ancient Tomb",
-    "3 Anointed Peacekeeper",
-    "3 Archon of Emeria",
+    "4 Anointed Peacekeeper",
+    "4 Archon of Emeria",
     "1 Black Lotus",
     "4 Cavern of Souls",
-    "1 Chalice of the Void",
     "4 Chancellor of the Annex",
-    "2 Chrome Mox",
+    "4 Chrome Mox",
     "4 Clarion Conqueror",
-    "1 Karakas",
-    "1 Loran of the Third Path",
     "1 Mana Crypt",
-    "1 Mana Vault",
+    "1 Mental Misstep",
     "1 Mox Emerald",
     "1 Mox Jet",
     "1 Mox Pearl",
     "1 Mox Ruby",
     "1 Mox Sapphire",
-    "1 Null Rod",
-    "6 Plains",
+    "2 Plains",
     "4 Seasoned Dungeoneer",
     "1 Sol Ring",
     "1 Strip Mine",
     "1 Vexing Bauble",
     "3 Void Mirror",
+    "4 Wasteland",
     "4 White Plume Adventurer",
     "4 Witch Enchanter"
    ],
    "side": [
-    "2 Archon of Absolution",
-    "2 Containment Priest",
+    "4 Containment Priest",
     "4 Leyline of the Void",
-    "2 Null Rod",
-    "3 Sanctifier en-Vec",
-    "2 Swords to Plowshares"
+    "4 Mindbreak Trap",
+    "3 Swords to Plowshares"
    ],
    "history": [
-    null,
-    10.9,
+    10.8,
     10.7,
     8.7,
     5.4,
@@ -1602,12 +1598,13 @@
     5.6,
     7.4,
     8.3,
-    6.4,
-    10.6
+    6.3,
+    10.6,
+    9.8
    ],
    "field": [
-    259,
-    301,
+    263,
+    303,
     18
    ],
    "mu": [
@@ -1625,7 +1622,7 @@
     ],
     [
      "Raker Shops",
-     14,
+     15,
      21,
      0
     ],
@@ -1644,14 +1641,8 @@
     [
      "Lurrus Breach",
      10,
-     18,
+     19,
      2
-    ],
-    [
-     "Scam",
-     15,
-     26,
-     0
     ],
     [
      "Dredge",
@@ -1660,16 +1651,16 @@
      0
     ],
     [
-     "Lurrus PO",
-     18,
-     19,
-     2
+     "Scam",
+     15,
+     26,
+     0
     ],
     [
-     "Other Aggro",
-     16,
-     15,
-     0
+     "Lurrus PO",
+     19,
+     19,
+     2
     ],
     [
      "Other Lurrus",
@@ -1678,8 +1669,14 @@
      0
     ],
     [
+     "Other Aggro",
+     16,
+     15,
+     0
+    ],
+    [
      "UB Lurrus Control",
-     8,
+     9,
      22,
      4
     ],
@@ -1703,14 +1700,14 @@
     ],
     [
      "Sphere Shops",
-     2,
+     3,
      4,
      0
     ],
     [
      "Jeskai Lurrus",
      7,
-     7,
+     8,
      0
     ],
     [
@@ -1744,7 +1741,7 @@
      0
     ]
    ],
-   "metaWr": 48.5,
+   "metaWr": 48.6,
    "core": [
     [
      "Cavern of Souls",
@@ -1818,45 +1815,45 @@
    "flex": [
     [
      "Mox Pearl",
-     82,
+     83,
      1
     ],
     [
      "Mox Emerald",
-     80,
+     81,
      1
     ],
     [
      "Black Lotus",
-     79,
+     80,
      1
     ],
     [
      "Mox Jet",
-     79,
+     80,
      1
     ],
     [
      "Mox Sapphire",
-     77,
+     78,
      1
     ],
     [
      "Mox Ruby",
-     75,
+     77,
      1
     ],
     [
      "Sol Ring",
-     29,
+     28,
      1
     ]
    ],
-   "lists": 182,
+   "lists": 192,
    "conv": [
-    6.5,
-    7.3,
-    21
+    6.7,
+    8.2,
+    25
    ],
    "prev": 6.7
   },
@@ -1865,9 +1862,9 @@
    "name": "Jewel Shops",
    "share": 6,
    "tier": 1,
-   "count": 164,
-   "title": "4FunNoWin · Vintage Challenge 32 (7th Place)",
-   "url": "https://www.mtgo.com/decklist/vintage-challenge-32-2026-12-1312861763#deck_4FunNoWin",
+   "count": 167,
+   "title": "masakitaro · Vintage League (5-0)",
+   "url": "https://www.mtgo.com/decklist/vintage-league-2026-12-2011369#deck_masakitaro",
    "main": [
     "1 Ancestral Recall",
     "4 Ancient Tomb",
@@ -1876,25 +1873,23 @@
     "4 Force of Will",
     "3 Grim Monolith",
     "1 Karn, the Great Creator",
-    "1 Lodestone Golem",
     "1 Mana Crypt",
     "1 Mana Vault",
     "1 Manifold Key",
     "4 Mishra's Workshop",
     "1 Mox Emerald",
     "1 Mox Jet",
-    "1 Mox Opal",
     "1 Mox Pearl",
     "1 Mox Ruby",
     "1 Mox Sapphire",
+    "1 Mystic Forge",
     "1 Otawara, Soaring City",
     "4 Paradoxical Outcome",
     "4 Phyrexian Metamorph",
     "4 Sink into Stupor",
     "1 Sol Ring",
-    "1 Talon Gates of Madara",
-    "1 Tezzeret, Cruel Captain",
-    "1 The Fantasticar",
+    "2 Talon Gates of Madara",
+    "2 Tezzeret, Cruel Captain",
     "4 The One Ring",
     "1 Time Vault",
     "1 Time Walk",
@@ -1905,19 +1900,20 @@
     "1 Vexing Bauble"
    ],
    "side": [
-    "2 Argentum Masticore",
-    "2 Defense Grid",
+    "1 Argentum Masticore",
+    "1 Chain of Vapor",
+    "1 Defense Grid",
+    "2 Dismember",
+    "1 Disruptor Flute",
     "2 Force of Negation",
     "1 Grafdigger's Cage",
     "2 Hullbreacher",
-    "2 Kappa Cannoneer",
     "1 Mycosynth Lattice",
     "1 Pithing Needle",
     "2 Wurmcoil Engine"
    ],
    "history": [
-    null,
-    12.1,
+    12.7,
     12.1,
     12.1,
     15.6,
@@ -1926,12 +1922,13 @@
     11.1,
     8.6,
     6.4,
-    2.3,
-    8
+    2.7,
+    8,
+    8.1
    ],
    "field": [
     233,
-    226,
+    225,
     12
    ],
    "mu": [
@@ -1972,15 +1969,15 @@
      0
     ],
     [
-     "Scam",
-     22,
-     12,
-     0
-    ],
-    [
      "Dredge",
      24,
      11,
+     0
+    ],
+    [
+     "Scam",
+     22,
+     12,
      0
     ],
     [
@@ -1990,15 +1987,15 @@
      2
     ],
     [
-     "Other Aggro",
-     5,
-     5,
-     0
-    ],
-    [
      "Other Lurrus",
      3,
      6,
+     0
+    ],
+    [
+     "Other Aggro",
+     5,
+     5,
      0
     ],
     [
@@ -2010,7 +2007,7 @@
     [
      "Countervine",
      12,
-     10,
+     9,
      0
     ],
     [
@@ -2086,7 +2083,7 @@
      0
     ]
    ],
-   "metaWr": 51,
+   "metaWr": 51.1,
    "core": [
     [
      "Force of Will",
@@ -2192,13 +2189,13 @@
      1
     ],
     [
-     "Manifold Key",
-     80,
+     "Trinisphere",
+     78,
      1
     ],
     [
-     "Trinisphere",
-     78,
+     "Manifold Key",
+     77,
      1
     ],
     [
@@ -2208,13 +2205,8 @@
     ],
     [
      "Tezzeret, Cruel Captain",
-     63,
-     1.9
-    ],
-    [
-     "Paradoxical Outcome",
-     59,
-     3.1
+     62,
+     2
     ],
     [
      "Transmute Artifact",
@@ -2222,19 +2214,24 @@
      3.7
     ],
     [
+     "Paradoxical Outcome",
+     58,
+     3
+    ],
+    [
      "Island",
-     57,
+     56,
      1.3
     ],
     [
      "Paradox Engine",
-     54,
+     55,
      1.2
     ],
     [
      "Talon Gates of Madara",
-     53,
-     1.5
+     54,
+     1.6
     ],
     [
      "Chaos Defiler",
@@ -2242,30 +2239,30 @@
      1
     ],
     [
-     "The Fantasticar",
-     41,
-     1
+     "Relic of Sauron",
+     37,
+     2.4
     ],
     [
-     "Relic of Sauron",
-     35,
-     2.4
+     "The Fantasticar",
+     37,
+     1
     ]
    ],
-   "lists": 164,
+   "lists": 167,
    "conv": [
-    6.6,
-    6.9,
-    20
+    6.2,
+    6.3,
+    19
    ],
    "prev": 6
   },
   {
    "id": "vintage-oath",
    "name": "Oath",
-   "share": 5.9,
+   "share": 5.8,
    "tier": 1,
-   "count": 160,
+   "count": 161,
    "title": "CapellaEclipse · Vintage League (5-0)",
    "url": "https://www.mtgo.com/decklist/vintage-league-2026-12-1311369#deck_CapellaEclipse",
    "main": [
@@ -2318,8 +2315,7 @@
     "1 Serra's Emissary"
    ],
    "history": [
-    null,
-    4.2,
+    4.4,
     5.8,
     3.9,
     6.6,
@@ -2328,8 +2324,9 @@
     4.3,
     6.7,
     5,
-    7.1,
-    2.7
+    7,
+    2.7,
+    2.4
    ],
    "field": [
     375,
@@ -2374,16 +2371,16 @@
      0
     ],
     [
-     "Scam",
-     32,
-     20,
-     2
-    ],
-    [
      "Dredge",
      20,
      24,
      0
+    ],
+    [
+     "Scam",
+     32,
+     20,
+     2
     ],
     [
      "Lurrus PO",
@@ -2392,16 +2389,16 @@
      2
     ],
     [
-     "Other Aggro",
-     32,
-     21,
-     4
-    ],
-    [
      "Other Lurrus",
      14,
      19,
      0
+    ],
+    [
+     "Other Aggro",
+     32,
+     21,
+     4
     ],
     [
      "UB Lurrus Control",
@@ -2446,15 +2443,15 @@
      0
     ],
     [
-     "Other Shops",
-     3,
-     6,
-     0
-    ],
-    [
      "Red Prison",
      7,
      1,
+     0
+    ],
+    [
+     "Other Shops",
+     3,
+     6,
      0
     ],
     [
@@ -2494,14 +2491,14 @@
      0
     ]
    ],
-   "metaWr": 47.9,
+   "metaWr": 48,
    "core": [
     [
-     "Oath of Druids",
+     "Stock Up",
      4
     ],
     [
-     "Stock Up",
+     "Oath of Druids",
      4
     ],
     [
@@ -2529,23 +2526,23 @@
     ],
     [
      "Mental Misstep",
-     88,
+     89,
      1
     ],
     [
      "Boseiju, Who Endures",
      88,
-     1.7
+     1.6
     ],
     [
      "Force of Negation",
-     88,
+     87,
      2.3
     ],
     [
      "Polluted Delta",
      86,
-     1.3
+     1.2
     ],
     [
      "Hedge Maze",
@@ -2568,14 +2565,14 @@
      1
     ],
     [
-     "Show and Tell",
-     81,
-     3.2
-    ],
-    [
      "Mox Emerald",
      81,
      1
+    ],
+    [
+     "Show and Tell",
+     81,
+     3.3
     ],
     [
      "Brainstorm",
@@ -2583,20 +2580,20 @@
      1
     ],
     [
+     "Scalding Tarn",
+     80,
+     1.2
+    ],
+    [
      "Black Lotus",
      80,
      1
-    ],
-    [
-     "Scalding Tarn",
-     79,
-     1.2
     ]
    ],
-   "lists": 160,
+   "lists": 161,
    "conv": [
-    4.2,
-    3.5,
+    4.3,
+    3.3,
     10
    ],
    "prev": 5.9
@@ -2604,13 +2601,12 @@
   {
    "id": "vintage-lurrus-breach",
    "name": "Lurrus Breach",
-   "share": 4.9,
+   "share": 5.1,
    "tier": 1,
-   "count": 134,
-   "title": "discoverN · Vintage Challenge 16 (1st Place)",
-   "url": "https://www.mtgo.com/decklist/vintage-challenge-16-2026-12-1312861756#deck_discoverN",
+   "count": 143,
+   "title": "thedeck84 · Vintage Challenge 32 (5th Place)",
+   "url": "https://www.mtgo.com/decklist/vintage-challenge-32-2026-12-1912862649#deck_thedeck84",
    "main": [
-    "1 Abrade",
     "1 Ancestral Recall",
     "1 Black Lotus",
     "1 Brain Freeze",
@@ -2618,19 +2614,20 @@
     "1 Chain of Vapor",
     "1 Demonic Tutor",
     "1 Dig Through Time",
-    "2 Flooded Strand",
+    "1 Flooded Strand",
     "2 Flow State",
     "2 Flusterstorm",
     "1 Force of Negation",
     "4 Force of Will",
-    "3 Gifts Ungiven",
+    "2 Gifts Ungiven",
     "1 Gitaxian Probe",
     "1 Island",
-    "4 Lórien Revealed",
+    "3 Lórien Revealed",
     "1 Mana Crypt",
     "3 Mana Drain",
     "1 Mental Misstep",
     "1 Merchant Scroll",
+    "1 Meticulous Archive",
     "2 Mindbreak Trap",
     "1 Misty Rainforest",
     "1 Mox Emerald",
@@ -2639,31 +2636,36 @@
     "1 Mox Ruby",
     "1 Mox Sapphire",
     "1 Polluted Delta",
+    "1 Prismatic Ending",
+    "1 Pyroblast",
     "1 Scalding Tarn",
     "1 Sol Ring",
     "4 Stock Up",
+    "1 Swords to Plowshares",
     "1 Time Walk",
     "1 Tolarian Academy",
-    "1 Undercity Sewers",
-    "2 Underground Sea",
+    "2 Tundra",
+    "1 Underground Sea",
     "2 Underworld Breach",
     "1 Urza's Saga",
     "3 Volcanic Island"
    ],
    "side": [
-    "2 Commandeer",
-    "3 Consign to Memory",
+    "1 Commandeer",
+    "2 Consign to Memory",
+    "1 Containment Priest",
     "1 Lurrus of the Dream-Den",
-    "1 Pyroblast",
+    "2 Null Rod",
+    "1 Overencumbered",
+    "1 Pithing Needle",
+    "1 Prismatic Ending",
     "1 Red Elemental Blast",
-    "1 Shattering Spree",
-    "3 Soul-Guide Lantern",
-    "1 The Tabernacle at Pendrell Vale",
-    "2 Unable to Scream"
+    "1 Soul-Guide Lantern",
+    "2 Swords to Plowshares",
+    "1 The Tabernacle at Pendrell Vale"
    ],
    "history": [
-    null,
-    3.6,
+    3.8,
     2.9,
     4.3,
     6,
@@ -2672,19 +2674,20 @@
     10.5,
     6.1,
     4.5,
-    6.4,
-    14.2
+    6.3,
+    14.2,
+    8.9
    ],
    "field": [
-    244,
-    160,
+    245,
+    162,
     36
    ],
    "mu": [
     [
      "Esper Lurrus Control",
      27,
-     31,
+     32,
      8
     ],
     [
@@ -2701,7 +2704,7 @@
     ],
     [
      "Initiative",
-     18,
+     19,
      10,
      2
     ],
@@ -2718,27 +2721,21 @@
      0
     ],
     [
-     "Scam",
-     17,
-     8,
-     4
-    ],
-    [
      "Dredge",
      21,
      12,
      2
     ],
     [
+     "Scam",
+     17,
+     8,
+     4
+    ],
+    [
      "Lurrus PO",
      18,
      7,
-     0
-    ],
-    [
-     "Other Aggro",
-     11,
-     5,
      0
     ],
     [
@@ -2748,9 +2745,15 @@
      2
     ],
     [
+     "Other Aggro",
+     11,
+     5,
+     0
+    ],
+    [
      "UB Lurrus Control",
      4,
-     2,
+     3,
      2
     ],
     [
@@ -2796,7 +2799,7 @@
      2
     ]
    ],
-   "metaWr": 56.6,
+   "metaWr": 56.5,
    "core": [
     [
      "Force of Will",
@@ -2820,7 +2823,7 @@
     ],
     [
      "Scalding Tarn",
-     2
+     1
     ],
     [
      "Underground Sea",
@@ -2859,6 +2862,10 @@
      1
     ],
     [
+     "Merchant Scroll",
+     1
+    ],
+    [
      "Mox Jet",
      1
     ],
@@ -2889,399 +2896,95 @@
    ],
    "flex": [
     [
-     "Merchant Scroll",
+     "Polluted Delta",
+     90,
+     1.4
+    ],
+    [
+     "Tolarian Academy",
+     90,
+     1
+    ],
+    [
+     "Mox Emerald",
      90,
      1
     ],
     [
      "Island",
-     88,
-     1
-    ],
-    [
-     "Polluted Delta",
-     88,
-     1.4
-    ],
-    [
-     "Tolarian Academy",
-     88,
-     1
-    ],
-    [
-     "Mox Emerald",
-     88,
+     85,
      1
     ],
     [
      "Misty Rainforest",
-     81,
+     80,
      1.2
     ],
     [
      "Force of Negation",
-     78,
+     80,
      1.4
     ],
     [
      "Hexing Squelcher",
-     63,
+     64,
      1.5
     ],
     [
      "Chain of Vapor",
-     61,
+     60,
      1
     ],
     [
      "Brainstorm",
-     59,
+     58,
      1
     ],
     [
      "Tundra",
-     56,
-     1.9
+     58,
+     2
     ],
     [
      "Gifts Ungiven",
-     56,
+     58,
      2.2
     ],
     [
+     "Flow State",
+     57,
+     2
+    ],
+    [
      "Vexing Bauble",
-     56,
+     57,
      1
     ],
     [
-     "Flow State",
-     55,
-     2
+     "Flusterstorm",
+     52,
+     1.7
     ]
    ],
-   "lists": 134,
+   "lists": 143,
    "conv": [
-    6.3,
-    9.7,
-    28
+    6.6,
+    9.9,
+    30
    ],
    "prev": 4.9
   },
   {
-   "id": "vintage-scam",
-   "name": "Scam",
-   "share": 4.7,
-   "tier": 2,
-   "count": 128,
-   "title": "Timo Bertram · Vintage Championship - Eternal Weekend 2026 EU  (3st Place)",
-   "url": "https://melee.gg/Decklist/View/cb3a2fb0-3da8-40f2-8073-b516003e674d",
-   "main": [
-    "4 Reanimate",
-    "4 Dauthi Voidwalker",
-    "4 Thoughtseize",
-    "3 Fatal Push",
-    "1 Vraska's Final Mercy",
-    "1 Lotus Petal",
-    "4 Wasteland",
-    "1 Necropotence",
-    "4 Orcish Bowmasters",
-    "3 Troll of Khazad-dûm",
-    "5 Swamp",
-    "1 Strip Mine",
-    "1 Null Rod",
-    "4 Dark Ritual",
-    "1 Fell the Profane",
-    "1 Polluted Delta",
-    "1 Verdant Catacombs",
-    "4 Grief",
-    "3 Barrowgoyf",
-    "1 Mai, Scornful Striker",
-    "1 Vexing Bauble",
-    "1 Demonic Tutor",
-    "4 Boggart Trawler",
-    "1 Demonic Consultation",
-    "1 Marsh Flats",
-    "1 Bloodstained Mire"
-   ],
-   "side": [
-    "1 Fatal Push",
-    "2 Long Goodbye",
-    "2 Null Rod",
-    "2 Grafdigger's Cage",
-    "2 Mai, Scornful Striker",
-    "2 End of the Hunt",
-    "4 Leyline of the Void"
-   ],
-   "history": [
-    null,
-    0.6,
-    2.4,
-    1.4,
-    0.6,
-    6.5,
-    0.6,
-    0.6,
-    1.8,
-    3.6,
-    8,
-    0.9
-   ],
-   "field": [
-    390,
-    434,
-    46
-   ],
-   "mu": [
-    [
-     "Esper Lurrus Control",
-     33,
-     43,
-     6
-    ],
-    [
-     "Blue Control",
-     73,
-     61,
-     10
-    ],
-    [
-     "Raker Shops",
-     10,
-     28,
-     0
-    ],
-    [
-     "Initiative",
-     26,
-     15,
-     0
-    ],
-    [
-     "Jewel Shops",
-     12,
-     22,
-     0
-    ],
-    [
-     "Oath",
-     20,
-     32,
-     2
-    ],
-    [
-     "Lurrus Breach",
-     8,
-     17,
-     4
-    ],
-    [
-     "Dredge",
-     21,
-     15,
-     0
-    ],
-    [
-     "Lurrus PO",
-     14,
-     18,
-     2
-    ],
-    [
-     "Other Aggro",
-     32,
-     26,
-     2
-    ],
-    [
-     "Other Lurrus",
-     23,
-     21,
-     4
-    ],
-    [
-     "UB Lurrus Control",
-     11,
-     8,
-     2
-    ],
-    [
-     "Countervine",
-     8,
-     11,
-     2
-    ],
-    [
-     "PO",
-     3,
-     10,
-     0
-    ],
-    [
-     "Doomsday",
-     5,
-     14,
-     0
-    ],
-    [
-     "Jeskai Lurrus",
-     4,
-     13,
-     2
-    ],
-    [
-     "Tinker",
-     8,
-     11,
-     0
-    ],
-    [
-     "Other Shops",
-     1,
-     3,
-     0
-    ],
-    [
-     "Red Prison",
-     12,
-     8,
-     0
-    ],
-    [
-     "Lurrus DRS",
-     3,
-     5,
-     0
-    ],
-    [
-     "Eldrazi",
-     5,
-     4,
-     0
-    ],
-    [
-     "Breach",
-     3,
-     2,
-     0
-    ],
-    [
-     "Lurrus Vault Key",
-     1,
-     1,
-     2
-    ],
-    [
-     "Sultai Midrange",
-     3,
-     0,
-     0
-    ]
-   ],
-   "metaWr": 46,
-   "core": [
-    [
-     "Reanimate",
-     3
-    ],
-    [
-     "Thoughtseize",
-     3
-    ],
-    [
-     "Troll of Khazad-dûm",
-     2
-    ]
-   ],
-   "flex": [
-    [
-     "Fatal Push",
-     90,
-     2.4
-    ],
-    [
-     "Grief",
-     89,
-     3
-    ],
-    [
-     "Swamp",
-     88,
-     4.2
-    ],
-    [
-     "Dauthi Voidwalker",
-     86,
-     2.7
-    ],
-    [
-     "Barrowgoyf",
-     81,
-     1.9
-    ],
-    [
-     "Polluted Delta",
-     77,
-     1.7
-    ],
-    [
-     "Verdant Catacombs",
-     71,
-     1.5
-    ],
-    [
-     "Bloodstained Mire",
-     70,
-     1.2
-    ],
-    [
-     "Marsh Flats",
-     61,
-     1.3
-    ],
-    [
-     "Strip Mine",
-     60,
-     1
-    ],
-    [
-     "Wasteland",
-     60,
-     3.8
-    ],
-    [
-     "Boggart Trawler",
-     56,
-     3.4
-    ],
-    [
-     "Dark Ritual",
-     56,
-     3.8
-    ],
-    [
-     "Orcish Bowmasters",
-     55,
-     3.5
-    ]
-   ],
-   "lists": 128,
-   "conv": [
-    3.2,
-    1.4,
-    4
-   ],
-   "prev": 4.7
-  },
-  {
    "id": "vintage-dredge",
    "name": "Dredge",
-   "share": 4.6,
+   "share": 4.8,
    "tier": 2,
-   "count": 126,
-   "title": "dgreen16 · Vintage Challenge 16 (4th Place)",
-   "url": "https://www.mtgo.com/decklist/vintage-challenge-16-2026-12-1312861756#deck_dgreen16",
+   "count": 134,
+   "title": "Lord_Beerus · Vintage Challenge 32 (7th Place)",
+   "url": "https://www.mtgo.com/decklist/vintage-challenge-32-2026-12-1912862649#deck_Lord_Beerus",
    "main": [
     "4 Bazaar of Baghdad",
+    "3 Cabal Therapy",
     "1 Chalice of the Void",
     "4 Creeping Chill",
     "2 Force of Negation",
@@ -3297,7 +3000,6 @@
     "4 Prized Amalgam",
     "4 Serum Powder",
     "4 Shambling Shell",
-    "3 Silversmote Ghoul",
     "4 Stinkweed Imp"
    ],
    "side": [
@@ -3309,8 +3011,7 @@
     "1 Wasteland"
    ],
    "history": [
-    null,
-    6.7,
+    6.3,
     1.9,
     4.3,
     1.8,
@@ -3319,12 +3020,13 @@
     3.7,
     3.1,
     7.4,
-    6.4,
-    4.4
+    6.3,
+    4.4,
+    6.5
    ],
    "field": [
     220,
-    291,
+    292,
     7
    ],
    "mu": [
@@ -3383,15 +3085,15 @@
      1
     ],
     [
-     "Other Aggro",
-     8,
-     9,
-     0
-    ],
-    [
      "Other Lurrus",
      9,
      4,
+     0
+    ],
+    [
+     "Other Aggro",
+     8,
+     9,
      0
     ],
     [
@@ -3427,7 +3129,7 @@
     [
      "Jeskai Lurrus",
      9,
-     7,
+     8,
      0
     ],
     [
@@ -3473,7 +3175,7 @@
      0
     ]
    ],
-   "metaWr": 44.7,
+   "metaWr": 44.5,
    "core": [
     [
      "Bazaar of Baghdad",
@@ -3543,7 +3245,7 @@
    "flex": [
     [
      "Force of Negation",
-     89,
+     90,
      2.3
     ],
     [
@@ -3552,26 +3254,332 @@
      2.9
     ]
    ],
-   "lists": 126,
+   "lists": 134,
    "conv": [
-    3.2,
-    2.4,
-    7
+    3.5,
+    2.6,
+    8
    ],
    "prev": 4.6
+  },
+  {
+   "id": "vintage-scam",
+   "name": "Scam",
+   "share": 4.6,
+   "tier": 2,
+   "count": 129,
+   "title": "ellaone · Vintage Challenge 32 (8th Place)",
+   "url": "https://www.mtgo.com/decklist/vintage-challenge-32-2026-12-1912862649#deck_ellaone",
+   "main": [
+    "3 Bayou",
+    "1 Bloodstained Mire",
+    "2 Boggart Trawler",
+    "1 Chalice of the Void",
+    "2 Collector Ouphe",
+    "4 Dark Ritual",
+    "4 Deathrite Shaman",
+    "1 Demonic Consultation",
+    "1 Demonic Tutor",
+    "3 Fatal Push",
+    "4 Grief",
+    "1 Lotus Petal",
+    "2 Mai, Scornful Striker",
+    "1 Marsh Flats",
+    "1 Mental Misstep",
+    "1 Null Rod",
+    "3 Once Upon a Time",
+    "4 Orcish Bowmasters",
+    "2 Polluted Delta",
+    "4 Reanimate",
+    "1 Strip Mine",
+    "2 Swamp",
+    "2 Thoughtseize",
+    "3 Troll of Khazad-dûm",
+    "2 Verdant Catacombs",
+    "1 Vexing Bauble",
+    "4 Wasteland"
+   ],
+   "side": [
+    "2 Abrupt Decay",
+    "2 Barrowgoyf",
+    "1 End of the Hunt",
+    "2 Force of Despair",
+    "1 Grafdigger's Cage",
+    "4 Leyline of the Void",
+    "2 Mindbreak Trap",
+    "1 Null Rod"
+   ],
+   "history": [
+    0.6,
+    2.4,
+    1.4,
+    0.6,
+    6.5,
+    0.6,
+    0.6,
+    1.8,
+    3.6,
+    7.9,
+    0.9,
+    0.8
+   ],
+   "field": [
+    390,
+    435,
+    46
+   ],
+   "mu": [
+    [
+     "Esper Lurrus Control",
+     33,
+     44,
+     6
+    ],
+    [
+     "Blue Control",
+     73,
+     61,
+     10
+    ],
+    [
+     "Raker Shops",
+     10,
+     28,
+     0
+    ],
+    [
+     "Initiative",
+     26,
+     15,
+     0
+    ],
+    [
+     "Jewel Shops",
+     12,
+     22,
+     0
+    ],
+    [
+     "Oath",
+     20,
+     32,
+     2
+    ],
+    [
+     "Lurrus Breach",
+     8,
+     17,
+     4
+    ],
+    [
+     "Dredge",
+     21,
+     15,
+     0
+    ],
+    [
+     "Lurrus PO",
+     14,
+     18,
+     2
+    ],
+    [
+     "Other Lurrus",
+     23,
+     21,
+     4
+    ],
+    [
+     "Other Aggro",
+     32,
+     26,
+     2
+    ],
+    [
+     "UB Lurrus Control",
+     11,
+     8,
+     2
+    ],
+    [
+     "Countervine",
+     8,
+     11,
+     2
+    ],
+    [
+     "PO",
+     3,
+     10,
+     0
+    ],
+    [
+     "Doomsday",
+     5,
+     14,
+     0
+    ],
+    [
+     "Jeskai Lurrus",
+     4,
+     13,
+     2
+    ],
+    [
+     "Tinker",
+     8,
+     11,
+     0
+    ],
+    [
+     "Red Prison",
+     12,
+     8,
+     0
+    ],
+    [
+     "Other Shops",
+     1,
+     3,
+     0
+    ],
+    [
+     "Lurrus DRS",
+     3,
+     5,
+     0
+    ],
+    [
+     "Eldrazi",
+     5,
+     4,
+     0
+    ],
+    [
+     "Breach",
+     3,
+     2,
+     0
+    ],
+    [
+     "Lurrus Vault Key",
+     1,
+     1,
+     2
+    ],
+    [
+     "Sultai Midrange",
+     3,
+     0,
+     0
+    ]
+   ],
+   "metaWr": 45.8,
+   "core": [
+    [
+     "Reanimate",
+     3
+    ],
+    [
+     "Thoughtseize",
+     3
+    ],
+    [
+     "Troll of Khazad-dûm",
+     2
+    ]
+   ],
+   "flex": [
+    [
+     "Fatal Push",
+     90,
+     2.4
+    ],
+    [
+     "Grief",
+     89,
+     3
+    ],
+    [
+     "Swamp",
+     88,
+     4.1
+    ],
+    [
+     "Dauthi Voidwalker",
+     85,
+     2.7
+    ],
+    [
+     "Barrowgoyf",
+     81,
+     1.9
+    ],
+    [
+     "Polluted Delta",
+     78,
+     1.7
+    ],
+    [
+     "Verdant Catacombs",
+     71,
+     1.5
+    ],
+    [
+     "Bloodstained Mire",
+     71,
+     1.2
+    ],
+    [
+     "Marsh Flats",
+     61,
+     1.3
+    ],
+    [
+     "Strip Mine",
+     60,
+     1
+    ],
+    [
+     "Wasteland",
+     60,
+     3.8
+    ],
+    [
+     "Boggart Trawler",
+     57,
+     3.4
+    ],
+    [
+     "Dark Ritual",
+     57,
+     3.8
+    ],
+    [
+     "Orcish Bowmasters",
+     56,
+     3.5
+    ]
+   ],
+   "lists": 129,
+   "conv": [
+    3.1,
+    1.6,
+    5
+   ],
+   "prev": 4.7
   },
   {
    "id": "vintage-lurrus-po",
    "name": "Lurrus PO",
    "share": 4.5,
    "tier": 2,
-   "count": 123,
-   "title": "scalo94 · Vintage Challenge 16 (5th Place)",
-   "url": "https://www.mtgo.com/decklist/vintage-challenge-16-2026-12-1312861756#deck_scalo94",
+   "count": 126,
+   "title": "jacema · Vintage Challenge 32 (7th Place)",
+   "url": "https://www.mtgo.com/decklist/vintage-challenge-32-2026-12-2012862662#deck_jacema",
    "main": [
     "1 Ancestral Recall",
     "1 Black Lotus",
-    "1 Demonic Tutor",
     "1 Dress Down",
     "2 Flame of Anor",
     "1 Flooded Strand",
@@ -3585,7 +3593,7 @@
     "1 Mana Vault",
     "1 Mental Misstep",
     "1 Meticulous Archive",
-    "2 Misty Rainforest",
+    "1 Misty Rainforest",
     "1 Mox Emerald",
     "1 Mox Jet",
     "1 Mox Opal",
@@ -3594,40 +3602,37 @@
     "1 Mox Sapphire",
     "4 Paradoxical Outcome",
     "1 Pithing Needle",
-    "1 Polluted Delta",
+    "2 Polluted Delta",
     "1 Pyroblast",
     "1 Scalding Tarn",
     "1 Snapcaster Mage",
     "1 Sol Ring",
     "1 Soul-Guide Lantern",
     "4 Stock Up",
+    "1 Suplex",
     "2 Swords to Plowshares",
     "4 Thundertrap Trainer",
     "1 Time Walk",
     "1 Tolarian Academy",
-    "2 Tundra",
-    "1 Underground Sea",
+    "3 Tundra",
     "1 Urza's Saga",
     "1 Vexing Bauble",
     "3 Volcanic Island"
    ],
    "side": [
-    "1 Consign to Memory",
-    "1 Containment Priest",
+    "2 Consign to Memory",
+    "2 Containment Priest",
     "1 Force of Negation",
-    "1 Hexing Squelcher",
     "1 Lurrus of the Dream-Den",
     "2 Null Rod",
-    "1 Overencumbered",
     "1 Pithing Needle",
     "2 Pyroblast",
     "1 Seal of Cleansing",
-    "1 Suplex",
+    "1 Soul-Guide Lantern",
     "2 Swords to Plowshares"
    ],
    "history": [
-    null,
-    12.1,
+    12,
     4.9,
     4.8,
     10.2,
@@ -3636,19 +3641,20 @@
     3.7,
     3.7,
     7.6,
-    3.7,
-    4.4
+    3.6,
+    4.4,
+    3.3
    ],
    "field": [
     262,
-    219,
+    221,
     27
    ],
    "mu": [
     [
      "Esper Lurrus Control",
      34,
-     31,
+     32,
      16
     ],
     [
@@ -3666,7 +3672,7 @@
     [
      "Initiative",
      19,
-     18,
+     19,
      2
     ],
     [
@@ -3688,27 +3694,27 @@
      0
     ],
     [
-     "Scam",
-     18,
-     14,
-     2
-    ],
-    [
      "Dredge",
      18,
      19,
      1
     ],
     [
-     "Other Aggro",
-     15,
-     5,
-     0
+     "Scam",
+     18,
+     14,
+     2
     ],
     [
      "Other Lurrus",
      7,
      3,
+     0
+    ],
+    [
+     "Other Aggro",
+     15,
+     5,
      0
     ],
     [
@@ -3796,7 +3802,7 @@
      0
     ]
    ],
-   "metaWr": 52.9,
+   "metaWr": 52.5,
    "core": [
     [
      "Force of Will",
@@ -3831,11 +3837,11 @@
      2
     ],
     [
-     "Flooded Strand",
+     "Swords to Plowshares",
      2
     ],
     [
-     "Swords to Plowshares",
+     "Flooded Strand",
      2
     ],
     [
@@ -3918,12 +3924,12 @@
    "flex": [
     [
      "Soul-Guide Lantern",
-     89,
+     90,
      1
     ],
     [
      "Mana Vault",
-     89,
+     90,
      1
     ],
     [
@@ -3933,7 +3939,7 @@
     ],
     [
      "Misty Rainforest",
-     86,
+     87,
      1.5
     ],
     [
@@ -3953,12 +3959,12 @@
     ],
     [
      "Pithing Needle",
-     61,
+     63,
      1
     ],
     [
      "Pyroblast",
-     59,
+     60,
      1.2
     ],
     [
@@ -3968,411 +3974,93 @@
     ],
     [
      "Portable Hole",
-     41,
+     40,
      1.1
     ],
     [
      "Suplex",
-     38,
+     39,
      1
-    ],
-    [
-     "Hexing Squelcher",
-     34,
-     1.1
     ],
     [
      "Flusterstorm",
      33,
      1.1
+    ],
+    [
+     "Hexing Squelcher",
+     33,
+     1.1
     ]
    ],
-   "lists": 123,
+   "lists": 126,
    "conv": [
     4.8,
-    5.9,
-    17
+    6.3,
+    19
    ],
-   "prev": 4.6
-  },
-  {
-   "id": "vintage-other-aggro",
-   "name": "Other Aggro",
-   "share": 4,
-   "tier": 2,
-   "count": 108,
-   "title": "Absorbentthree · Vintage League (5-0)",
-   "url": "https://www.mtgo.com/decklist/vintage-league-2026-12-0711369#deck_Absorbentthree",
-   "main": [
-    "1 Abrupt Decay",
-    "1 Badlands",
-    "2 Bayou",
-    "1 Black Lotus",
-    "1 Bloodstained Mire",
-    "2 Boseiju, Who Endures",
-    "1 Chains of Mephistopheles",
-    "1 Chalice of the Void",
-    "3 Collector Ouphe",
-    "4 Deathrite Shaman",
-    "2 Elvish Spirit Guide",
-    "1 Emeritus of Abundance",
-    "1 Force of Vigor",
-    "1 Fury",
-    "1 Gemstone Caverns",
-    "1 Grist, the Hunger Tide",
-    "2 Hexing Squelcher",
-    "1 Mai, Scornful Striker",
-    "1 Mana Crypt",
-    "1 Mental Misstep",
-    "1 Minsc & Boo, Timeless Heroes",
-    "1 Mox Emerald",
-    "1 Mox Jet",
-    "1 Mox Ruby",
-    "1 Null Rod",
-    "1 Orcish Bowmasters",
-    "1 Pick Your Poison",
-    "2 Pyroblast",
-    "1 Root Maze",
-    "3 Simian Spirit Guide",
-    "1 Strip Mine",
-    "3 Taiga",
-    "4 Tarmogoyf",
-    "1 Underground Mortuary",
-    "1 Vexing Bauble",
-    "4 Wasteland",
-    "2 Wooded Foothills",
-    "2 Wrenn and Six"
-   ],
-   "side": [
-    "1 Dismember",
-    "2 Endurance",
-    "1 Force of Vigor",
-    "1 Fury",
-    "1 Grafdigger's Cage",
-    "3 Leyline of the Void",
-    "2 Mindbreak Trap",
-    "1 Red Elemental Blast",
-    "1 Seeds of Innocence",
-    "1 The Tabernacle at Pendrell Vale",
-    "1 Tormod's Crypt"
-   ],
-   "history": [
-    null,
-    0.6,
-    2.4,
-    3.4,
-    1.8,
-    6,
-    1.3,
-    1.2,
-    1.2,
-    1.9,
-    5.3,
-    0.9
-   ],
-   "field": [
-    323,
-    333,
-    38
-   ],
-   "mu": [
-    [
-     "Esper Lurrus Control",
-     16,
-     28,
-     2
-    ],
-    [
-     "Blue Control",
-     78,
-     64,
-     14
-    ],
-    [
-     "Raker Shops",
-     14,
-     7,
-     0
-    ],
-    [
-     "Initiative",
-     15,
-     16,
-     0
-    ],
-    [
-     "Jewel Shops",
-     5,
-     5,
-     0
-    ],
-    [
-     "Oath",
-     21,
-     32,
-     4
-    ],
-    [
-     "Lurrus Breach",
-     5,
-     11,
-     0
-    ],
-    [
-     "Scam",
-     26,
-     32,
-     2
-    ],
-    [
-     "Dredge",
-     9,
-     8,
-     0
-    ],
-    [
-     "Lurrus PO",
-     5,
-     15,
-     0
-    ],
-    [
-     "Other Lurrus",
-     31,
-     20,
-     2
-    ],
-    [
-     "UB Lurrus Control",
-     2,
-     7,
-     0
-    ],
-    [
-     "Countervine",
-     6,
-     5,
-     0
-    ],
-    [
-     "PO",
-     8,
-     1,
-     0
-    ],
-    [
-     "Doomsday",
-     0,
-     3,
-     0
-    ],
-    [
-     "Sphere Shops",
-     0,
-     4,
-     0
-    ],
-    [
-     "Jeskai Lurrus",
-     6,
-     6,
-     0
-    ],
-    [
-     "Tinker",
-     5,
-     7,
-     0
-    ],
-    [
-     "Other Shops",
-     0,
-     3,
-     0
-    ],
-    [
-     "Red Prison",
-     5,
-     7,
-     0
-    ],
-    [
-     "Lurrus DRS",
-     0,
-     1,
-     4
-    ],
-    [
-     "Eldrazi",
-     8,
-     2,
-     0
-    ],
-    [
-     "Beseech Storm",
-     1,
-     2,
-     0
-    ],
-    [
-     "Breach",
-     6,
-     1,
-     0
-    ],
-    [
-     "Sultai Midrange",
-     0,
-     3,
-     0
-    ]
-   ],
-   "metaWr": 48.3,
-   "core": [],
-   "flex": [
-    [
-     "Strip Mine",
-     86,
-     1
-    ],
-    [
-     "Wasteland",
-     82,
-     2.1
-    ],
-    [
-     "Forest",
-     80,
-     2
-    ],
-    [
-     "Boseiju, Who Endures",
-     78,
-     1.3
-    ],
-    [
-     "Yavimaya, Cradle of Growth",
-     69,
-     1.8
-    ],
-    [
-     "Icetill Explorer",
-     69,
-     1.9
-    ],
-    [
-     "Windswept Heath",
-     68,
-     1.3
-    ],
-    [
-     "Mole Man, Moloid Master",
-     65,
-     1.9
-    ],
-    [
-     "Carnivorous Cultivator // Enroot",
-     62,
-     1.8
-    ],
-    [
-     "Malevolent Rumble",
-     54,
-     1.3
-    ],
-    [
-     "Once Upon a Time",
-     54,
-     1.6
-    ],
-    [
-     "Dryad Arbor",
-     50,
-     1
-    ],
-    [
-     "Crop Rotation",
-     50,
-     1.6
-    ],
-    [
-     "Green Sun's Zenith",
-     50,
-     1.2
-    ]
-   ],
-   "lists": 108,
-   "conv": [
-    3.7,
-    1.4,
-    4
-   ],
-   "prev": 4
+   "prev": 4.5
   },
   {
    "id": "vintage-other-lurrus",
    "name": "Other Lurrus",
    "share": 3.9,
    "tier": 2,
-   "count": 107,
-   "title": "inspiratiekever · Vintage Challenge 32 (6th Place)",
-   "url": "https://www.mtgo.com/decklist/vintage-challenge-32-2026-12-1312861763#deck_inspiratiekever",
+   "count": 108,
+   "title": "Miharu_Fuyumiya · Vintage League (5-0)",
+   "url": "https://www.mtgo.com/decklist/vintage-league-2026-12-1811369#deck_Miharu_Fuyumiya",
    "main": [
     "1 Ancestral Recall",
+    "4 Ancient Tomb",
     "1 Black Lotus",
-    "1 Demonic Consultation",
-    "1 Demonic Tutor",
-    "1 Dig Through Time",
-    "3 Flame of Anor",
-    "1 Flooded Strand",
-    "4 Flow State",
+    "1 Dusk Rose Reliquary",
     "2 Flusterstorm",
     "2 Force of Negation",
     "4 Force of Will",
     "1 Gitaxian Probe",
-    "1 Hexing Squelcher",
     "1 Island",
-    "4 Lórien Revealed",
+    "1 Karn, the Great Creator",
+    "3 Lórien Revealed",
     "1 Mana Crypt",
+    "1 Mana Vault",
+    "1 Manifold Key",
     "1 Mental Misstep",
-    "1 Misty Rainforest",
     "1 Mox Emerald",
     "1 Mox Jet",
+    "1 Mox Opal",
     "1 Mox Pearl",
     "1 Mox Ruby",
     "1 Mox Sapphire",
-    "1 Polluted Delta",
-    "1 Scalding Tarn",
-    "1 Snapcaster Mage",
+    "1 Otawara, Soaring City",
+    "4 Paradoxical Outcome",
+    "1 Pithing Needle",
+    "2 Portable Hole",
+    "1 Sensei's Divining Top",
+    "1 Sink into Stupor",
     "1 Sol Ring",
     "4 Stock Up",
-    "1 Thassa's Oracle",
-    "4 Thundertrap Trainer",
+    "1 Talon Gates of Madara",
+    "4 Tezzeret, Cruel Captain",
+    "1 Time Vault",
     "1 Time Walk",
     "1 Tolarian Academy",
-    "1 Undercity Sewers",
-    "3 Underground Sea",
+    "4 Tundra",
     "1 Urza's Saga",
-    "1 Vexing Bauble",
-    "3 Volcanic Island"
+    "1 Vexing Bauble"
    ],
    "side": [
-    "1 Consign to Memory",
-    "1 Feed the Swarm",
+    "4 Commandeer",
     "1 Grafdigger's Cage",
-    "1 Hexing Squelcher",
-    "1 Lurrus of the Dream-Den",
-    "2 Null Rod",
-    "1 Pithing Needle",
-    "2 Pyroblast",
-    "2 Snuff Out",
-    "1 Soul-Guide Lantern",
-    "1 Steel Sabotage",
-    "1 Virtue's Ruin"
+    "1 Mycosynth Lattice",
+    "1 Petrified Hamlet",
+    "1 Portable Hole",
+    "1 Stonecoil Serpent",
+    "4 Swords to Plowshares",
+    "1 Tormod's Crypt",
+    "1 Voice of Victory"
    ],
    "history": [
-    null,
-    5.5,
+    5.7,
     3.9,
     3.9,
     3,
@@ -4382,7 +4070,8 @@
     0.6,
     1.7,
     2.7,
-    3.5
+    3.5,
+    0.8
    ],
    "field": [
     273,
@@ -4433,16 +4122,16 @@
      2
     ],
     [
-     "Scam",
-     21,
-     23,
-     4
-    ],
-    [
      "Dredge",
      4,
      9,
      0
+    ],
+    [
+     "Scam",
+     21,
+     23,
+     4
     ],
     [
      "Lurrus PO",
@@ -4517,11 +4206,11 @@
      0
     ]
    ],
-   "metaWr": 48.3,
+   "metaWr": 48.2,
    "core": [
     [
      "Lórien Revealed",
-     1
+     2
     ]
    ],
    "flex": [
@@ -4537,32 +4226,32 @@
     ],
     [
      "Polluted Delta",
-     88,
+     87,
      1.2
     ],
     [
      "Flooded Strand",
-     85,
+     84,
      1.3
     ],
     [
      "Scalding Tarn",
-     84,
+     83,
      1.1
     ],
     [
      "Misty Rainforest",
-     84,
+     83,
      1.2
     ],
     [
      "Flow State",
-     83,
+     82,
      1.5
     ],
     [
      "Mental Misstep",
-     80,
+     81,
      1
     ],
     [
@@ -4572,18 +4261,8 @@
     ],
     [
      "Spell Pierce",
-     78,
-     1.2
-    ],
-    [
-     "Undercity Sewers",
      77,
-     1
-    ],
-    [
-     "Underground Sea",
-     76,
-     1.5
+     1.2
     ],
     [
      "Island",
@@ -4591,80 +4270,398 @@
      1.3
     ],
     [
+     "Undercity Sewers",
+     76,
+     1
+    ],
+    [
+     "Underground Sea",
+     75,
+     1.5
+    ],
+    [
      "Fatal Push",
-     74,
+     73,
      1.2
     ]
    ],
-   "lists": 107,
+   "lists": 108,
    "conv": [
-    3.9,
-    2.4,
+    3.7,
+    2.3,
     7
    ],
    "prev": 3.9
   },
   {
-   "id": "vintage-ub-lurrus-control",
-   "name": "UB Lurrus Control",
-   "share": 3.2,
+   "id": "vintage-other-aggro",
+   "name": "Other Aggro",
+   "share": 3.8,
    "tier": 2,
-   "count": 86,
-   "title": "yuta yokokawa · 2026 ASIA VINTAGE CHAMPIONSHIP (4th Place)",
-   "url": "https://melee.gg/Decklist/View/68da6b70-1ab3-4c8d-97c2-b50c00c70e5f",
+   "count": 107,
+   "title": "Absorbentthree · Vintage League (5-0)",
+   "url": "https://www.mtgo.com/decklist/vintage-league-2026-12-1411369#deck_Absorbentthree",
    "main": [
-    "1 Swamp",
-    "1 Mox Sapphire",
-    "1 Commandeer",
-    "4 Force of Will",
-    "4 Underground Sea",
-    "1 Mox Jet",
-    "1 Ancestral Recall",
-    "2 Fatal Push",
-    "1 Snapcaster Mage",
-    "1 Feed the Swarm",
-    "1 Mental Misstep",
-    "1 Vampiric Tutor",
-    "1 Treasure Cruise",
-    "4 Wasteland",
-    "4 Orcish Bowmasters",
-    "1 Strip Mine",
-    "1 Island",
-    "3 Force of Negation",
-    "1 Gitaxian Probe",
-    "1 Time Walk",
-    "1 Null Rod",
-    "1 Undercity Sewers",
-    "1 Verdant Catacombs",
-    "4 Psychic Frog",
-    "2 Spell Pierce",
-    "1 Mishra's Bauble",
-    "1 Brainstorm",
-    "1 Dig Through Time",
-    "4 Polluted Delta",
-    "1 Stock Up",
-    "1 Demonic Tutor",
+    "2 Abrupt Decay",
+    "1 Badlands",
+    "2 Bayou",
     "1 Black Lotus",
-    "1 Timetwister",
-    "1 Urza's Saga",
-    "4 Lórien Revealed"
+    "1 Bloodstained Mire",
+    "2 Boseiju, Who Endures",
+    "2 Chains of Mephistopheles",
+    "1 Chalice of the Void",
+    "3 Collector Ouphe",
+    "1 Dark Confidant",
+    "4 Deathrite Shaman",
+    "2 Elvish Spirit Guide",
+    "1 Forest",
+    "1 Gemstone Mine",
+    "2 Grist, the Hunger Tide",
+    "1 Haywire Mite",
+    "1 Mai, Scornful Striker",
+    "1 Mental Misstep",
+    "1 Mox Emerald",
+    "1 Mox Jet",
+    "1 Nethergoyf",
+    "1 Null Rod",
+    "1 Orcish Bowmasters",
+    "2 Pyroblast",
+    "1 Root Maze",
+    "2 Springheart Nantuko",
+    "1 Strip Mine",
+    "1 Taiga",
+    "4 Tarmogoyf",
+    "2 Test of Courage",
+    "3 Thoughtseize",
+    "1 Underground Mortuary",
+    "1 Valki, God of Lies",
+    "1 Vexing Bauble",
+    "4 Wasteland",
+    "3 Wooded Foothills"
    ],
    "side": [
-    "1 Lurrus of the Dream-Den",
-    "1 Fatal Push",
-    "1 Virtue's Ruin",
-    "1 Dauthi Voidwalker",
-    "3 Nihil Spellbomb",
-    "2 Mystical Dispute",
-    "1 Null Rod",
+    "1 Dismember",
+    "2 Endurance",
+    "2 Force of Vigor",
+    "1 Gemstone Caverns",
+    "1 Grafdigger's Cage",
+    "3 Leyline of the Void",
+    "2 Mindbreak Trap",
+    "1 Seeds of Innocence",
     "1 The Tabernacle at Pendrell Vale",
-    "2 Grafdigger's Cage",
-    "1 Ray of Enfeeblement",
-    "1 Sheoldred's Edict"
+    "1 Tormod's Crypt"
    ],
    "history": [
-    null,
-    8.5,
+    0,
+    2.4,
+    3.4,
+    1.8,
+    6,
+    1.3,
+    1.2,
+    1.2,
+    1.9,
+    5.2,
+    0.9,
+    0.8
+   ],
+   "field": [
+    322,
+    332,
+    38
+   ],
+   "mu": [
+    [
+     "Esper Lurrus Control",
+     16,
+     28,
+     2
+    ],
+    [
+     "Blue Control",
+     78,
+     64,
+     14
+    ],
+    [
+     "Raker Shops",
+     14,
+     7,
+     0
+    ],
+    [
+     "Initiative",
+     15,
+     16,
+     0
+    ],
+    [
+     "Jewel Shops",
+     5,
+     5,
+     0
+    ],
+    [
+     "Oath",
+     21,
+     32,
+     4
+    ],
+    [
+     "Lurrus Breach",
+     5,
+     11,
+     0
+    ],
+    [
+     "Dredge",
+     9,
+     8,
+     0
+    ],
+    [
+     "Scam",
+     26,
+     32,
+     2
+    ],
+    [
+     "Lurrus PO",
+     5,
+     15,
+     0
+    ],
+    [
+     "Other Lurrus",
+     31,
+     20,
+     2
+    ],
+    [
+     "UB Lurrus Control",
+     1,
+     7,
+     0
+    ],
+    [
+     "Countervine",
+     6,
+     4,
+     0
+    ],
+    [
+     "PO",
+     8,
+     1,
+     0
+    ],
+    [
+     "Doomsday",
+     0,
+     3,
+     0
+    ],
+    [
+     "Sphere Shops",
+     0,
+     4,
+     0
+    ],
+    [
+     "Jeskai Lurrus",
+     6,
+     6,
+     0
+    ],
+    [
+     "Tinker",
+     5,
+     7,
+     0
+    ],
+    [
+     "Red Prison",
+     5,
+     7,
+     0
+    ],
+    [
+     "Other Shops",
+     0,
+     3,
+     0
+    ],
+    [
+     "Lurrus DRS",
+     0,
+     1,
+     4
+    ],
+    [
+     "Eldrazi",
+     8,
+     2,
+     0
+    ],
+    [
+     "Beseech Storm",
+     1,
+     2,
+     0
+    ],
+    [
+     "Breach",
+     6,
+     1,
+     0
+    ],
+    [
+     "Sultai Midrange",
+     0,
+     3,
+     0
+    ]
+   ],
+   "metaWr": 48.3,
+   "core": [],
+   "flex": [
+    [
+     "Strip Mine",
+     87,
+     1
+    ],
+    [
+     "Wasteland",
+     83,
+     2.1
+    ],
+    [
+     "Forest",
+     80,
+     2
+    ],
+    [
+     "Boseiju, Who Endures",
+     79,
+     1.3
+    ],
+    [
+     "Yavimaya, Cradle of Growth",
+     69,
+     1.8
+    ],
+    [
+     "Icetill Explorer",
+     69,
+     1.9
+    ],
+    [
+     "Windswept Heath",
+     68,
+     1.3
+    ],
+    [
+     "Mole Man, Moloid Master",
+     65,
+     1.9
+    ],
+    [
+     "Carnivorous Cultivator // Enroot",
+     63,
+     1.8
+    ],
+    [
+     "Malevolent Rumble",
+     54,
+     1.3
+    ],
+    [
+     "Once Upon a Time",
+     53,
+     1.5
+    ],
+    [
+     "Wooded Foothills",
+     50,
+     1.1
+    ],
+    [
+     "Dryad Arbor",
+     50,
+     1
+    ],
+    [
+     "Crop Rotation",
+     50,
+     1.6
+    ]
+   ],
+   "lists": 107,
+   "conv": [
+    3.4,
+    1,
+    3
+   ],
+   "prev": 4
+  },
+  {
+   "id": "vintage-ub-lurrus-control",
+   "name": "UB Lurrus Control",
+   "share": 3.1,
+   "tier": 2,
+   "count": 86,
+   "title": "jake-upLVT · Vintage Challenge 32 (4th Place)",
+   "url": "https://www.mtgo.com/decklist/vintage-challenge-32-2026-12-2012862662#deck_jake-upLVT",
+   "main": [
+    "1 Ancestral Recall",
+    "1 Bilbo, Thief in the Night",
+    "1 Black Lotus",
+    "1 Demonic Tutor",
+    "3 Fatal Push",
+    "4 Flow State",
+    "3 Force of Negation",
+    "4 Force of Will",
+    "1 Gitaxian Probe",
+    "1 Island",
+    "2 Lórien Revealed",
+    "1 Mental Misstep",
+    "1 Misty Rainforest",
+    "1 Mox Jet",
+    "1 Mox Pearl",
+    "1 Mox Sapphire",
+    "1 Nihil Spellbomb",
+    "1 Null Rod",
+    "4 Orcish Bowmasters",
+    "4 Polluted Delta",
+    "4 Psychic Frog",
+    "1 Scalding Tarn",
+    "3 Spell Pierce",
+    "1 Strip Mine",
+    "1 Swamp",
+    "1 Thoughtseize",
+    "1 Time Walk",
+    "1 Timetwister",
+    "1 Treasure Cruise",
+    "1 Undercity Sewers",
+    "4 Underground Sea",
+    "4 Wasteland"
+   ],
+   "side": [
+    "1 Annul",
+    "1 Consign to Memory",
+    "2 Dismember",
+    "1 Feed the Swarm",
+    "2 Grafdigger's Cage",
+    "1 Long Goodbye",
+    "1 Lurrus of the Dream-Den",
+    "1 Mystical Dispute",
+    "2 Null Rod",
+    "1 Pithing Needle",
+    "1 Soul-Guide Lantern",
+    "1 The Tabernacle at Pendrell Vale"
+   ],
+   "history": [
+    8.9,
     5.8,
     5.3,
     6,
@@ -4673,11 +4670,12 @@
     1.2,
     4.9,
     5.2,
-    2.1,
-    0
+    2.2,
+    0,
+    4.1
    ],
    "field": [
-    178,
+    180,
     166,
     22
    ],
@@ -4685,7 +4683,7 @@
     [
      "Esper Lurrus Control",
      26,
-     30,
+     29,
      6
     ],
     [
@@ -4696,14 +4694,14 @@
     ],
     [
      "Raker Shops",
-     10,
-     15,
+     11,
+     16,
      0
     ],
     [
      "Initiative",
      22,
-     8,
+     9,
      4
     ],
     [
@@ -4720,14 +4718,8 @@
     ],
     [
      "Lurrus Breach",
-     2,
+     3,
      4,
-     2
-    ],
-    [
-     "Scam",
-     8,
-     11,
      2
     ],
     [
@@ -4737,21 +4729,27 @@
      0
     ],
     [
+     "Scam",
+     8,
+     11,
+     2
+    ],
+    [
      "Lurrus PO",
      8,
      10,
      0
     ],
     [
-     "Other Aggro",
-     7,
-     2,
-     0
-    ],
-    [
      "Other Lurrus",
      5,
      4,
+     0
+    ],
+    [
+     "Other Aggro",
+     7,
+     1,
      0
     ],
     [
@@ -4797,23 +4795,19 @@
      0
     ]
    ],
-   "metaWr": 51.9,
+   "metaWr": 52.2,
    "core": [
-    [
-     "Force of Will",
-     4
-    ],
     [
      "Polluted Delta",
      4
     ],
     [
-     "Underground Sea",
+     "Force of Will",
      4
     ],
     [
-     "Flow State",
-     3
+     "Underground Sea",
+     4
     ],
     [
      "Force of Negation",
@@ -4868,60 +4862,69 @@
      1
     ],
     [
+     "Swamp",
+     1
+    ],
+    [
      "Time Walk",
      1
     ]
    ],
    "flex": [
     [
+     "Flow State",
+     90,
+     3.4
+    ],
+    [
      "Urza's Saga",
-     90,
-     1
-    ],
-    [
-     "Bilbo, Thief in the Night",
-     90,
-     3.1
-    ],
-    [
-     "Swamp",
      88,
      1
     ],
     [
      "Wasteland",
-     86,
+     87,
      4
     ],
     [
      "Psychic Frog",
-     86,
+     87,
      3.9
     ],
     [
-     "Thoughtseize",
-     79,
-     1.8
+     "Bilbo, Thief in the Night",
+     86,
+     3
     ],
     [
      "Spell Pierce",
-     76,
+     78,
      2
     ],
     [
+     "Thoughtseize",
+     78,
+     1.8
+    ],
+    [
      "Mox Pearl",
-     71,
+     74,
      1
     ],
     [
      "Orcish Bowmasters",
-     64,
-     2.8
+     70,
+     2.9
     ],
     [
      "Treasure Cruise",
-     57,
+     59,
      1
+    ],
+    [
+     "Null Rod",
+     57,
+     1.2
     ],
     [
      "Brainstorm",
@@ -4929,25 +4932,20 @@
      1
     ],
     [
-     "Null Rod",
-     52,
-     1.2
-    ],
-    [
      "Nihil Spellbomb",
-     52,
+     53,
      1.1
     ],
     [
      "Scalding Tarn",
-     37,
+     35,
      1
     ]
    ],
    "lists": 86,
    "conv": [
-    3.3,
-    4.2,
+    3,
+    3.9,
     12
    ],
    "prev": 3.2
@@ -4955,11 +4953,11 @@
   {
    "id": "vintage-countervine",
    "name": "Countervine",
-   "share": 2.9,
+   "share": 2.8,
    "tier": 2,
    "count": 79,
-   "title": "ZTL2991 · Vintage League (5-0)",
-   "url": "https://www.mtgo.com/decklist/vintage-league-2026-12-0311369#deck_ZTL2991",
+   "title": "Manas235 · Vintage League (5-0)",
+   "url": "https://www.mtgo.com/decklist/vintage-league-2026-12-1811369#deck_Manas235",
    "main": [
     "4 Basking Rootwalla",
     "4 Bazaar of Baghdad",
@@ -4989,8 +4987,7 @@
     "2 Snapback"
    ],
    "history": [
-    null,
-    2.4,
+    2.5,
     2.4,
     1.9,
     4.2,
@@ -4999,18 +4996,19 @@
     3.7,
     4.3,
     2.9,
-    3,
-    4.4
+    3.4,
+    4.4,
+    1.6
    ],
    "field": [
-    153,
+    150,
     148,
     6
    ],
    "mu": [
     [
      "Esper Lurrus Control",
-     14,
+     13,
      25,
      0
     ],
@@ -5028,7 +5026,7 @@
     ],
     [
      "Jewel Shops",
-     10,
+     9,
      12,
      0
     ],
@@ -5045,16 +5043,16 @@
      0
     ],
     [
-     "Scam",
-     11,
-     8,
-     2
-    ],
-    [
      "Dredge",
      14,
      5,
      0
+    ],
+    [
+     "Scam",
+     11,
+     8,
+     2
     ],
     [
      "Lurrus PO",
@@ -5063,15 +5061,15 @@
      0
     ],
     [
-     "Other Aggro",
-     5,
-     6,
-     0
-    ],
-    [
      "Other Lurrus",
      2,
      3,
+     0
+    ],
+    [
+     "Other Aggro",
+     4,
+     6,
      0
     ],
     [
@@ -5123,7 +5121,7 @@
      0
     ]
    ],
-   "metaWr": 49.6,
+   "metaWr": 49.2,
    "core": [
     [
      "Basking Rootwalla",
@@ -5162,11 +5160,11 @@
      4
     ],
     [
-     "Force of Negation",
+     "Wasteland",
      4
     ],
     [
-     "Wasteland",
+     "Force of Negation",
      4
     ],
     [
@@ -5189,35 +5187,35 @@
    "flex": [
     [
      "Noxious Revival",
-     80,
-     3.3
-    ],
-    [
-     "Force of Vigor",
-     72,
+     82,
      3.4
     ],
     [
+     "Force of Vigor",
+     75,
+     3.3
+    ],
+    [
      "Commandeer",
-     68,
+     66,
      3
     ],
     [
      "Subtlety",
-     42,
-     3.1
+     44,
+     3
     ],
     [
      "Gitaxian Probe",
-     27,
+     25,
      1
     ]
    ],
    "lists": 79,
    "conv": [
-    2.7,
-    2.8,
-    8
+    2.4,
+    2.3,
+    7
    ],
    "prev": 2.9
   },
@@ -5226,9 +5224,9 @@
    "name": "PO",
    "share": 2.5,
    "tier": 2,
-   "count": 69,
-   "title": "2plus2isfive · Vintage Challenge 32 (1st Place)",
-   "url": "https://www.mtgo.com/decklist/vintage-challenge-32-2026-12-1312861763#deck_2plus2isfive",
+   "count": 71,
+   "title": "Biggzius · Vintage League (5-0)",
+   "url": "https://www.mtgo.com/decklist/vintage-league-2026-12-1911369#deck_Biggzius",
    "main": [
     "1 Abstergo Entertainment",
     "1 Ancestral Recall",
@@ -5283,8 +5281,7 @@
     "1 Trinisphere"
    ],
    "history": [
-    null,
-    6.1,
+    5.1,
     4.4,
     2.4,
     3.6,
@@ -5294,7 +5291,8 @@
     3.7,
     4.5,
     1.8,
-    4.4
+    4.4,
+    1.6
    ],
    "field": [
     123,
@@ -5345,15 +5343,15 @@
      2
     ],
     [
-     "Scam",
-     10,
-     3,
-     0
-    ],
-    [
      "Dredge",
      11,
      11,
+     0
+    ],
+    [
+     "Scam",
+     10,
+     3,
      0
     ],
     [
@@ -5430,6 +5428,10 @@
      3
     ],
     [
+     "Mox Opal",
+     1
+    ],
+    [
      "Sensei's Divining Top",
      1
     ],
@@ -5504,16 +5506,6 @@
    ],
    "flex": [
     [
-     "Mox Opal",
-     90,
-     1.2
-    ],
-    [
-     "Mental Misstep",
-     87,
-     1
-    ],
-    [
      "Tundra",
      87,
      3.3
@@ -5524,13 +5516,18 @@
      2.7
     ],
     [
+     "Mental Misstep",
+     86,
+     1
+    ],
+    [
      "Portable Hole",
      86,
      1.7
     ],
     [
      "Island",
-     78,
+     77,
      1.3
     ],
     [
@@ -5540,12 +5537,12 @@
     ],
     [
      "Ancient Tomb",
-     72,
-     3.7
+     73,
+     3.8
     ],
     [
      "Bolas's Citadel",
-     67,
+     68,
      1
     ],
     [
@@ -5561,23 +5558,28 @@
     [
      "Lórien Revealed",
      45,
-     1.4
+     1.3
     ],
     [
      "Thundertrap Trainer",
-     45,
+     44,
      2.8
     ],
     [
-     "Scalding Tarn",
+     "The One Ring",
      41,
+     1.4
+    ],
+    [
+     "Scalding Tarn",
+     39,
      1.1
     ]
    ],
-   "lists": 69,
+   "lists": 71,
    "conv": [
     2.7,
-    3.1,
+    3,
     9
    ],
    "prev": 2.5
@@ -5587,7 +5589,7 @@
    "name": "Doomsday",
    "share": 2.4,
    "tier": 2,
-   "count": 64,
+   "count": 66,
    "title": "HaadfS · Vintage League (5-0)",
    "url": "https://www.mtgo.com/decklist/vintage-league-2026-12-0611369#deck_HaadfS",
    "main": [
@@ -5639,8 +5641,7 @@
     "3 Unable to Scream"
    ],
    "history": [
-    null,
-    2.4,
+    2.5,
     0.5,
     1.4,
     1.8,
@@ -5649,8 +5650,9 @@
     4.3,
     4.3,
     3.6,
-    3.9,
-    0.9
+    3.8,
+    0.9,
+    1.6
    ],
    "field": [
     121,
@@ -5695,15 +5697,15 @@
      0
     ],
     [
-     "Scam",
-     14,
-     5,
-     0
-    ],
-    [
      "Dredge",
      11,
      11,
+     0
+    ],
+    [
+     "Scam",
+     14,
+     5,
      0
     ],
     [
@@ -5713,15 +5715,15 @@
      2
     ],
     [
-     "Other Aggro",
-     3,
-     0,
-     0
-    ],
-    [
      "Other Lurrus",
      1,
      3,
+     0
+    ],
+    [
+     "Other Aggro",
+     3,
+     0,
      0
     ],
     [
@@ -5884,32 +5886,32 @@
     ],
     [
      "Necropotence",
-     70,
+     71,
      1
     ],
     [
      "Island",
-     70,
+     71,
      1
     ],
     [
      "Flow State",
-     69,
+     70,
      2.3
     ],
     [
      "Thoughtseize",
-     66,
+     67,
      1
     ],
     [
      "Preordain",
-     63,
-     2
+     62,
+     1.9
     ],
     [
      "Force of Negation",
-     61,
+     62,
      1.6
     ],
     [
@@ -5924,19 +5926,14 @@
     ],
     [
      "Treasure Cruise",
-     34,
-     1
-    ],
-    [
-     "The Fantasticar",
-     25,
+     33,
      1
     ]
    ],
-   "lists": 64,
+   "lists": 66,
    "conv": [
-    2,
-    1.7,
+    2.1,
+    1.6,
     5
    ],
    "prev": 2.4
@@ -5944,17 +5941,16 @@
   {
    "id": "vintage-sphere-shops",
    "name": "Sphere Shops",
-   "share": 2,
+   "share": 2.1,
    "tier": 2,
-   "count": 53,
-   "title": "Mistakenn · Vintage League (5-0)",
-   "url": "https://www.mtgo.com/decklist/vintage-league-2026-12-1211369#deck_Mistakenn",
+   "count": 58,
+   "title": "KeeperX · Vintage League (5-0)",
+   "url": "https://www.mtgo.com/decklist/vintage-league-2026-12-2011369#deck_KeeperX",
    "main": [
     "4 Ancient Tomb",
     "1 Black Lotus",
-    "1 Bojuka Bog",
     "1 Chalice of the Void",
-    "2 Crucible of Worlds",
+    "3 Crucible of Worlds",
     "1 Ghost Quarter",
     "3 Golos, Tireless Pilgrim",
     "1 Inventors' Fair",
@@ -5962,7 +5958,6 @@
     "1 Karn, the Great Creator",
     "1 Lodestone Golem",
     "1 Mana Crypt",
-    "1 Mana Vault",
     "4 Mishra's Workshop",
     "1 Mox Emerald",
     "1 Mox Jet",
@@ -5970,16 +5965,15 @@
     "1 Mox Ruby",
     "1 Mox Sapphire",
     "1 Mystic Forge",
-    "2 Nettlecyst",
-    "3 Null Rod",
-    "4 Patchwork Automaton",
+    "3 Nettlecyst",
+    "4 Null Rod",
     "1 Petrified Hamlet",
-    "1 Pithing Needle",
-    "3 Scrawling Crawler",
+    "4 Scrawling Crawler",
     "1 Sol Ring",
     "4 Sphere of Resistance",
-    "2 Stonecoil Serpent",
+    "4 Stonecoil Serpent",
     "1 Strip Mine",
+    "1 The Tabernacle at Pendrell Vale",
     "1 Thorn of Amethyst",
     "1 Tolarian Academy",
     "1 Trinisphere",
@@ -5989,17 +5983,16 @@
    ],
    "side": [
     "2 Dismember",
+    "1 Ensnaring Bridge",
     "1 Grafdigger's Cage",
     "4 Leyline of the Void",
     "3 Mindbreak Trap",
-    "1 Null Rod",
-    "1 Pithing Needle",
+    "1 Mycosynth Lattice",
     "1 The Tabernacle at Pendrell Vale",
     "2 Wurmcoil Engine"
    ],
    "history": [
-    null,
-    1.2,
+    0.6,
     1,
     1,
     3.6,
@@ -6009,11 +6002,12 @@
     7.4,
     2.9,
     0.2,
-    2.7
+    2.7,
+    4.1
    ],
    "field": [
     44,
-    37,
+    38,
     4
    ],
    "mu": [
@@ -6032,7 +6026,7 @@
     [
      "Initiative",
      4,
-     2,
+     3,
      0
     ],
     [
@@ -6066,15 +6060,15 @@
      0
     ],
     [
-     "Other Aggro",
-     4,
-     0,
-     0
-    ],
-    [
      "Other Lurrus",
      1,
      2,
+     0
+    ],
+    [
+     "Other Aggro",
+     4,
+     0,
      0
     ],
     [
@@ -6096,7 +6090,7 @@
      0
     ]
    ],
-   "metaWr": 51.4,
+   "metaWr": 50.8,
    "core": [
     [
      "Ancient Tomb",
@@ -6198,48 +6192,48 @@
    "flex": [
     [
      "Golos, Tireless Pilgrim",
-     89,
+     90,
      3
     ],
     [
-     "Inventors' Fair",
-     89,
-     1
-    ],
-    [
      "Karakas",
-     89,
+     90,
      1
     ],
     [
      "Nettlecyst",
-     89,
+     90,
      2
     ],
     [
      "Null Rod",
-     89,
+     90,
      3.2
     ],
     [
+     "Inventors' Fair",
+     88,
+     1
+    ],
+    [
      "Mystic Forge",
-     87,
+     88,
      1
     ],
     [
      "Petrified Hamlet",
-     85,
+     84,
      1.1
+    ],
+    [
+     "Scrawling Crawler",
+     84,
+     3.2
     ],
     [
      "Mana Vault",
      83,
      1
-    ],
-    [
-     "Scrawling Crawler",
-     83,
-     3.2
     ],
     [
      "Bojuka Bog",
@@ -6248,7 +6242,7 @@
     ],
     [
      "Ghost Quarter",
-     68,
+     69,
      1.2
     ],
     [
@@ -6258,26 +6252,26 @@
     ],
     [
      "Talon Gates of Madara",
-     30,
+     29,
      1.1
     ]
    ],
-   "lists": 53,
+   "lists": 58,
    "conv": [
-    2.6,
+    2.8,
     4.9,
-    14
+    15
    ],
    "prev": 2
   },
   {
    "id": "vintage-jeskai-lurrus",
    "name": "Jeskai Lurrus",
-   "share": 1.9,
+   "share": 2,
    "tier": 2,
-   "count": 51,
-   "title": "lordoflifegain · Vintage Challenge 16 (8th Place)",
-   "url": "https://www.mtgo.com/decklist/vintage-challenge-16-2026-12-1312861756#deck_lordoflifegain",
+   "count": 56,
+   "title": "Termahgerf · Vintage League (5-0)",
+   "url": "https://www.mtgo.com/decklist/vintage-league-2026-12-2011369#deck_Termahgerf",
    "main": [
     "1 Ancestral Recall",
     "1 Black Lotus",
@@ -6326,8 +6320,7 @@
     "1 The Tabernacle at Pendrell Vale"
    ],
    "history": [
-    null,
-    4.2,
+    4.4,
     4.9,
     5.3,
     2.4,
@@ -6336,12 +6329,13 @@
     2.5,
     2.5,
     2.1,
-    3.2,
-    3.5
+    3.1,
+    3.5,
+    5.7
    ],
    "field": [
-    130,
-    105,
+    132,
+    106,
     28
    ],
    "mu": [
@@ -6360,12 +6354,12 @@
     [
      "Raker Shops",
      7,
-     10,
+     11,
      4
     ],
     [
      "Initiative",
-     7,
+     8,
      7,
      0
     ],
@@ -6388,16 +6382,16 @@
      2
     ],
     [
+     "Dredge",
+     8,
+     9,
+     0
+    ],
+    [
      "Scam",
      13,
      4,
      2
-    ],
-    [
-     "Dredge",
-     7,
-     9,
-     0
     ],
     [
      "Lurrus PO",
@@ -6406,15 +6400,15 @@
      0
     ],
     [
-     "Other Aggro",
-     6,
-     6,
-     0
-    ],
-    [
      "Other Lurrus",
      4,
      1,
+     0
+    ],
+    [
+     "Other Aggro",
+     6,
+     6,
      0
     ],
     [
@@ -6481,11 +6475,11 @@
      3
     ],
     [
-     "Lórien Revealed",
+     "Force of Negation",
      3
     ],
     [
-     "Force of Negation",
+     "Lórien Revealed",
      3
     ],
     [
@@ -6502,11 +6496,7 @@
     ],
     [
      "Flooded Strand",
-     1
-    ],
-    [
-     "Scalding Tarn",
-     1
+     2
     ],
     [
      "Ancestral Recall",
@@ -6552,47 +6542,47 @@
    "flex": [
     [
      "Mox Jet",
-     88,
+     89,
      1
     ],
     [
+     "Scalding Tarn",
+     89,
+     1.5
+    ],
+    [
      "Flame of Anor",
-     86,
-     3
+     88,
+     2.9
     ],
     [
      "Thundertrap Trainer",
-     86,
+     88,
      4
     ],
     [
      "Forth Eorlingas!",
-     84,
-     1
-    ],
-    [
-     "Sol Ring",
-     84,
+     86,
      1
     ],
     [
      "Mox Emerald",
-     82,
+     86,
      1
     ],
     [
-     "Polluted Delta",
-     80,
-     1.2
+     "Sol Ring",
+     86,
+     1
     ],
     [
-     "Misty Rainforest",
-     78,
-     1.1
+     "Meticulous Archive",
+     80,
+     1
     ],
     [
      "Snapcaster Mage",
-     76,
+     79,
      1
     ],
     [
@@ -6601,84 +6591,96 @@
      1
     ],
     [
-     "Meticulous Archive",
-     75,
-     1
+     "Polluted Delta",
+     71,
+     1.1
+    ],
+    [
+     "Misty Rainforest",
+     70,
+     1.1
     ],
     [
      "Mana Crypt",
-     63,
-     1
-    ],
-    [
-     "Pithing Needle",
-     61,
+     66,
      1
     ],
     [
      "Pyroblast",
-     59,
+     54,
      1
     ]
    ],
-   "lists": 51,
+   "lists": 56,
    "conv": [
-    2.1,
-    3.8,
-    11
+    2.4,
+    3.9,
+    12
    ],
    "prev": 1.9
   },
   {
    "id": "vintage-tinker",
    "name": "Tinker",
-   "share": 1.7,
+   "share": 1.8,
    "tier": 2,
-   "count": 47,
-   "title": "ChessNight5030 · Vintage League (5-0)",
-   "url": "https://www.mtgo.com/decklist/vintage-league-2026-12-1111369#deck_ChessNight5030",
+   "count": 51,
+   "title": "Harry1232 · Vintage League (5-0)",
+   "url": "https://www.mtgo.com/decklist/vintage-league-2026-12-2011369#deck_Harry1232",
    "main": [
     "1 Ancestral Recall",
-    "4 Ancient Tomb",
+    "1 Arena of Glory",
     "1 Black Lotus",
-    "4 Cavern of Souls",
-    "4 Chrome Mox",
-    "4 Council of Reeds",
-    "1 Deep Space 9",
-    "2 Force of Will",
-    "4 Hullbreacher",
-    "1 Island",
-    "4 Lieutenant Commander Data",
+    "1 Bolas's Citadel",
+    "1 Brainstorm",
+    "1 Flooded Strand",
+    "2 Flusterstorm",
+    "4 Force of Will",
+    "4 Goblin Engineer",
+    "4 Goblin Welder",
+    "1 Legion Extruder",
+    "2 Lórien Revealed",
     "1 Mana Crypt",
+    "1 Manifold Key",
+    "3 Melded Moxite",
+    "1 Mental Misstep",
+    "1 Misty Rainforest",
     "1 Mox Emerald",
     "1 Mox Jet",
     "1 Mox Pearl",
     "1 Mox Ruby",
     "1 Mox Sapphire",
-    "1 Otawara, Soaring City",
-    "3 Ponder",
-    "4 Sink into Stupor",
+    "1 Mystical Tutor",
+    "1 Polluted Delta",
+    "1 Scalding Tarn",
+    "1 Seat of the Synod",
+    "1 Sensei's Divining Top",
+    "4 Sewer-veillance Cam",
+    "1 Snow-Covered Island",
     "1 Sol Ring",
-    "1 Strip Mine",
+    "4 Stock Up",
+    "1 Time Vault",
     "1 Time Walk",
-    "1 Timetwister",
     "1 Tinker",
     "1 Tolarian Academy",
     "1 Urza's Saga",
     "1 Vexing Bauble",
-    "4 Void Mirror",
-    "4 Wasteland"
+    "4 Volcanic Island"
    ],
    "side": [
-    "3 Anthropological Mission",
-    "2 Force of Will",
-    "4 Leyline of the Void",
-    "2 Propaganda",
-    "4 Unable to Scream"
+    "1 Consign to Memory",
+    "1 Darksteel Angel",
+    "2 Force of Negation",
+    "1 Grafdigger's Cage",
+    "3 Null Rod",
+    "1 Pithing Needle",
+    "1 Portal to Phyrexia",
+    "2 Pyroblast",
+    "1 Soul-Guide Lantern",
+    "2 Suplex"
    ],
    "history": [
-    null,
-    3.6,
+    3.8,
     2.9,
     0,
     2.4,
@@ -6688,7 +6690,8 @@
     0,
     1.4,
     2.5,
-    2.7
+    2.7,
+    4.1
    ],
    "field": [
     96,
@@ -6739,15 +6742,15 @@
      2
     ],
     [
-     "Scam",
-     11,
-     8,
-     0
-    ],
-    [
      "Dredge",
      9,
      6,
+     0
+    ],
+    [
+     "Scam",
+     11,
+     8,
      0
     ],
     [
@@ -6757,15 +6760,15 @@
      0
     ],
     [
-     "Other Aggro",
-     7,
-     5,
-     0
-    ],
-    [
      "Other Lurrus",
      4,
      4,
+     0
+    ],
+    [
+     "Other Aggro",
+     7,
+     5,
      0
     ],
     [
@@ -6799,15 +6802,15 @@
      0
     ],
     [
-     "Other Shops",
-     1,
-     3,
-     0
-    ],
-    [
      "Red Prison",
      2,
      2,
+     0
+    ],
+    [
+     "Other Shops",
+     1,
+     3,
      0
     ]
    ],
@@ -6829,78 +6832,78 @@
    "flex": [
     [
      "Tolarian Academy",
-     87,
+     88,
      1
     ],
     [
      "Sol Ring",
-     85,
+     86,
      1
     ],
     [
      "Mana Crypt",
-     79,
+     80,
      1
     ],
     [
      "Mox Sapphire",
-     79,
+     80,
      1
     ],
     [
      "Force of Will",
-     77,
-     3.7
+     78,
+     3.8
     ],
     [
      "Ancestral Recall",
-     77,
+     78,
      1
     ],
     [
      "Mox Jet",
-     77,
+     78,
      1
     ],
     [
      "Mox Pearl",
-     77,
+     78,
      1
     ],
     [
      "Mox Ruby",
-     77,
+     78,
+     1
+    ],
+    [
+     "Black Lotus",
+     76,
      1
     ],
     [
      "Stock Up",
-     74,
-     3.1
-    ],
-    [
-     "Black Lotus",
-     74,
-     1
+     75,
+     3.2
     ],
     [
      "Mox Emerald",
-     72,
+     75,
+     1
+    ],
+    [
+     "Time Walk",
+     71,
      1
     ],
     [
      "Lórien Revealed",
-     68,
+     69,
      2.1
-    ],
-    [
-     "Gitaxian Probe",
-     68,
-     1
     ]
    ],
-   "lists": 47,
+   "lists": 51,
    "conv": [
-    1.5,
+    1.6,
     0.7,
     2
    ],
@@ -6909,7 +6912,7 @@
   {
    "id": "vintage-other-shops",
    "name": "Other Shops",
-   "share": 1.1,
+   "share": 1,
    "tier": 2,
    "count": 29,
    "title": "fondaparinoux · Vintage League (5-0)",
@@ -6955,8 +6958,7 @@
     "1 Stonecoil Serpent"
    ],
    "history": [
-    null,
-    1.8,
+    1.9,
     3.4,
     1.4,
     1.8,
@@ -6966,6 +6968,7 @@
     0,
     0.7,
     0.9,
+    0,
     0
    ],
    "field": [
@@ -7005,15 +7008,15 @@
      0
     ],
     [
-     "Scam",
-     3,
-     1,
-     0
-    ],
-    [
      "Dredge",
      5,
      4,
+     0
+    ],
+    [
+     "Scam",
+     3,
+     1,
      0
     ],
     [
@@ -7047,7 +7050,7 @@
      0
     ]
    ],
-   "metaWr": 45.3,
+   "metaWr": 45.4,
    "core": [
     [
      "Mishra's Workshop",
@@ -7188,7 +7191,7 @@
    ],
    "lists": 29,
    "conv": [
-    1.2,
+    1.1,
     0.7,
     2
    ],
@@ -7282,7 +7285,6 @@
     "1 Unlicensed Hearse"
    ],
    "history": [
-    null,
     0,
     0.5,
     0,
@@ -7292,7 +7294,8 @@
     0,
     0,
     0,
-    0.5,
+    0.4,
+    0,
     0
    ],
    "field": [
@@ -7320,15 +7323,15 @@
      0
     ],
     [
-     "Other Aggro",
-     7,
-     5,
-     0
-    ],
-    [
      "Other Lurrus",
      9,
      9,
+     0
+    ],
+    [
+     "Other Aggro",
+     7,
+     5,
      0
     ],
     [
@@ -7450,9 +7453,9 @@
   {
    "id": "vintage-lurrus-drs",
    "name": "Lurrus DRS",
-   "share": 0.9,
+   "share": 0.8,
    "tier": 2,
-   "count": 24,
+   "count": 22,
    "title": "pow22 · Vintage League (5-0)",
    "url": "https://www.mtgo.com/decklist/vintage-league-2026-12-1111369#deck_pow22",
    "main": [
@@ -7502,8 +7505,7 @@
     "1 The Tabernacle at Pendrell Vale"
    ],
    "history": [
-    null,
-    2.4,
+    2.5,
     1.9,
     1,
     1.8,
@@ -7513,7 +7515,8 @@
     0,
     0.7,
     0.9,
-    0.9
+    0.9,
+    0
    ],
    "field": [
     57,
@@ -7558,15 +7561,15 @@
      2
     ],
     [
-     "Scam",
-     5,
-     3,
-     0
-    ],
-    [
      "Dredge",
      2,
      2,
+     0
+    ],
+    [
+     "Scam",
+     5,
+     3,
      0
     ],
     [
@@ -7576,16 +7579,16 @@
      0
     ],
     [
-     "Other Aggro",
-     1,
-     0,
-     4
-    ],
-    [
      "Other Lurrus",
      2,
      0,
      2
+    ],
+    [
+     "Other Aggro",
+     1,
+     0,
+     4
     ],
     [
      "UB Lurrus Control",
@@ -7618,7 +7621,7 @@
      2
     ]
    ],
-   "metaWr": 48.5,
+   "metaWr": 48.4,
    "core": [
     [
      "Force of Will",
@@ -7641,11 +7644,11 @@
      4
     ],
     [
-     "Underground Sea",
+     "Polluted Delta",
      3
     ],
     [
-     "Polluted Delta",
+     "Underground Sea",
      3
     ],
     [
@@ -7700,78 +7703,78 @@
    "flex": [
     [
      "Ancestral Recall",
-     79,
+     77,
      1
     ],
     [
      "Mox Jet",
-     79,
+     77,
      1
     ],
     [
      "Mox Emerald",
-     79,
+     77,
      1
     ],
     [
      "Mox Sapphire",
-     79,
+     77,
      1
     ],
     [
      "Time Walk",
-     75,
+     73,
      1
     ],
     [
      "Black Lotus",
-     75,
+     73,
      1
     ],
     [
      "Daze",
-     71,
+     68,
      1.5
     ],
     [
-     "Hedge Maze",
-     63,
+     "Boseiju, Who Endures",
+     64,
      1
     ],
     [
-     "Boseiju, Who Endures",
-     63,
+     "Hedge Maze",
+     59,
      1
     ],
     [
      "Kishla Skimmer",
-     50,
+     55,
      3.1
     ],
     [
      "Brainstorm",
-     42,
+     45,
      1
     ],
     [
      "Lórien Revealed",
-     42,
+     41,
      1.7
     ],
     [
      "Verdant Catacombs",
-     38,
-     1.7
+     36,
+     1.8
     ],
     [
-     "Bilbo, Thief in the Night",
-     33,
-     1.6
+     "Assassin's Trophy",
+     36,
+     1
     ]
    ],
-   "lists": 24,
+   "lists": 22,
    "conv": [
-    0.6,
+    0.5,
     0.7,
     2
    ],
@@ -7780,7 +7783,7 @@
   {
    "id": "vintage-eldrazi",
    "name": "Eldrazi",
-   "share": 0.6,
+   "share": 0.5,
    "tier": 2,
    "count": 15,
    "title": "ManaCrip · Vintage League (5-0)",
@@ -7828,7 +7831,6 @@
     "1 The Tabernacle at Pendrell Vale"
    ],
    "history": [
-    null,
     0,
     1,
     0.5,
@@ -7839,7 +7841,8 @@
     0,
     0.7,
     0.2,
-    0.9
+    0.9,
+    0
    ],
    "field": [
     38,
@@ -7896,15 +7899,15 @@
      0
     ],
     [
-     "Other Aggro",
-     2,
-     8,
-     0
-    ],
-    [
      "Other Lurrus",
      2,
      1,
+     0
+    ],
+    [
+     "Other Aggro",
+     2,
+     8,
      0
     ],
     [
@@ -7920,7 +7923,7 @@
      0
     ]
    ],
-   "metaWr": 42.5,
+   "metaWr": 42.6,
    "core": [
     [
      "Glaring Fleshraker",
@@ -8040,267 +8043,6 @@
    "prev": 0.6
   },
   {
-   "id": "vintage-beseech-storm",
-   "name": "Beseech Storm",
-   "share": 0.4,
-   "tier": 2,
-   "count": 11,
-   "title": "Enrico Vair · Vintage Championship - Eternal Weekend 2026 EU  (56th Place)",
-   "url": "https://melee.gg/Decklist/View/f7785d5b-be11-41b6-83dc-b515006b97dd",
-   "main": [
-    "1 Ancestral Recall",
-    "3 Beseech the Mirror",
-    "1 Black Lotus",
-    "1 Bolas's Citadel",
-    "1 Brainstorm",
-    "4 Dark Ritual",
-    "1 Demonic Tutor",
-    "4 Extrapolate the Impossible",
-    "2 Flusterstorm",
-    "4 Force of Will",
-    "1 Gitaxian Probe",
-    "1 Island",
-    "1 Lórien Revealed",
-    "1 Lotus Petal",
-    "1 Mana Crypt",
-    "1 Mana Vault",
-    "1 Mental Misstep",
-    "1 Mox Emerald",
-    "1 Mox Jet",
-    "1 Mox Pearl",
-    "1 Mox Ruby",
-    "1 Mox Sapphire",
-    "4 Polluted Delta",
-    "4 Ponder",
-    "1 Sensei's Divining Top",
-    "1 Sol Ring",
-    "4 Stock Up",
-    "1 Swamp",
-    "1 Tendrils of Agony",
-    "1 The Fantasticar",
-    "1 The One Ring",
-    "1 Time Walk",
-    "1 Tinker",
-    "1 Tolarian Academy",
-    "4 Underground Sea",
-    "1 Urza's Saga",
-    "1 Yawgmoth's Will"
-   ],
-   "side": [
-    "1 Beseech the Mirror",
-    "1 Boomerang Basics",
-    "1 Cabal Ritual",
-    "1 Chain of Vapor",
-    "2 Council of Reeds",
-    "1 Dark Petition",
-    "1 Flusterstorm",
-    "1 Hurkyl's Recall",
-    "1 Pithing Needle",
-    "1 Rain of Filth",
-    "1 Rebuild",
-    "1 Tendrils of Agony",
-    "1 The Tabernacle at Pendrell Vale",
-    "1 Thoughtseize"
-   ],
-   "history": [
-    null,
-    0,
-    1,
-    3.9,
-    1.8,
-    0.7,
-    0,
-    0,
-    0,
-    0.2,
-    0.2,
-    0
-   ],
-   "field": [
-    27,
-    30,
-    2
-   ],
-   "mu": [
-    [
-     "Esper Lurrus Control",
-     4,
-     2,
-     2
-    ],
-    [
-     "Blue Control",
-     5,
-     9,
-     0
-    ],
-    [
-     "Raker Shops",
-     1,
-     2,
-     0
-    ],
-    [
-     "Oath",
-     3,
-     3,
-     0
-    ],
-    [
-     "Dredge",
-     3,
-     1,
-     0
-    ],
-    [
-     "Lurrus PO",
-     1,
-     3,
-     0
-    ],
-    [
-     "Other Aggro",
-     2,
-     1,
-     0
-    ]
-   ],
-   "metaWr": null,
-   "core": [
-    [
-     "Stock Up",
-     3
-    ],
-    [
-     "Dark Ritual",
-     3
-    ],
-    [
-     "Underground Sea",
-     3
-    ],
-    [
-     "Ponder",
-     2
-    ],
-    [
-     "Beseech the Mirror",
-     2
-    ],
-    [
-     "Polluted Delta",
-     2
-    ],
-    [
-     "Bolas's Citadel",
-     1
-    ],
-    [
-     "Brainstorm",
-     1
-    ],
-    [
-     "Gitaxian Probe",
-     1
-    ],
-    [
-     "Island",
-     1
-    ],
-    [
-     "Tendrils of Agony",
-     1
-    ],
-    [
-     "Tinker",
-     1
-    ],
-    [
-     "Yawgmoth's Will",
-     1
-    ]
-   ],
-   "flex": [
-    [
-     "Lotus Petal",
-     82,
-     1
-    ],
-    [
-     "The Fantasticar",
-     82,
-     1
-    ],
-    [
-     "Lion's Eye Diamond",
-     73,
-     1
-    ],
-    [
-     "Misty Rainforest",
-     73,
-     1
-    ],
-    [
-     "Swamp",
-     73,
-     1
-    ],
-    [
-     "Demonic Tutor",
-     73,
-     1
-    ],
-    [
-     "Ancestral Recall",
-     64,
-     1
-    ],
-    [
-     "Black Lotus",
-     64,
-     1
-    ],
-    [
-     "Flusterstorm",
-     64,
-     1.3
-    ],
-    [
-     "Force of Will",
-     64,
-     4
-    ],
-    [
-     "Lórien Revealed",
-     64,
-     1.3
-    ],
-    [
-     "Mana Crypt",
-     64,
-     1
-    ],
-    [
-     "Mental Misstep",
-     64,
-     1
-    ],
-    [
-     "Mox Emerald",
-     64,
-     1
-    ]
-   ],
-   "lists": 11,
-   "conv": [
-    0.4,
-    0,
-    0
-   ],
-   "prev": 0.4
-  },
-  {
    "id": "vintage-breach",
    "name": "Breach",
    "share": 0.4,
@@ -8368,7 +8110,6 @@
     "1 Tormod's Crypt"
    ],
    "history": [
-    null,
     0,
     1.5,
     1,
@@ -8378,6 +8119,7 @@
     0.6,
     0.6,
     0.5,
+    0,
     0,
     0
    ],
@@ -8540,6 +8282,267 @@
    "prev": 0.4
   },
   {
+   "id": "vintage-beseech-storm",
+   "name": "Beseech Storm",
+   "share": 0.4,
+   "tier": 2,
+   "count": 10,
+   "title": "Enrico Vair · Vintage Championship - Eternal Weekend 2026 EU  (56th Place)",
+   "url": "https://melee.gg/Decklist/View/f7785d5b-be11-41b6-83dc-b515006b97dd",
+   "main": [
+    "1 Ancestral Recall",
+    "3 Beseech the Mirror",
+    "1 Black Lotus",
+    "1 Bolas's Citadel",
+    "1 Brainstorm",
+    "4 Dark Ritual",
+    "1 Demonic Tutor",
+    "4 Extrapolate the Impossible",
+    "2 Flusterstorm",
+    "4 Force of Will",
+    "1 Gitaxian Probe",
+    "1 Island",
+    "1 Lórien Revealed",
+    "1 Lotus Petal",
+    "1 Mana Crypt",
+    "1 Mana Vault",
+    "1 Mental Misstep",
+    "1 Mox Emerald",
+    "1 Mox Jet",
+    "1 Mox Pearl",
+    "1 Mox Ruby",
+    "1 Mox Sapphire",
+    "4 Polluted Delta",
+    "4 Ponder",
+    "1 Sensei's Divining Top",
+    "1 Sol Ring",
+    "4 Stock Up",
+    "1 Swamp",
+    "1 Tendrils of Agony",
+    "1 The Fantasticar",
+    "1 The One Ring",
+    "1 Time Walk",
+    "1 Tinker",
+    "1 Tolarian Academy",
+    "4 Underground Sea",
+    "1 Urza's Saga",
+    "1 Yawgmoth's Will"
+   ],
+   "side": [
+    "1 Beseech the Mirror",
+    "1 Boomerang Basics",
+    "1 Cabal Ritual",
+    "1 Chain of Vapor",
+    "2 Council of Reeds",
+    "1 Dark Petition",
+    "1 Flusterstorm",
+    "1 Hurkyl's Recall",
+    "1 Pithing Needle",
+    "1 Rain of Filth",
+    "1 Rebuild",
+    "1 Tendrils of Agony",
+    "1 The Tabernacle at Pendrell Vale",
+    "1 Thoughtseize"
+   ],
+   "history": [
+    0,
+    1,
+    3.9,
+    1.8,
+    0.7,
+    0,
+    0,
+    0,
+    0.2,
+    0.2,
+    0,
+    0
+   ],
+   "field": [
+    27,
+    30,
+    2
+   ],
+   "mu": [
+    [
+     "Esper Lurrus Control",
+     4,
+     2,
+     2
+    ],
+    [
+     "Blue Control",
+     5,
+     9,
+     0
+    ],
+    [
+     "Raker Shops",
+     1,
+     2,
+     0
+    ],
+    [
+     "Oath",
+     3,
+     3,
+     0
+    ],
+    [
+     "Dredge",
+     3,
+     1,
+     0
+    ],
+    [
+     "Lurrus PO",
+     1,
+     3,
+     0
+    ],
+    [
+     "Other Aggro",
+     2,
+     1,
+     0
+    ]
+   ],
+   "metaWr": null,
+   "core": [
+    [
+     "Stock Up",
+     3
+    ],
+    [
+     "Dark Ritual",
+     3
+    ],
+    [
+     "Underground Sea",
+     3
+    ],
+    [
+     "Beseech the Mirror",
+     2
+    ],
+    [
+     "Polluted Delta",
+     2
+    ],
+    [
+     "Ponder",
+     2
+    ],
+    [
+     "Bolas's Citadel",
+     1
+    ],
+    [
+     "Brainstorm",
+     1
+    ],
+    [
+     "Gitaxian Probe",
+     1
+    ],
+    [
+     "Island",
+     1
+    ],
+    [
+     "Tendrils of Agony",
+     1
+    ],
+    [
+     "Tinker",
+     1
+    ],
+    [
+     "Yawgmoth's Will",
+     1
+    ]
+   ],
+   "flex": [
+    [
+     "Lotus Petal",
+     80,
+     1
+    ],
+    [
+     "Swamp",
+     80,
+     1
+    ],
+    [
+     "The Fantasticar",
+     80,
+     1
+    ],
+    [
+     "Lion's Eye Diamond",
+     70,
+     1
+    ],
+    [
+     "Misty Rainforest",
+     70,
+     1
+    ],
+    [
+     "Demonic Tutor",
+     70,
+     1
+    ],
+    [
+     "Scalding Tarn",
+     60,
+     1
+    ],
+    [
+     "Ancestral Recall",
+     60,
+     1
+    ],
+    [
+     "Black Lotus",
+     60,
+     1
+    ],
+    [
+     "Flusterstorm",
+     60,
+     1.3
+    ],
+    [
+     "Force of Will",
+     60,
+     4
+    ],
+    [
+     "Lórien Revealed",
+     60,
+     1.3
+    ],
+    [
+     "Mana Crypt",
+     60,
+     1
+    ],
+    [
+     "Mental Misstep",
+     60,
+     1
+    ]
+   ],
+   "lists": 10,
+   "conv": [
+    0.3,
+    0,
+    0
+   ],
+   "prev": 0.4
+  },
+  {
    "id": "vintage-oops-all-spells",
    "name": "Oops All Spells",
    "share": 0.3,
@@ -8585,7 +8588,6 @@
     "4 Simian Spirit Guide"
    ],
    "history": [
-    null,
     0,
     0,
     0.5,
@@ -8595,6 +8597,7 @@
     1.2,
     0,
     1,
+    0,
     0,
     0
    ],
@@ -8830,7 +8833,6 @@
     "3 Unable to Scream"
    ],
    "history": [
-    null,
     0,
     0,
     1,
@@ -8840,6 +8842,7 @@
     0.6,
     0.6,
     0.5,
+    0,
     0,
     0
    ],
@@ -8998,6 +9001,148 @@
    "prev": 0.3
   },
   {
+   "id": "vintage-other-combo",
+   "name": "Other Combo",
+   "share": 0.3,
+   "tier": 2,
+   "count": 7,
+   "title": "TonyScapone · Vintage League (5-0)",
+   "url": "https://www.mtgo.com/decklist/vintage-league-2026-11-2911369#deck_TonyScapone",
+   "main": [
+    "1 Ancestral Recall",
+    "1 Black Lotus",
+    "4 Brain Freeze",
+    "4 Cabal Ritual",
+    "4 Dark Ritual",
+    "3 Duress",
+    "4 Elvish Spirit Guide",
+    "4 Gemstone Mine",
+    "1 Lotus Petal",
+    "4 Manamorphose",
+    "1 Mox Jet",
+    "4 Necrodominance",
+    "1 Necropotence",
+    "4 Pact of Negation",
+    "3 Serum Powder",
+    "4 Simian Spirit Guide",
+    "4 Summoner's Pact",
+    "3 Underground Sea",
+    "4 Valakut Awakening",
+    "1 Vexing Bauble",
+    "1 Wild Cantor"
+   ],
+   "side": [
+    "2 Boseiju, Who Endures",
+    "2 Chancellor of the Annex",
+    "1 Duress",
+    "4 Leyline of the Void",
+    "3 Mindbreak Trap",
+    "1 Nature's Claim",
+    "2 Slaughter Pact"
+   ],
+   "history": [
+    0,
+    0,
+    0,
+    0,
+    0.1,
+    0,
+    0,
+    0.6,
+    1,
+    0,
+    0,
+    0.8
+   ],
+   "field": [
+    3,
+    9,
+    0
+   ],
+   "mu": [],
+   "metaWr": null,
+   "core": [
+    [
+     "Black Lotus",
+     1
+    ]
+   ],
+   "flex": [
+    [
+     "Mox Jet",
+     86,
+     1
+    ],
+    [
+     "Vexing Bauble",
+     86,
+     1
+    ],
+    [
+     "Cabal Ritual",
+     71,
+     4
+    ],
+    [
+     "Dark Ritual",
+     71,
+     4
+    ],
+    [
+     "Elvish Spirit Guide",
+     71,
+     4
+    ],
+    [
+     "Gemstone Mine",
+     71,
+     3.8
+    ],
+    [
+     "Lotus Petal",
+     71,
+     1
+    ],
+    [
+     "Manamorphose",
+     71,
+     4
+    ],
+    [
+     "Necrodominance",
+     71,
+     4
+    ],
+    [
+     "Necropotence",
+     71,
+     1
+    ],
+    [
+     "Pact of Negation",
+     71,
+     4
+    ],
+    [
+     "Simian Spirit Guide",
+     71,
+     4
+    ],
+    [
+     "Summoner's Pact",
+     71,
+     3.4
+    ],
+    [
+     "Ancestral Recall",
+     57,
+     1
+    ]
+   ],
+   "lists": 7,
+   "prev": 0.2
+  },
+  {
    "id": "vintage-lurrus-vault-key",
    "name": "Lurrus Vault Key",
    "share": 0.2,
@@ -9065,7 +9210,6 @@
     "1 The Tabernacle at Pendrell Vale"
    ],
    "history": [
-    null,
     0,
     0.5,
     0,
@@ -9076,7 +9220,8 @@
     0.6,
     0.2,
     0.2,
-    0.9
+    0.9,
+    0
    ],
    "field": [
     12,
@@ -9103,16 +9248,16 @@
      0
     ],
     [
-     "Scam",
-     1,
-     1,
-     2
-    ],
-    [
      "Dredge",
      0,
      3,
      0
+    ],
+    [
+     "Scam",
+     1,
+     1,
+     2
     ]
    ],
    "metaWr": null,
@@ -9363,7 +9508,6 @@
     "1 Erode"
    ],
    "history": [
-    null,
     0.6,
     0,
     0,
@@ -9374,7 +9518,8 @@
     0,
     0.7,
     0,
-    1.8
+    1.8,
+    0
    ],
    "field": [
     12,
@@ -9482,217 +9627,6 @@
    "prev": 0.2
   },
   {
-   "id": "vintage-other-combo",
-   "name": "Other Combo",
-   "share": 0.2,
-   "tier": 3,
-   "count": 6,
-   "title": "TonyScapone · Vintage League (5-0)",
-   "url": "https://www.mtgo.com/decklist/vintage-league-2026-11-2911369#deck_TonyScapone",
-   "main": [
-    "1 Ancestral Recall",
-    "1 Black Lotus",
-    "4 Brain Freeze",
-    "4 Cabal Ritual",
-    "4 Dark Ritual",
-    "3 Duress",
-    "4 Elvish Spirit Guide",
-    "4 Gemstone Mine",
-    "1 Lotus Petal",
-    "4 Manamorphose",
-    "1 Mox Jet",
-    "4 Necrodominance",
-    "1 Necropotence",
-    "4 Pact of Negation",
-    "3 Serum Powder",
-    "4 Simian Spirit Guide",
-    "4 Summoner's Pact",
-    "3 Underground Sea",
-    "4 Valakut Awakening",
-    "1 Vexing Bauble",
-    "1 Wild Cantor"
-   ],
-   "side": [
-    "2 Boseiju, Who Endures",
-    "2 Chancellor of the Annex",
-    "1 Duress",
-    "4 Leyline of the Void",
-    "3 Mindbreak Trap",
-    "1 Nature's Claim",
-    "2 Slaughter Pact"
-   ],
-   "history": [
-    null,
-    0,
-    0,
-    0,
-    0,
-    0.1,
-    0,
-    0,
-    0.6,
-    1,
-    0,
-    0
-   ],
-   "field": [
-    3,
-    9,
-    0
-   ],
-   "mu": [],
-   "metaWr": null,
-   "core": [
-    [
-     "Black Lotus",
-     1
-    ]
-   ],
-   "flex": [
-    [
-     "Cabal Ritual",
-     83,
-     4
-    ],
-    [
-     "Dark Ritual",
-     83,
-     4
-    ],
-    [
-     "Elvish Spirit Guide",
-     83,
-     4
-    ],
-    [
-     "Gemstone Mine",
-     83,
-     3.8
-    ],
-    [
-     "Lotus Petal",
-     83,
-     1
-    ],
-    [
-     "Manamorphose",
-     83,
-     4
-    ],
-    [
-     "Necrodominance",
-     83,
-     4
-    ],
-    [
-     "Necropotence",
-     83,
-     1
-    ],
-    [
-     "Pact of Negation",
-     83,
-     4
-    ],
-    [
-     "Simian Spirit Guide",
-     83,
-     4
-    ],
-    [
-     "Summoner's Pact",
-     83,
-     3.4
-    ],
-    [
-     "Mox Jet",
-     83,
-     1
-    ],
-    [
-     "Vexing Bauble",
-     83,
-     1
-    ],
-    [
-     "Duress",
-     67,
-     2
-    ]
-   ],
-   "lists": 6,
-   "prev": 0.2
-  },
-  {
-   "id": "vintage-aggrovine",
-   "name": "Aggrovine",
-   "share": 0.1,
-   "tier": 3,
-   "count": 4,
-   "title": "Firetruck · Vintage League (5-0)",
-   "url": "https://www.mtgo.com/decklist/vintage-league-2026-11-1211369#deck_Firetruck",
-   "main": [
-    "4 Basking Rootwalla",
-    "4 Bazaar of Baghdad",
-    "1 Black Lotus",
-    "4 Blazing Rootwalla",
-    "2 Boseiju, Who Endures",
-    "4 Carnivorous Cultivator",
-    "1 Chalice of the Void",
-    "4 Collector Ouphe",
-    "1 Forest",
-    "3 Gaea's Cradle",
-    "3 Hexdrinker",
-    "4 Hollow One",
-    "1 Lotus Petal",
-    "1 Mental Misstep",
-    "1 Mox Emerald",
-    "2 Once Upon a Time",
-    "3 Poxwalkers",
-    "4 Serum Powder",
-    "1 Strip Mine",
-    "4 Vengevine",
-    "4 Wasteland",
-    "4 Yavimaya, Cradle of Growth"
-   ],
-   "side": [
-    "3 Dismember",
-    "4 Force of Vigor",
-    "3 Mindbreak Trap",
-    "1 Null Rod",
-    "4 Ravenous Trap"
-   ],
-   "history": [
-    null,
-    0,
-    0,
-    0,
-    0.6,
-    0.1,
-    0,
-    0.6,
-    0,
-    0,
-    0.2,
-    0
-   ],
-   "field": [
-    11,
-    8,
-    0
-   ],
-   "mu": [
-    [
-     "Jewel Shops",
-     3,
-     1,
-     0
-    ]
-   ],
-   "metaWr": null,
-   "prev": 0.1
-  },
-  {
    "id": "vintage-sultai-midrange",
    "name": "Sultai Midrange",
    "share": 0.1,
@@ -9746,12 +9680,12 @@
     "2 Veil of Summer"
    ],
    "history": [
-    null,
     0,
     0,
     0,
     0,
     0.4,
+    0,
     0,
     0,
     0,
@@ -9772,13 +9706,13 @@
      0
     ],
     [
-     "Scam",
+     "Dredge",
      0,
      3,
      0
     ],
     [
-     "Dredge",
+     "Scam",
      0,
      3,
      0
@@ -9793,6 +9727,75 @@
      "Other Aggro",
      3,
      0,
+     0
+    ]
+   ],
+   "metaWr": null,
+   "prev": 0.1
+  },
+  {
+   "id": "vintage-aggrovine",
+   "name": "Aggrovine",
+   "share": 0.1,
+   "tier": 3,
+   "count": 3,
+   "title": "Firetruck · Vintage League (5-0)",
+   "url": "https://www.mtgo.com/decklist/vintage-league-2026-11-1211369#deck_Firetruck",
+   "main": [
+    "4 Basking Rootwalla",
+    "4 Bazaar of Baghdad",
+    "1 Black Lotus",
+    "4 Blazing Rootwalla",
+    "2 Boseiju, Who Endures",
+    "4 Carnivorous Cultivator",
+    "1 Chalice of the Void",
+    "4 Collector Ouphe",
+    "1 Forest",
+    "3 Gaea's Cradle",
+    "3 Hexdrinker",
+    "4 Hollow One",
+    "1 Lotus Petal",
+    "1 Mental Misstep",
+    "1 Mox Emerald",
+    "2 Once Upon a Time",
+    "3 Poxwalkers",
+    "4 Serum Powder",
+    "1 Strip Mine",
+    "4 Vengevine",
+    "4 Wasteland",
+    "4 Yavimaya, Cradle of Growth"
+   ],
+   "side": [
+    "3 Dismember",
+    "4 Force of Vigor",
+    "3 Mindbreak Trap",
+    "1 Null Rod",
+    "4 Ravenous Trap"
+   ],
+   "history": [
+    0,
+    0,
+    0,
+    0.6,
+    0.1,
+    0,
+    0.6,
+    0,
+    0,
+    0.2,
+    0,
+    0
+   ],
+   "field": [
+    11,
+    8,
+    0
+   ],
+   "mu": [
+    [
+     "Jewel Shops",
+     3,
+     1,
      0
     ]
    ],
@@ -9846,12 +9849,12 @@
     "3 Consign to Memory"
    ],
    "history": [
-    null,
     0,
     0,
     0,
     0,
     0.1,
+    0,
     0,
     0,
     0,
