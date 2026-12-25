@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24",
- "prevDate": "2026-12-23",
+ "updated": "2026-12-25",
+ "prevDate": "2026-12-24",
  "source": "MTGODecklistCache",
  "period": "ultimi 2 mesi",
  "sourceNote": "tornei MTGO, melee.gg e CardsRealm",
- "decksAnalyzed": 6956,
+ "decksAnalyzed": 6788,
  "unknownPct": 0.8,
  "rogue": [
   {
@@ -165,7 +165,7 @@
    "results": 1,
    "best": "5-0",
    "signature": "Avatar of Burgeoning Echoes",
-   "share": 0.2,
+   "share": 0.3,
    "title": "Cabooseinator · Legacy League (5-0)",
    "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-1511321#deck_Cabooseinator",
    "main": [
@@ -469,6 +469,54 @@
    ]
   },
   {
+   "id": "legacy-rogue-jeskai-control",
+   "name": "Jeskai Control",
+   "rogue": true,
+   "results": 1,
+   "best": "3rd Place",
+   "signature": "Tune the Narrative",
+   "share": 0.3,
+   "title": "morpheus38 · Legacy Challenge 16 (3rd Place)",
+   "url": "https://www.mtgo.com/decklist/legacy-challenge-16-2026-12-1612862797#deck_morpheus38",
+   "main": [
+    "1 Arid Mesa",
+    "4 Brainstorm",
+    "4 Flooded Strand",
+    "3 Flow State",
+    "2 Force of Negation",
+    "4 Force of Will",
+    "2 Forth Eorlingas!",
+    "3 Island",
+    "1 Jace, the Mind Sculptor",
+    "1 Karakas",
+    "4 Lórien Revealed",
+    "1 Meticulous Archive",
+    "1 Mountain",
+    "2 Phlage, Titan of Fire's Fury",
+    "2 Plains",
+    "1 Plateau",
+    "1 Prismatic Ending",
+    "2 Prismatic Vista",
+    "3 Snapcaster Mage",
+    "4 Swords to Plowshares",
+    "2 Teferi, Time Raveler",
+    "2 Tundra",
+    "4 Tune the Narrative",
+    "2 Volcanic Island",
+    "4 Wrath of the Skies"
+   ],
+   "side": [
+    "4 Consign to Memory",
+    "1 From the Ashes",
+    "2 Hydroblast",
+    "2 Price of Freedom",
+    "2 Pyroblast",
+    "1 Red Elemental Blast",
+    "2 Surgical Extraction",
+    "1 The Wandering Emperor"
+   ]
+  },
+  {
    "id": "legacy-rogue-sultai-midrange",
    "name": "Sultai Midrange",
    "rogue": true,
@@ -510,62 +558,6 @@
     "1 Force of Negation",
     "4 Show and Tell"
    ]
-  },
-  {
-   "id": "legacy-rogue-grixis-midrange",
-   "name": "Grixis Midrange",
-   "rogue": true,
-   "results": 1,
-   "best": "8th Place",
-   "signature": "Lightning Bolt",
-   "share": 0.2,
-   "title": "JamesKisau · Legacy Challenge 16 (8th Place)",
-   "url": "https://www.mtgo.com/decklist/legacy-challenge-16-2026-12-1612862797#deck_JamesKisau",
-   "main": [
-    "2 Badlands",
-    "2 Baleful Strix",
-    "3 Bloodstained Mire",
-    "4 Brainstorm",
-    "1 Brazen Borrower",
-    "2 Cling to Dust",
-    "1 Fatal Push",
-    "1 Flow State",
-    "4 Force of Will",
-    "2 Island",
-    "2 Kaito, Bane of Nightmares",
-    "2 Kolaghan's Command",
-    "4 Lightning Bolt",
-    "1 Lórien Revealed",
-    "1 Mountain",
-    "1 Murktide Regent",
-    "1 Narset, Parter of Veils",
-    "1 Nimble Obstructionist",
-    "4 Orcish Bowmasters",
-    "4 Polluted Delta",
-    "4 Ponder",
-    "1 Reanimate",
-    "2 Scalding Tarn",
-    "2 Sheoldred's Edict",
-    "1 Snapcaster Mage",
-    "2 Swamp",
-    "1 Tamiyo, Inquisitive Student",
-    "2 Thoughtseize",
-    "1 Undercity Sewers",
-    "1 Underground Sea",
-    "1 Volcanic Island"
-   ],
-   "side": [
-    "2 Consign to Memory",
-    "1 Fatal Push",
-    "3 Leyline of the Void",
-    "2 Meltdown",
-    "1 Opposition Agent",
-    "1 Price of Progress",
-    "1 Pyroblast",
-    "1 Red Elemental Blast",
-    "2 Surgical Extraction",
-    "1 Thoughtseize"
-   ]
   }
  ],
  "historyWeeks": [
@@ -589,7 +581,7 @@
     13.7,
     7.6,
     [
-     8,
+     8.4,
      8.8,
      8.8,
      7,
@@ -608,7 +600,7 @@
     11.4,
     6.6,
     [
-     8,
+     7.9,
      10.9,
      7.5,
      4.9,
@@ -627,7 +619,7 @@
     9.1,
     6.1,
     [
-     4.4,
+     4,
      8.6,
      5.1,
      3.6,
@@ -646,7 +638,7 @@
     7.7,
     4.7,
     [
-     3.2,
+     2.6,
      6.5,
      3.3,
      2.9,
@@ -665,7 +657,7 @@
     6,
     3.1,
     [
-     1.2,
+     0.9,
      2.3,
      2.5,
      1.9,
@@ -684,7 +676,7 @@
     4.9,
     2.1,
     [
-     0.8,
+     0.4,
      1.6,
      1.3,
      1.5,
@@ -703,7 +695,7 @@
     5.5,
     2.8,
     [
-     1.6,
+     0.9,
      2.8,
      1.9,
      1.9,
@@ -722,7 +714,7 @@
     15.3,
     12.7,
     [
-     1.6,
+     1.8,
      4.4,
      7.6,
      10.5,
@@ -741,7 +733,7 @@
     5.4,
     2.8,
     [
-     1.2,
+     0.9,
      2.3,
      1.9,
      2.1,
@@ -760,7 +752,7 @@
     6.2,
     3.7,
     [
-     1.6,
+     0.9,
      2.8,
      2.1,
      2.3,
@@ -781,7 +773,7 @@
     40.2,
     44.5,
     [
-     40.2,
+     38.8,
      39.7,
      48.1,
      48.9,
@@ -800,7 +792,7 @@
     9.4,
     12.8,
     [
-     18.9,
+     17.2,
      14.8,
      17.8,
      16.5,
@@ -819,7 +811,7 @@
     23.9,
     27,
     [
-     27.7,
+     26.9,
      29.9,
      29.9,
      28.3,
@@ -838,7 +830,7 @@
     8.9,
     11.8,
     [
-     10.4,
+     10.6,
      9.5,
      10,
      9.5,
@@ -857,7 +849,7 @@
     8.8,
     11.6,
     [
-     17.3,
+     16.3,
      16.5,
      14.8,
      16,
@@ -876,7 +868,7 @@
     46.1,
     48.9,
     [
-     42.6,
+     41.4,
      41.8,
      50.2,
      51.3,
@@ -895,7 +887,7 @@
     3,
     5.6,
     [
-     5.2,
+     5.3,
      5.1,
      6.7,
      6.5,
@@ -914,7 +906,7 @@
     4.5,
     6.9,
     [
-     11.6,
+     10.6,
      13.5,
      16.1,
      15.4,
@@ -933,7 +925,7 @@
     2.1,
     4.5,
     [
-     2,
+     1.8,
      2.1,
      1.9,
      3.1,
@@ -952,7 +944,7 @@
     3.4,
     5.7,
     [
-     10.4,
+     10.6,
      7.4,
      6.1,
      4.9,
@@ -1077,7 +1069,7 @@
    "name": "Dimir Hogaak",
    "share": 9.1,
    "tier": 1,
-   "count": 630,
+   "count": 619,
    "title": "yunyu1234 · Legacy League (5-0)",
    "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-2011321#deck_yunyu1234",
    "main": [
@@ -1129,21 +1121,21 @@
     9.4
    ],
    "field": [
-    1194,
-    896,
-    82
+    1187,
+    885,
+    80
    ],
    "mu": [
     [
      "Lands",
-     46,
+     45,
      52,
      0
     ],
     [
      "Doomsday",
      70,
-     37,
+     35,
      10
     ],
     [
@@ -1153,27 +1145,27 @@
      6
     ],
     [
-     "Beanstalk Control",
-     41,
-     31,
-     7
-    ],
-    [
      "Eldrazi",
      47,
-     54,
+     53,
      0
     ],
     [
      "Sneak and Show",
      49,
      20,
-     2
+     0
+    ],
+    [
+     "Beanstalk Control",
+     41,
+     29,
+     7
     ],
     [
      "Azorius Midrange",
-     69,
-     30,
+     68,
+     29,
      10
     ],
     [
@@ -1185,7 +1177,7 @@
     [
      "Sewer - Cam Combo",
      45,
-     52,
+     51,
      0
     ],
     [
@@ -1202,14 +1194,14 @@
     ],
     [
      "Izzet Delver",
-     59,
+     58,
      10,
      0
     ],
     [
      "Boros Energy",
      22,
-     45,
+     44,
      8
     ],
     [
@@ -1226,7 +1218,7 @@
     ],
     [
      "Dimir Tempo",
-     37,
+     35,
      15,
      0
     ],
@@ -1257,7 +1249,7 @@
     [
      "Omni - Tell",
      24,
-     16,
+     15,
      0
     ],
     [
@@ -1311,7 +1303,7 @@
     [
      "Selesnya Depths",
      4,
-     8,
+     7,
      2
     ],
     [
@@ -1351,9 +1343,9 @@
      0
     ],
     [
-     "Jeskai Energy",
-     5,
-     5,
+     "Sultai Reanimator",
+     2,
+     4,
      0
     ],
     [
@@ -1375,20 +1367,14 @@
      0
     ],
     [
+     "Jeskai Energy",
+     5,
+     5,
+     0
+    ],
+    [
      "Naya Stompy",
      2,
-     2,
-     0
-    ],
-    [
-     "Sultai Reanimator",
-     2,
-     4,
-     0
-    ],
-    [
-     "Jeskai Control",
-     6,
      2,
      0
     ],
@@ -1403,6 +1389,12 @@
      5,
      3,
      0
+    ],
+    [
+     "Azorius Stoneblade",
+     1,
+     2,
+     2
     ],
     [
      "Dimir Ninjas",
@@ -1429,7 +1421,7 @@
      0
     ]
    ],
-   "metaWr": 55.1,
+   "metaWr": 55.2,
    "core": [
     [
      "Dark Matter Manipulator",
@@ -1504,38 +1496,38 @@
     [
      "Ponder",
      90,
-     3
+     2.9
     ],
     [
      "Brazen Borrower",
-     75,
+     76,
      1.1
     ],
     [
      "Thoughtseize",
-     69,
+     70,
      2.1
     ],
     [
      "Polluted Delta",
-     28,
+     27,
      1.4
     ]
    ],
-   "lists": 630,
+   "lists": 619,
    "conv": [
-    9.3,
-    10.2,
-    77
+    9.5,
+    10.1,
+    73
    ],
-   "prev": 9
+   "prev": 9.1
   },
   {
    "id": "legacy-lands",
    "name": "Lands",
    "share": 5.1,
    "tier": 1,
-   "count": 353,
+   "count": 348,
    "title": "AnneLivleysD3ath · Munich Legacy Series #5 Season 26/27  (8th Place)",
    "url": "https://melee.gg/Decklist/View/2c36f730-8abf-42ed-b644-b522011a2476",
    "main": [
@@ -1578,7 +1570,7 @@
     "4 Swords to Plowshares"
    ],
    "history": [
-    6,
+    6.6,
     4.9,
     4.8,
     4.5,
@@ -1592,21 +1584,21 @@
     3
    ],
    "field": [
-    668,
-    610,
+    664,
+    604,
     86
    ],
    "mu": [
     [
      "Dimir Hogaak",
      52,
-     46,
+     45,
      0
     ],
     [
      "Doomsday",
      32,
-     23,
+     22,
      0
     ],
     [
@@ -1614,12 +1606,6 @@
      34,
      38,
      4
-    ],
-    [
-     "Beanstalk Control",
-     27,
-     25,
-     2
     ],
     [
      "Sneak and Show",
@@ -1632,6 +1618,12 @@
      33,
      24,
      0
+    ],
+    [
+     "Beanstalk Control",
+     26,
+     25,
+     2
     ],
     [
      "Jeskai Midrange",
@@ -1660,19 +1652,19 @@
     [
      "Tron",
      26,
-     26,
+     25,
      10
     ],
     [
      "Izzet Delver",
-     32,
+     31,
      8,
      0
     ],
     [
      "Boros Energy",
      20,
-     29,
+     28,
      4
     ],
     [
@@ -1695,7 +1687,7 @@
     ],
     [
      "Blue Artifacts",
-     10,
+     9,
      13,
      4
     ],
@@ -1738,7 +1730,7 @@
     [
      "Izzet Midrange",
      10,
-     5,
+     4,
      0
     ],
     [
@@ -1808,12 +1800,6 @@
      0
     ],
     [
-     "Jeskai Energy",
-     6,
-     4,
-     0
-    ],
-    [
      "Golgari Cradle Control",
      3,
      3,
@@ -1826,15 +1812,27 @@
      0
     ],
     [
-     "Loam Pox",
+     "Jeskai Energy",
+     6,
      4,
-     0,
+     0
+    ],
+    [
+     "Sultai Reanimator",
+     3,
+     3,
      0
     ],
     [
      "Creative combo",
      4,
      4,
+     0
+    ],
+    [
+     "Loam Pox",
+     3,
+     0,
      0
     ],
     [
@@ -1850,14 +1848,14 @@
      1
     ],
     [
-     "Sultai Reanimator",
-     3,
-     3,
+     "Mono Black Midrange",
+     2,
+     2,
      0
     ],
     [
-     "Mono Black Midrange",
-     2,
+     "Azorius Stoneblade",
+     5,
      2,
      0
     ],
@@ -1874,19 +1872,13 @@
      2
     ],
     [
-     "Jeskai Control",
-     1,
-     4,
-     2
-    ],
-    [
      "Necro Storm",
      2,
      1,
      0
     ]
    ],
-   "metaWr": 51.4,
+   "metaWr": 51.5,
    "core": [
     [
      "Mox Diamond",
@@ -1961,10 +1953,6 @@
      1
     ],
     [
-     "Blast Zone",
-     1
-    ],
-    [
      "Bojuka Bog",
      1
     ],
@@ -1979,13 +1967,18 @@
    ],
    "flex": [
     [
+     "Blast Zone",
+     90,
+     1
+    ],
+    [
      "Sphere of Resistance",
      62,
      4
     ],
     [
      "Icetill Explorer",
-     56,
+     57,
      1.2
     ],
     [
@@ -2005,14 +1998,14 @@
     ],
     [
      "Carnivorous Cultivator // Enroot",
-     25,
+     26,
      2.9
     ]
    ],
-   "lists": 353,
+   "lists": 348,
    "conv": [
-    4.2,
-    5,
+    4.3,
+    5.2,
     38
    ],
    "prev": 5.1
@@ -2020,9 +2013,9 @@
   {
    "id": "legacy-doomsday",
    "name": "Doomsday",
-   "share": 4.5,
+   "share": 4.4,
    "tier": 1,
-   "count": 316,
+   "count": 302,
    "title": "Chill_e · Legacy League (5-0)",
    "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-2011321#deck_Chill_e",
    "main": [
@@ -2064,7 +2057,7 @@
     "1 Voice of Victory"
    ],
    "history": [
-    6.8,
+    6.6,
     4.6,
     4.5,
     5.7,
@@ -2078,32 +2071,32 @@
     3.9
    ],
    "field": [
-    598,
-    541,
+    583,
+    536,
     31
    ],
    "mu": [
     [
      "Dimir Hogaak",
-     37,
+     35,
      70,
      10
     ],
     [
      "Lands",
-     23,
+     22,
      32,
      0
     ],
     [
      "Aluren",
-     47,
-     28,
+     46,
+     26,
      2
     ],
     [
      "Sneak and Show",
-     30,
+     27,
      26,
      0
     ],
@@ -2115,8 +2108,8 @@
     ],
     [
      "Beanstalk Control",
-     27,
-     17,
+     24,
+     16,
      0
     ],
     [
@@ -2128,13 +2121,13 @@
     [
      "Jeskai Midrange",
      20,
-     17,
+     16,
      0
     ],
     [
      "Sewer - Cam Combo",
      25,
-     25,
+     24,
      2
     ],
     [
@@ -2145,13 +2138,13 @@
     ],
     [
      "Tron",
-     32,
+     31,
      24,
      0
     ],
     [
      "Izzet Delver",
-     20,
+     19,
      23,
      0
     ],
@@ -2181,13 +2174,13 @@
     ],
     [
      "Blue Artifacts",
-     10,
+     9,
      13,
      0
     ],
     [
      "Grixis Reanimator",
-     6,
+     5,
      8,
      0
     ],
@@ -2300,15 +2293,15 @@
      0
     ],
     [
-     "Jeskai Energy",
-     6,
-     0,
-     0
-    ],
-    [
      "Naya Stompy",
      3,
      1,
+     0
+    ],
+    [
+     "Jeskai Energy",
+     6,
+     0,
      0
     ],
     [
@@ -2348,30 +2341,24 @@
      2
     ],
     [
-     "Jeskai Control",
-     5,
-     0,
-     0
-    ],
-    [
      "Mono Black Midrange",
      3,
      3,
      0
     ]
    ],
-   "metaWr": 51,
+   "metaWr": 50.5,
    "core": [
     [
      "Brainstorm",
      4
     ],
     [
-     "Force of Will",
+     "Dark Ritual",
      4
     ],
     [
-     "Dark Ritual",
+     "Force of Will",
      4
     ],
     [
@@ -2434,28 +2421,28 @@
    "flex": [
     [
      "Island",
-     86,
+     87,
      1
     ],
     [
      "Flooded Strand",
-     85,
+     84,
      1.6
     ],
     [
      "Swamp",
-     81,
+     82,
      1
+    ],
+    [
+     "Personal Tutor",
+     80,
+     2.6
     ],
     [
      "Misty Rainforest",
      79,
      1.5
-    ],
-    [
-     "Personal Tutor",
-     79,
-     2.6
     ],
     [
      "Scalding Tarn",
@@ -2474,34 +2461,34 @@
     ],
     [
      "Duress",
-     49,
+     50,
      1.1
     ],
     [
      "Verdant Catacombs",
      40,
-     1
+     1.1
     ],
     [
      "Jace, Wielder of Mysteries",
-     31,
+     29,
      1
     ]
    ],
-   "lists": 316,
+   "lists": 302,
    "conv": [
+    3.8,
     3.9,
-    4.2,
-    32
+    28
    ],
-   "prev": 4.6
+   "prev": 4.5
   },
   {
    "id": "legacy-aluren",
    "name": "Aluren",
    "share": 4.3,
    "tier": 1,
-   "count": 299,
+   "count": 291,
    "title": "festerpl · Legacy League (5-0)",
    "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-2011321#deck_festerpl",
    "main": [
@@ -2541,7 +2528,7 @@
     "1 Veil of Summer"
    ],
    "history": [
-    2.8,
+    2.6,
     3.2,
     3.5,
     4.5,
@@ -2555,9 +2542,9 @@
     3.2
    ],
    "field": [
-    789,
-    685,
-    47
+    777,
+    677,
+    45
    ],
    "mu": [
     [
@@ -2574,21 +2561,15 @@
     ],
     [
      "Doomsday",
-     28,
-     47,
+     26,
+     46,
      2
     ],
     [
      "Sneak and Show",
      38,
-     16,
+     15,
      6
-    ],
-    [
-     "Beanstalk Control",
-     34,
-     17,
-     8
     ],
     [
      "Eldrazi",
@@ -2597,10 +2578,10 @@
      2
     ],
     [
-     "Azorius Midrange",
-     23,
-     26,
-     0
+     "Beanstalk Control",
+     33,
+     15,
+     8
     ],
     [
      "Jeskai Midrange",
@@ -2609,14 +2590,20 @@
      4
     ],
     [
+     "Azorius Midrange",
+     23,
+     25,
+     0
+    ],
+    [
      "Sewer - Cam Combo",
      36,
-     42,
+     41,
      0
     ],
     [
      "Death & Taxes",
-     24,
+     22,
      28,
      4
     ],
@@ -2634,7 +2621,7 @@
     ],
     [
      "Boros Energy",
-     30,
+     28,
      22,
      0
     ],
@@ -2683,8 +2670,8 @@
     [
      "Omni - Tell",
      15,
-     17,
-     2
+     16,
+     0
     ],
     [
      "Mono Red Stompy",
@@ -2777,22 +2764,16 @@
      0
     ],
     [
-     "Jeskai Energy",
-     7,
-     3,
-     0
-    ],
-    [
      "Creative combo",
      4,
      1,
      0
     ],
     [
-     "Loam Pox",
-     2,
-     3,
-     0
+     "Sultai Reanimator",
+     5,
+     4,
+     1
     ],
     [
      "Post",
@@ -2801,10 +2782,16 @@
      0
     ],
     [
-     "Sultai Reanimator",
-     5,
-     4,
-     1
+     "Jeskai Energy",
+     7,
+     3,
+     0
+    ],
+    [
+     "Loam Pox",
+     1,
+     2,
+     0
     ],
     [
      "Mono Black Midrange",
@@ -2816,12 +2803,6 @@
      "Goblins",
      2,
      4,
-     0
-    ],
-    [
-     "Jeskai Control",
-     0,
-     3,
      0
     ],
     [
@@ -2866,11 +2847,11 @@
      4
     ],
     [
-     "Atraxa, Grand Unifier",
+     "Misty Rainforest",
      4
     ],
     [
-     "Misty Rainforest",
+     "Atraxa, Grand Unifier",
      4
     ],
     [
@@ -2933,11 +2914,11 @@
      1
     ]
    ],
-   "lists": 299,
+   "lists": 291,
    "conv": [
-    4,
-    3,
-    23
+    3.9,
+    2.8,
+    20
    ],
    "prev": 4.3
   },
@@ -2946,7 +2927,7 @@
    "name": "Sneak and Show",
    "share": 4,
    "tier": 1,
-   "count": 279,
+   "count": 272,
    "title": "JPA93 · Legacy Challenge 32 (2nd Place)",
    "url": "https://www.mtgo.com/decklist/legacy-challenge-32-2026-12-2012862659#deck_JPA93",
    "main": [
@@ -2987,7 +2968,7 @@
     "1 Pyroclasm"
    ],
    "history": [
-    2.8,
+    3.1,
     3,
     4,
     3.6,
@@ -3001,16 +2982,16 @@
     3
    ],
    "field": [
-    466,
-    520,
-    25
+    456,
+    514,
+    23
    ],
    "mu": [
     [
      "Dimir Hogaak",
      20,
      49,
-     2
+     0
     ],
     [
      "Lands",
@@ -3021,26 +3002,26 @@
     [
      "Doomsday",
      26,
-     30,
+     27,
      0
     ],
     [
      "Aluren",
-     16,
+     15,
      38,
      6
-    ],
-    [
-     "Beanstalk Control",
-     23,
-     19,
-     0
     ],
     [
      "Eldrazi",
      22,
      25,
      2
+    ],
+    [
+     "Beanstalk Control",
+     23,
+     19,
+     0
     ],
     [
      "Jeskai Midrange",
@@ -3057,18 +3038,18 @@
     [
      "Sewer - Cam Combo",
      16,
-     26,
+     24,
      0
     ],
     [
      "Death & Taxes",
-     17,
+     16,
      20,
      2
     ],
     [
      "Tron",
-     21,
+     20,
      20,
      2
     ],
@@ -3080,7 +3061,7 @@
     ],
     [
      "Boros Energy",
-     16,
+     15,
      11,
      0
     ],
@@ -3099,7 +3080,7 @@
     [
      "Dimir Tempo",
      10,
-     15,
+     14,
      0
     ],
     [
@@ -3128,7 +3109,7 @@
     ],
     [
      "Omni - Tell",
-     5,
+     4,
      9,
      2
     ],
@@ -3140,13 +3121,13 @@
     ],
     [
      "Dredge",
-     10,
+     9,
      8,
      0
     ],
     [
      "Izzet Midrange",
-     4,
+     3,
      7,
      0
     ],
@@ -3217,21 +3198,27 @@
      0
     ],
     [
-     "Jeskai Energy",
-     3,
-     0,
-     0
-    ],
-    [
      "Golgari Cradle Control",
      5,
      3,
      0
     ],
     [
+     "Jeskai Energy",
+     3,
+     0,
+     0
+    ],
+    [
      "Post",
      5,
      2,
+     0
+    ],
+    [
+     "Sultai Reanimator",
+     2,
+     1,
      0
     ],
     [
@@ -3248,12 +3235,6 @@
     ],
     [
      "Burn",
-     2,
-     1,
-     0
-    ],
-    [
-     "Sultai Reanimator",
      2,
      1,
      0
@@ -3283,7 +3264,7 @@
      0
     ]
    ],
-   "metaWr": 46,
+   "metaWr": 45.8,
    "core": [
     [
      "Brainstorm",
@@ -3353,14 +3334,14 @@
      1
     ],
     [
-     "Polluted Delta",
-     85,
-     1.2
-    ],
-    [
      "Omniscience",
      84,
      1.6
+    ],
+    [
+     "Polluted Delta",
+     84,
+     1.2
     ],
     [
      "Misty Rainforest",
@@ -3369,7 +3350,7 @@
     ],
     [
      "Flusterstorm",
-     80,
+     79,
      1.8
     ],
     [
@@ -3384,17 +3365,17 @@
     ],
     [
      "Prismari Charm",
-     46,
+     47,
      1.1
     ],
     [
      "Simian Spirit Guide",
-     41,
+     40,
      1.4
     ],
     [
      "Archon of Cruelty",
-     32,
+     33,
      1.3
     ],
     [
@@ -3406,18 +3387,13 @@
      "Raph & Mikey, Troublemakers",
      27,
      1
-    ],
-    [
-     "Chrome Mox",
-     25,
-     1
     ]
    ],
-   "lists": 279,
+   "lists": 272,
    "conv": [
-    4.6,
-    5.2,
-    39
+    4.7,
+    5,
+    36
    ],
    "prev": 4
   },
@@ -3426,7 +3402,7 @@
    "name": "Eldrazi",
    "share": 4,
    "tier": 1,
-   "count": 278,
+   "count": 272,
    "title": "GiestOfIWin · Legacy League (5-0)",
    "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-2011321#deck_GiestOfIWin",
    "main": [
@@ -3456,7 +3432,7 @@
     "1 Warping Wail"
    ],
    "history": [
-    3.6,
+    4,
     4.2,
     4.3,
     3.6,
@@ -3470,14 +3446,14 @@
     4.7
    ],
    "field": [
-    501,
-    479,
+    500,
+    475,
     18
    ],
    "mu": [
     [
      "Dimir Hogaak",
-     54,
+     53,
      47,
      0
     ],
@@ -3500,16 +3476,16 @@
      2
     ],
     [
-     "Beanstalk Control",
-     19,
-     12,
-     1
-    ],
-    [
      "Sneak and Show",
      25,
      22,
      2
+    ],
+    [
+     "Beanstalk Control",
+     19,
+     12,
+     1
     ],
     [
      "Jeskai Midrange",
@@ -3538,7 +3514,7 @@
     [
      "Tron",
      25,
-     19,
+     17,
      4
     ],
     [
@@ -3568,7 +3544,7 @@
     [
      "Dimir Tempo",
      12,
-     11,
+     10,
      0
     ],
     [
@@ -3686,12 +3662,6 @@
      0
     ],
     [
-     "Jeskai Energy",
-     4,
-     2,
-     0
-    ],
-    [
      "Golgari Cradle Control",
      2,
      3,
@@ -3701,6 +3671,12 @@
      "Creative combo",
      1,
      3,
+     0
+    ],
+    [
+     "Jeskai Energy",
+     4,
+     2,
      0
     ],
     [
@@ -3725,6 +3701,12 @@
      "Rea Show",
      3,
      3,
+     0
+    ],
+    [
+     "Azorius Stoneblade",
+     2,
+     1,
      0
     ],
     [
@@ -3792,12 +3774,12 @@
      3.7
     ],
     [
-     "Wasteland",
+     "Abundant Countryside",
      81,
      3.9
     ],
     [
-     "Abundant Countryside",
+     "Wasteland",
      81,
      3.9
     ],
@@ -3812,20 +3794,20 @@
      1.2
     ]
    ],
-   "lists": 278,
+   "lists": 272,
    "conv": [
     4.5,
     3.2,
-    24
+    23
    ],
    "prev": 4
   },
   {
    "id": "legacy-beanstalk-control",
    "name": "Beanstalk Control",
-   "share": 4,
+   "share": 3.9,
    "tier": 1,
-   "count": 276,
+   "count": 265,
    "title": "GrimFlayerBR · Legacy League (5-0)",
    "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-2011321#deck_GrimFlayerBR",
    "main": [
@@ -3879,7 +3861,7 @@
     "1 Yorion, Sky Nomad"
    ],
    "history": [
-    1.2,
+    1.3,
     2.8,
     3.8,
     4.5,
@@ -3893,33 +3875,33 @@
     3.9
    ],
    "field": [
-    470,
-    490,
-    98
+    456,
+    476,
+    96
    ],
    "mu": [
     [
      "Dimir Hogaak",
-     31,
+     29,
      41,
      7
     ],
     [
      "Lands",
      25,
-     27,
+     26,
      2
     ],
     [
      "Doomsday",
-     17,
-     27,
+     16,
+     24,
      0
     ],
     [
      "Aluren",
-     17,
-     34,
+     15,
+     33,
      8
     ],
     [
@@ -3949,26 +3931,26 @@
     [
      "Sewer - Cam Combo",
      22,
-     18,
+     17,
      4
     ],
     [
      "Death & Taxes",
-     26,
+     24,
      14,
      21
     ],
     [
      "Tron",
-     13,
-     25,
+     12,
+     24,
      4
     ],
     [
      "Izzet Delver",
      19,
      20,
-     6
+     4
     ],
     [
      "Boros Energy",
@@ -3996,7 +3978,7 @@
     ],
     [
      "Blue Artifacts",
-     11,
+     10,
      13,
      4
     ],
@@ -4021,7 +4003,7 @@
     [
      "Omni - Tell",
      4,
-     6,
+     5,
      0
     ],
     [
@@ -4069,7 +4051,7 @@
     [
      "Sultai Hogaak",
      1,
-     5,
+     4,
      0
     ],
     [
@@ -4103,12 +4085,6 @@
      0
     ],
     [
-     "Jeskai Energy",
-     1,
-     4,
-     2
-    ],
-    [
      "Golgari Cradle Control",
      2,
      3,
@@ -4127,8 +4103,14 @@
      0
     ],
     [
+     "Jeskai Energy",
+     1,
+     4,
+     2
+    ],
+    [
      "Loam Pox",
-     2,
+     1,
      3,
      0
     ],
@@ -4151,10 +4133,10 @@
      2
     ],
     [
-     "Jeskai Control",
-     1,
-     3,
-     2
+     "Azorius Stoneblade",
+     2,
+     2,
+     0
     ],
     [
      "Necro Storm",
@@ -4169,7 +4151,7 @@
      0
     ]
    ],
-   "metaWr": 48,
+   "metaWr": 47.9,
    "core": [
     [
      "Brainstorm",
@@ -4241,7 +4223,7 @@
     ],
     [
      "Xander's Lounge",
-     84,
+     85,
      1
     ],
     [
@@ -4266,12 +4248,12 @@
     ],
     [
      "Volcanic Island",
-     64,
-     1.1
+     63,
+     1
     ],
     [
      "Polluted Delta",
-     54,
+     53,
      1.4
     ],
     [
@@ -4291,474 +4273,24 @@
     ],
     [
      "Prismatic Ending",
-     28,
+     29,
      1.7
     ]
    ],
-   "lists": 276,
+   "lists": 265,
    "conv": [
-    4.4,
-    4.4,
-    33
+    4.3,
+    4.1,
+    30
    ],
    "prev": 4
-  },
-  {
-   "id": "legacy-azorius-midrange",
-   "name": "Azorius Midrange",
-   "share": 3.4,
-   "tier": 1,
-   "count": 235,
-   "title": "kentaro_hokori · Legacy Challenge 32 (5th Place)",
-   "url": "https://www.mtgo.com/decklist/legacy-challenge-32-2026-12-1912862646#deck_kentaro_hokori",
-   "main": [
-    "1 Arid Mesa",
-    "4 Brainstorm",
-    "1 Consign to Memory",
-    "4 Daze",
-    "4 Flooded Strand",
-    "4 Force of Will",
-    "2 Island",
-    "1 Karakas",
-    "1 Meticulous Archive",
-    "1 Misty Rainforest",
-    "2 Murktide Regent",
-    "4 Phelia, Exuberant Shepherd",
-    "1 Plains",
-    "1 Polluted Delta",
-    "4 Ponder",
-    "1 Prismatic Ending",
-    "4 Quantum Riddler",
-    "1 Scalding Tarn",
-    "4 Stifle",
-    "4 Swords to Plowshares",
-    "4 Tamiyo, Inquisitive Student",
-    "3 Tundra",
-    "4 Wasteland"
-   ],
-   "side": [
-    "1 Celestial Purge",
-    "1 Consign to Memory",
-    "2 Containment Priest",
-    "1 Erode",
-    "3 Force of Negation",
-    "2 Lavinia, Azorius Renegade",
-    "1 Prismatic Ending",
-    "2 Surgical Extraction",
-    "2 Wrath of the Skies"
-   ],
-   "history": [
-    2.4,
-    3,
-    4.5,
-    2.8,
-    2,
-    0.8,
-    3.1,
-    2.8,
-    4,
-    5,
-    4.5,
-    3.9
-   ],
-   "field": [
-    395,
-    428,
-    84
-   ],
-   "mu": [
-    [
-     "Dimir Hogaak",
-     30,
-     69,
-     10
-    ],
-    [
-     "Lands",
-     17,
-     17,
-     2
-    ],
-    [
-     "Doomsday",
-     20,
-     9,
-     0
-    ],
-    [
-     "Aluren",
-     26,
-     23,
-     0
-    ],
-    [
-     "Eldrazi",
-     19,
-     18,
-     2
-    ],
-    [
-     "Sneak and Show",
-     23,
-     11,
-     0
-    ],
-    [
-     "Beanstalk Control",
-     5,
-     19,
-     8
-    ],
-    [
-     "Jeskai Midrange",
-     16,
-     20,
-     8
-    ],
-    [
-     "Sewer - Cam Combo",
-     21,
-     21,
-     6
-    ],
-    [
-     "Death & Taxes",
-     13,
-     8,
-     12
-    ],
-    [
-     "Tron",
-     10,
-     17,
-     2
-    ],
-    [
-     "Izzet Delver",
-     18,
-     14,
-     4
-    ],
-    [
-     "Boros Energy",
-     14,
-     17,
-     4
-    ],
-    [
-     "Elves",
-     10,
-     9,
-     2
-    ],
-    [
-     "Mystic Forge Combo",
-     11,
-     9,
-     0
-    ],
-    [
-     "Dimir Tempo",
-     8,
-     10,
-     2
-    ],
-    [
-     "Blue Artifacts",
-     10,
-     11,
-     2
-    ],
-    [
-     "Grixis Reanimator",
-     2,
-     2,
-     0
-    ],
-    [
-     "TES",
-     9,
-     6,
-     0
-    ],
-    [
-     "Mardu Energy",
-     5,
-     2,
-     2
-    ],
-    [
-     "Omni - Tell",
-     8,
-     5,
-     0
-    ],
-    [
-     "Mono Red Stompy",
-     4,
-     10,
-     0
-    ],
-    [
-     "Dredge",
-     2,
-     3,
-     0
-    ],
-    [
-     "Izzet Midrange",
-     2,
-     3,
-     0
-    ],
-    [
-     "Dimir Midrange",
-     1,
-     3,
-     0
-    ],
-    [
-     "Abzan Cradle Control",
-     5,
-     5,
-     0
-    ],
-    [
-     "Oops ! All Spells",
-     3,
-     1,
-     0
-    ],
-    [
-     "Selesnya Depths",
-     1,
-     3,
-     2
-    ],
-    [
-     "Sultai Hogaak",
-     1,
-     3,
-     0
-    ],
-    [
-     "Cephalid breakfast",
-     5,
-     1,
-     0
-    ],
-    [
-     "Painter",
-     1,
-     5,
-     0
-    ],
-    [
-     "Esper Midrange",
-     2,
-     4,
-     2
-    ],
-    [
-     "Naya Energy",
-     2,
-     3,
-     0
-    ],
-    [
-     "Stiflenought",
-     2,
-     2,
-     4
-    ],
-    [
-     "Ad Nauseam Tendrils",
-     1,
-     3,
-     0
-    ],
-    [
-     "Golgari Cradle Control",
-     2,
-     2,
-     2
-    ],
-    [
-     "Post",
-     0,
-     3,
-     0
-    ],
-    [
-     "Mono Black Midrange",
-     7,
-     4,
-     0
-    ],
-    [
-     "Goblins",
-     2,
-     1,
-     0
-    ],
-    [
-     "Jeskai Control",
-     1,
-     4,
-     0
-    ],
-    [
-     "Sultai Reanimator",
-     2,
-     1,
-     0
-    ]
-   ],
-   "metaWr": 48.7,
-   "core": [
-    [
-     "Brainstorm",
-     4
-    ],
-    [
-     "Force of Will",
-     4
-    ],
-    [
-     "Swords to Plowshares",
-     4
-    ],
-    [
-     "Flooded Strand",
-     4
-    ],
-    [
-     "Ponder",
-     4
-    ],
-    [
-     "Wasteland",
-     4
-    ],
-    [
-     "Tamiyo, Inquisitive Student",
-     4
-    ],
-    [
-     "Quantum Riddler",
-     4
-    ],
-    [
-     "Phelia, Exuberant Shepherd",
-     4
-    ],
-    [
-     "Island",
-     3
-    ],
-    [
-     "Tundra",
-     2
-    ],
-    [
-     "Plains",
-     1
-    ],
-    [
-     "Karakas",
-     1
-    ],
-    [
-     "Meticulous Archive",
-     1
-    ]
-   ],
-   "flex": [
-    [
-     "Stifle",
-     84,
-     3.7
-    ],
-    [
-     "Murktide Regent",
-     77,
-     1.6
-    ],
-    [
-     "Polluted Delta",
-     75,
-     1.8
-    ],
-    [
-     "Daze",
-     69,
-     3
-    ],
-    [
-     "Consign to Memory",
-     69,
-     1.4
-    ],
-    [
-     "Prismatic Ending",
-     65,
-     1.3
-    ],
-    [
-     "Force of Negation",
-     58,
-     1.6
-    ],
-    [
-     "Scalding Tarn",
-     52,
-     1.2
-    ],
-    [
-     "Mystic Sanctuary",
-     41,
-     1.1
-    ],
-    [
-     "Misty Rainforest",
-     40,
-     1.5
-    ],
-    [
-     "Snapcaster Mage",
-     37,
-     1.1
-    ],
-    [
-     "Erode",
-     37,
-     1.5
-    ],
-    [
-     "Wrath of the Skies",
-     32,
-     1.5
-    ],
-    [
-     "Arid Mesa",
-     26,
-     1.5
-    ]
-   ],
-   "lists": 235,
-   "conv": [
-    3.2,
-    2.9,
-    22
-   ],
-   "prev": 3.4
   },
   {
    "id": "legacy-jeskai-midrange",
    "name": "Jeskai Midrange",
    "share": 3.4,
    "tier": 1,
-   "count": 234,
+   "count": 230,
    "title": "_KeKe_ · Legacy League (5-0)",
    "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-2011321#deck__KeKe_",
    "main": [
@@ -4802,7 +4334,7 @@
     "1 Torpor Orb"
    ],
    "history": [
-    3.6,
+    3.1,
     1.6,
     3.3,
     2.9,
@@ -4816,8 +4348,8 @@
     1.3
    ],
    "field": [
-    416,
     415,
+    414,
     76
    ],
    "mu": [
@@ -4835,7 +4367,7 @@
     ],
     [
      "Doomsday",
-     17,
+     16,
      20,
      0
     ],
@@ -4996,12 +4528,6 @@
      2
     ],
     [
-     "Selesnya Depths",
-     2,
-     1,
-     0
-    ],
-    [
      "Painter",
      4,
      0,
@@ -5032,12 +4558,6 @@
      0
     ],
     [
-     "Jeskai Energy",
-     4,
-     3,
-     2
-    ],
-    [
      "Golgari Cradle Control",
      1,
      2,
@@ -5050,16 +4570,16 @@
      0
     ],
     [
+     "Jeskai Energy",
+     4,
+     3,
+     2
+    ],
+    [
      "Creative combo",
      1,
      0,
      2
-    ],
-    [
-     "Jeskai Control",
-     1,
-     5,
-     0
     ],
     [
      "Goblins",
@@ -5142,7 +4662,7 @@
     ],
     [
      "Scalding Tarn",
-     77,
+     78,
      1.9
     ],
     [
@@ -5152,12 +4672,12 @@
     ],
     [
      "Mountain",
-     53,
+     54,
      1
     ],
     [
      "Quantum Riddler",
-     53,
+     52,
      3.7
     ],
     [
@@ -5177,12 +4697,12 @@
     ],
     [
      "Phelia, Exuberant Shepherd",
-     50,
+     49,
      3.8
     ],
     [
      "Meticulous Archive",
-     48,
+     47,
      1
     ],
     [
@@ -5201,11 +4721,931 @@
      1.8
     ]
    ],
-   "lists": 234,
+   "lists": 230,
    "conv": [
-    3.3,
+    3.4,
     3,
-    23
+    22
+   ],
+   "prev": 3.4
+  },
+  {
+   "id": "legacy-azorius-midrange",
+   "name": "Azorius Midrange",
+   "share": 3.4,
+   "tier": 1,
+   "count": 230,
+   "title": "kentaro_hokori · Legacy Challenge 32 (5th Place)",
+   "url": "https://www.mtgo.com/decklist/legacy-challenge-32-2026-12-1912862646#deck_kentaro_hokori",
+   "main": [
+    "1 Arid Mesa",
+    "4 Brainstorm",
+    "1 Consign to Memory",
+    "4 Daze",
+    "4 Flooded Strand",
+    "4 Force of Will",
+    "2 Island",
+    "1 Karakas",
+    "1 Meticulous Archive",
+    "1 Misty Rainforest",
+    "2 Murktide Regent",
+    "4 Phelia, Exuberant Shepherd",
+    "1 Plains",
+    "1 Polluted Delta",
+    "4 Ponder",
+    "1 Prismatic Ending",
+    "4 Quantum Riddler",
+    "1 Scalding Tarn",
+    "4 Stifle",
+    "4 Swords to Plowshares",
+    "4 Tamiyo, Inquisitive Student",
+    "3 Tundra",
+    "4 Wasteland"
+   ],
+   "side": [
+    "1 Celestial Purge",
+    "1 Consign to Memory",
+    "2 Containment Priest",
+    "1 Erode",
+    "3 Force of Negation",
+    "2 Lavinia, Azorius Renegade",
+    "1 Prismatic Ending",
+    "2 Surgical Extraction",
+    "2 Wrath of the Skies"
+   ],
+   "history": [
+    2.6,
+    3,
+    4.5,
+    2.8,
+    2,
+    0.8,
+    3.1,
+    2.8,
+    4,
+    5,
+    4.5,
+    3.9
+   ],
+   "field": [
+    392,
+    427,
+    82
+   ],
+   "mu": [
+    [
+     "Dimir Hogaak",
+     29,
+     68,
+     10
+    ],
+    [
+     "Lands",
+     17,
+     17,
+     2
+    ],
+    [
+     "Doomsday",
+     20,
+     9,
+     0
+    ],
+    [
+     "Aluren",
+     25,
+     23,
+     0
+    ],
+    [
+     "Eldrazi",
+     19,
+     18,
+     2
+    ],
+    [
+     "Sneak and Show",
+     23,
+     11,
+     0
+    ],
+    [
+     "Beanstalk Control",
+     5,
+     19,
+     8
+    ],
+    [
+     "Jeskai Midrange",
+     16,
+     20,
+     8
+    ],
+    [
+     "Death & Taxes",
+     13,
+     8,
+     12
+    ],
+    [
+     "Sewer - Cam Combo",
+     21,
+     21,
+     4
+    ],
+    [
+     "Tron",
+     10,
+     17,
+     2
+    ],
+    [
+     "Izzet Delver",
+     18,
+     14,
+     4
+    ],
+    [
+     "Boros Energy",
+     14,
+     17,
+     4
+    ],
+    [
+     "Elves",
+     10,
+     9,
+     2
+    ],
+    [
+     "Mystic Forge Combo",
+     11,
+     9,
+     0
+    ],
+    [
+     "Dimir Tempo",
+     8,
+     10,
+     2
+    ],
+    [
+     "Blue Artifacts",
+     10,
+     11,
+     2
+    ],
+    [
+     "Grixis Reanimator",
+     2,
+     2,
+     0
+    ],
+    [
+     "TES",
+     9,
+     6,
+     0
+    ],
+    [
+     "Mardu Energy",
+     5,
+     2,
+     2
+    ],
+    [
+     "Omni - Tell",
+     8,
+     5,
+     0
+    ],
+    [
+     "Mono Red Stompy",
+     4,
+     10,
+     0
+    ],
+    [
+     "Dredge",
+     2,
+     3,
+     0
+    ],
+    [
+     "Izzet Midrange",
+     2,
+     3,
+     0
+    ],
+    [
+     "Dimir Midrange",
+     1,
+     3,
+     0
+    ],
+    [
+     "Abzan Cradle Control",
+     5,
+     5,
+     0
+    ],
+    [
+     "Oops ! All Spells",
+     3,
+     1,
+     0
+    ],
+    [
+     "Selesnya Depths",
+     1,
+     3,
+     2
+    ],
+    [
+     "Sultai Hogaak",
+     1,
+     3,
+     0
+    ],
+    [
+     "Cephalid breakfast",
+     5,
+     1,
+     0
+    ],
+    [
+     "Painter",
+     1,
+     5,
+     0
+    ],
+    [
+     "Esper Midrange",
+     2,
+     4,
+     2
+    ],
+    [
+     "Naya Energy",
+     2,
+     3,
+     0
+    ],
+    [
+     "Stiflenought",
+     2,
+     2,
+     4
+    ],
+    [
+     "Ad Nauseam Tendrils",
+     1,
+     3,
+     0
+    ],
+    [
+     "Golgari Cradle Control",
+     2,
+     2,
+     2
+    ],
+    [
+     "Post",
+     0,
+     3,
+     0
+    ],
+    [
+     "Sultai Reanimator",
+     2,
+     1,
+     0
+    ],
+    [
+     "Mono Black Midrange",
+     7,
+     4,
+     0
+    ],
+    [
+     "Goblins",
+     2,
+     1,
+     0
+    ],
+    [
+     "Azorius Stoneblade",
+     2,
+     1,
+     0
+    ]
+   ],
+   "metaWr": 48.7,
+   "core": [
+    [
+     "Brainstorm",
+     4
+    ],
+    [
+     "Force of Will",
+     4
+    ],
+    [
+     "Swords to Plowshares",
+     4
+    ],
+    [
+     "Flooded Strand",
+     4
+    ],
+    [
+     "Ponder",
+     4
+    ],
+    [
+     "Wasteland",
+     4
+    ],
+    [
+     "Tamiyo, Inquisitive Student",
+     4
+    ],
+    [
+     "Quantum Riddler",
+     4
+    ],
+    [
+     "Phelia, Exuberant Shepherd",
+     4
+    ],
+    [
+     "Island",
+     3
+    ],
+    [
+     "Tundra",
+     2
+    ],
+    [
+     "Plains",
+     1
+    ],
+    [
+     "Karakas",
+     1
+    ],
+    [
+     "Meticulous Archive",
+     1
+    ]
+   ],
+   "flex": [
+    [
+     "Stifle",
+     84,
+     3.7
+    ],
+    [
+     "Murktide Regent",
+     77,
+     1.6
+    ],
+    [
+     "Polluted Delta",
+     75,
+     1.8
+    ],
+    [
+     "Daze",
+     70,
+     3
+    ],
+    [
+     "Consign to Memory",
+     70,
+     1.4
+    ],
+    [
+     "Prismatic Ending",
+     66,
+     1.3
+    ],
+    [
+     "Force of Negation",
+     58,
+     1.6
+    ],
+    [
+     "Scalding Tarn",
+     51,
+     1.2
+    ],
+    [
+     "Mystic Sanctuary",
+     41,
+     1.1
+    ],
+    [
+     "Misty Rainforest",
+     40,
+     1.5
+    ],
+    [
+     "Snapcaster Mage",
+     38,
+     1.1
+    ],
+    [
+     "Erode",
+     36,
+     1.5
+    ],
+    [
+     "Wrath of the Skies",
+     31,
+     1.4
+    ],
+    [
+     "Arid Mesa",
+     27,
+     1.5
+    ]
+   ],
+   "lists": 230,
+   "conv": [
+    3.2,
+    3,
+    22
+   ],
+   "prev": 3.4
+  },
+  {
+   "id": "legacy-sewer-cam-combo",
+   "name": "Sewer - Cam Combo",
+   "share": 3.3,
+   "tier": 1,
+   "count": 227,
+   "title": "yeyffdtudge · Legacy League (5-0)",
+   "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-2011321#deck_yeyffdtudge",
+   "main": [
+    "1 Agatha's Soul Cauldron",
+    "2 Arena of Glory",
+    "1 Arid Mesa",
+    "1 Bloodstained Mire",
+    "1 Chromatic Star",
+    "2 Cori-Steel Cutter",
+    "4 Emry, Lurker of the Loch",
+    "4 Goblin Engineer",
+    "4 Goblin Welder",
+    "1 Haywire Mite",
+    "1 Kappa Cannoneer",
+    "1 Legion Extruder",
+    "1 Lion's Eye Diamond",
+    "4 Lotus Petal",
+    "2 Melded Moxite",
+    "4 Mishra's Bauble",
+    "1 Mountain",
+    "4 Mox Opal",
+    "1 Phyrexian Dragon Engine",
+    "1 Pithing Needle",
+    "1 Pyrite Spellbomb",
+    "1 Scalding Tarn",
+    "2 Seat of the Synod",
+    "4 Sewer-veillance Cam",
+    "1 Skateboard",
+    "1 Thundering Falls",
+    "4 Urza's Saga",
+    "4 Volcanic Island",
+    "1 Wooded Foothills"
+   ],
+   "side": [
+    "2 Abrade",
+    "2 Boomerang Basics",
+    "2 Disruptor Flute",
+    "1 Ensnaring Bridge",
+    "3 Flusterstorm",
+    "1 Kappa Cannoneer",
+    "1 Lost in the Maze",
+    "1 Tormod's Crypt",
+    "2 Torpor Orb"
+   ],
+   "history": [
+    0.4,
+    0.7,
+    1.3,
+    1.5,
+    2.4,
+    4,
+    3.6,
+    1.9,
+    4.2,
+    4.3,
+    1.6,
+    2.4
+   ],
+   "field": [
+    558,
+    492,
+    52
+   ],
+   "mu": [
+    [
+     "Dimir Hogaak",
+     51,
+     45,
+     0
+    ],
+    [
+     "Lands",
+     32,
+     19,
+     6
+    ],
+    [
+     "Doomsday",
+     24,
+     25,
+     2
+    ],
+    [
+     "Aluren",
+     41,
+     36,
+     0
+    ],
+    [
+     "Sneak and Show",
+     24,
+     16,
+     0
+    ],
+    [
+     "Eldrazi",
+     21,
+     25,
+     2
+    ],
+    [
+     "Beanstalk Control",
+     17,
+     22,
+     4
+    ],
+    [
+     "Jeskai Midrange",
+     13,
+     16,
+     4
+    ],
+    [
+     "Azorius Midrange",
+     21,
+     21,
+     4
+    ],
+    [
+     "Death & Taxes",
+     16,
+     12,
+     0
+    ],
+    [
+     "Tron",
+     16,
+     14,
+     8
+    ],
+    [
+     "Boros Energy",
+     20,
+     21,
+     0
+    ],
+    [
+     "Izzet Delver",
+     23,
+     11,
+     2
+    ],
+    [
+     "Mystic Forge Combo",
+     15,
+     23,
+     0
+    ],
+    [
+     "Elves",
+     10,
+     24,
+     2
+    ],
+    [
+     "Dimir Tempo",
+     17,
+     10,
+     0
+    ],
+    [
+     "Blue Artifacts",
+     21,
+     14,
+     0
+    ],
+    [
+     "Grixis Reanimator",
+     4,
+     4,
+     0
+    ],
+    [
+     "TES",
+     8,
+     3,
+     0
+    ],
+    [
+     "Mardu Energy",
+     4,
+     4,
+     2
+    ],
+    [
+     "Omni - Tell",
+     14,
+     7,
+     0
+    ],
+    [
+     "Mono Red Stompy",
+     10,
+     5,
+     0
+    ],
+    [
+     "Dredge",
+     8,
+     7,
+     0
+    ],
+    [
+     "Izzet Midrange",
+     8,
+     6,
+     0
+    ],
+    [
+     "Dimir Midrange",
+     5,
+     4,
+     0
+    ],
+    [
+     "Abzan Cradle Control",
+     4,
+     5,
+     2
+    ],
+    [
+     "Sultai Hogaak",
+     8,
+     3,
+     0
+    ],
+    [
+     "Oops ! All Spells",
+     3,
+     4,
+     0
+    ],
+    [
+     "Selesnya Depths",
+     3,
+     3,
+     0
+    ],
+    [
+     "Cephalid breakfast",
+     3,
+     2,
+     2
+    ],
+    [
+     "Painter",
+     5,
+     3,
+     0
+    ],
+    [
+     "Esper Midrange",
+     5,
+     4,
+     0
+    ],
+    [
+     "Stiflenought",
+     2,
+     6,
+     0
+    ],
+    [
+     "Naya Energy",
+     7,
+     3,
+     0
+    ],
+    [
+     "Ad Nauseam Tendrils",
+     1,
+     5,
+     0
+    ],
+    [
+     "Golgari Cradle Control",
+     2,
+     4,
+     0
+    ],
+    [
+     "Naya Stompy",
+     3,
+     0,
+     0
+    ],
+    [
+     "Loam Pox",
+     1,
+     2,
+     0
+    ],
+    [
+     "Jeskai Energy",
+     2,
+     1,
+     0
+    ],
+    [
+     "Azorius Stoneblade",
+     3,
+     1,
+     0
+    ],
+    [
+     "Rea Show",
+     3,
+     0,
+     0
+    ],
+    [
+     "Dimir Ninjas",
+     1,
+     2,
+     0
+    ],
+    [
+     "Mono Black Midrange",
+     1,
+     1,
+     2
+    ]
+   ],
+   "metaWr": 52,
+   "core": [
+    [
+     "Goblin Welder",
+     4
+    ],
+    [
+     "Sewer-veillance Cam",
+     4
+    ],
+    [
+     "Lotus Petal",
+     4
+    ],
+    [
+     "Urza's Saga",
+     4
+    ],
+    [
+     "Emry, Lurker of the Loch",
+     4
+    ],
+    [
+     "Mishra's Bauble",
+     4
+    ],
+    [
+     "Mox Opal",
+     4
+    ],
+    [
+     "Goblin Engineer",
+     4
+    ],
+    [
+     "Volcanic Island",
+     4
+    ],
+    [
+     "Arena of Glory",
+     2
+    ],
+    [
+     "Seat of the Synod",
+     2
+    ],
+    [
+     "Legion Extruder",
+     1
+    ],
+    [
+     "Mountain",
+     1
+    ],
+    [
+     "Chromatic Star",
+     1
+    ],
+    [
+     "Agatha's Soul Cauldron",
+     1
+    ],
+    [
+     "Skateboard",
+     1
+    ],
+    [
+     "Phyrexian Dragon Engine",
+     1
+    ]
+   ],
+   "flex": [
+    [
+     "Scalding Tarn",
+     88,
+     1.7
+    ],
+    [
+     "Lion's Eye Diamond",
+     81,
+     1.5
+    ],
+    [
+     "Kappa Cannoneer",
+     81,
+     1.1
+    ],
+    [
+     "Bloodstained Mire",
+     76,
+     1.2
+    ],
+    [
+     "Wooded Foothills",
+     72,
+     1.2
+    ],
+    [
+     "Pyrite Spellbomb",
+     65,
+     1
+    ],
+    [
+     "Arid Mesa",
+     64,
+     1.1
+    ],
+    [
+     "Melded Moxite",
+     63,
+     2.9
+    ],
+    [
+     "Cori-Steel Cutter",
+     44,
+     1.9
+    ],
+    [
+     "Pinnacle Emissary",
+     38,
+     3.5
+    ],
+    [
+     "Urza's Bauble",
+     37,
+     2.6
+    ],
+    [
+     "Plateau",
+     26,
+     1
+    ]
+   ],
+   "lists": 227,
+   "conv": [
+    3.2,
+    4.1,
+    30
    ],
    "prev": 3.3
   },
@@ -5214,7 +5654,7 @@
    "name": "Death & Taxes",
    "share": 3.3,
    "tier": 1,
-   "count": 233,
+   "count": 226,
    "title": "Swa_jab · Legacy League (5-0)",
    "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-2011321#deck_Swa_jab",
    "main": [
@@ -5258,7 +5698,7 @@
     "1 Yorion, Sky Nomad"
    ],
    "history": [
-    2.8,
+    3.1,
     4.2,
     3.2,
     4.4,
@@ -5272,8 +5712,8 @@
     2.8
    ],
    "field": [
-    433,
-    410,
+    432,
+    401,
     117
    ],
    "mu": [
@@ -5298,19 +5738,13 @@
     [
      "Aluren",
      28,
-     24,
+     22,
      4
-    ],
-    [
-     "Beanstalk Control",
-     14,
-     26,
-     21
     ],
     [
      "Sneak and Show",
      20,
-     17,
+     16,
      2
     ],
     [
@@ -5318,6 +5752,12 @@
      27,
      12,
      2
+    ],
+    [
+     "Beanstalk Control",
+     14,
+     24,
+     21
     ],
     [
      "Jeskai Midrange",
@@ -5334,7 +5774,7 @@
     [
      "Sewer - Cam Combo",
      12,
-     17,
+     16,
      0
     ],
     [
@@ -5376,7 +5816,7 @@
     [
      "Blue Artifacts",
      9,
-     11,
+     10,
      0
     ],
     [
@@ -5418,7 +5858,7 @@
     [
      "Izzet Midrange",
      2,
-     8,
+     7,
      0
     ],
     [
@@ -5488,15 +5928,21 @@
      0
     ],
     [
-     "Jeskai Energy",
-     2,
-     6,
-     0
-    ],
-    [
      "Creative combo",
      2,
      2,
+     0
+    ],
+    [
+     "Sultai Reanimator",
+     2,
+     1,
+     1
+    ],
+    [
+     "Jeskai Energy",
+     2,
+     6,
      0
     ],
     [
@@ -5506,16 +5952,16 @@
      4
     ],
     [
-     "Sultai Reanimator",
-     2,
-     1,
-     1
-    ],
-    [
      "Burn",
      3,
      0,
      0
+    ],
+    [
+     "Azorius Stoneblade",
+     2,
+     1,
+     2
     ],
     [
      "Dimir Ninjas",
@@ -5536,7 +5982,7 @@
      0
     ]
    ],
-   "metaWr": 51.1,
+   "metaWr": 51.4,
    "core": [
     [
      "Plains",
@@ -5547,11 +5993,11 @@
      4
     ],
     [
-     "Swords to Plowshares",
+     "Wasteland",
      4
     ],
     [
-     "Wasteland",
+     "Swords to Plowshares",
      4
     ],
     [
@@ -5633,11 +6079,11 @@
     [
      "Prismatic Vista",
      80,
-     3.7
+     3.8
     ],
     [
      "Swamp",
-     79,
+     80,
      1
     ],
     [
@@ -5652,7 +6098,7 @@
     ],
     [
      "Loran of the Third Path",
-     55,
+     56,
      1
     ],
     [
@@ -5671,495 +6117,20 @@
      1
     ]
    ],
-   "lists": 233,
+   "lists": 226,
    "conv": [
-    3.8,
+    3.7,
     4,
-    30
+    29
    ],
-   "prev": 3.4
-  },
-  {
-   "id": "legacy-sewer-cam-combo",
-   "name": "Sewer - Cam Combo",
-   "share": 3.3,
-   "tier": 1,
-   "count": 230,
-   "title": "yeyffdtudge · Legacy League (5-0)",
-   "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-2011321#deck_yeyffdtudge",
-   "main": [
-    "1 Agatha's Soul Cauldron",
-    "2 Arena of Glory",
-    "1 Arid Mesa",
-    "1 Bloodstained Mire",
-    "1 Chromatic Star",
-    "2 Cori-Steel Cutter",
-    "4 Emry, Lurker of the Loch",
-    "4 Goblin Engineer",
-    "4 Goblin Welder",
-    "1 Haywire Mite",
-    "1 Kappa Cannoneer",
-    "1 Legion Extruder",
-    "1 Lion's Eye Diamond",
-    "4 Lotus Petal",
-    "2 Melded Moxite",
-    "4 Mishra's Bauble",
-    "1 Mountain",
-    "4 Mox Opal",
-    "1 Phyrexian Dragon Engine",
-    "1 Pithing Needle",
-    "1 Pyrite Spellbomb",
-    "1 Scalding Tarn",
-    "2 Seat of the Synod",
-    "4 Sewer-veillance Cam",
-    "1 Skateboard",
-    "1 Thundering Falls",
-    "4 Urza's Saga",
-    "4 Volcanic Island",
-    "1 Wooded Foothills"
-   ],
-   "side": [
-    "2 Abrade",
-    "2 Boomerang Basics",
-    "2 Disruptor Flute",
-    "1 Ensnaring Bridge",
-    "3 Flusterstorm",
-    "1 Kappa Cannoneer",
-    "1 Lost in the Maze",
-    "1 Tormod's Crypt",
-    "2 Torpor Orb"
-   ],
-   "history": [
-    0.4,
-    0.7,
-    1.3,
-    1.5,
-    2.4,
-    4,
-    3.6,
-    1.9,
-    4.2,
-    4.3,
-    1.6,
-    2.4
-   ],
-   "field": [
-    568,
-    492,
-    56
-   ],
-   "mu": [
-    [
-     "Dimir Hogaak",
-     52,
-     45,
-     0
-    ],
-    [
-     "Lands",
-     32,
-     19,
-     6
-    ],
-    [
-     "Doomsday",
-     25,
-     25,
-     2
-    ],
-    [
-     "Aluren",
-     42,
-     36,
-     0
-    ],
-    [
-     "Beanstalk Control",
-     18,
-     22,
-     4
-    ],
-    [
-     "Sneak and Show",
-     26,
-     16,
-     0
-    ],
-    [
-     "Eldrazi",
-     21,
-     25,
-     2
-    ],
-    [
-     "Azorius Midrange",
-     21,
-     21,
-     6
-    ],
-    [
-     "Jeskai Midrange",
-     13,
-     16,
-     4
-    ],
-    [
-     "Death & Taxes",
-     17,
-     12,
-     0
-    ],
-    [
-     "Tron",
-     16,
-     14,
-     8
-    ],
-    [
-     "Boros Energy",
-     20,
-     21,
-     0
-    ],
-    [
-     "Izzet Delver",
-     23,
-     11,
-     2
-    ],
-    [
-     "Mystic Forge Combo",
-     15,
-     23,
-     0
-    ],
-    [
-     "Elves",
-     10,
-     24,
-     2
-    ],
-    [
-     "Dimir Tempo",
-     17,
-     10,
-     0
-    ],
-    [
-     "Blue Artifacts",
-     21,
-     14,
-     0
-    ],
-    [
-     "Grixis Reanimator",
-     4,
-     4,
-     0
-    ],
-    [
-     "TES",
-     8,
-     3,
-     0
-    ],
-    [
-     "Mardu Energy",
-     4,
-     4,
-     2
-    ],
-    [
-     "Omni - Tell",
-     14,
-     7,
-     2
-    ],
-    [
-     "Mono Red Stompy",
-     10,
-     5,
-     0
-    ],
-    [
-     "Dredge",
-     8,
-     7,
-     0
-    ],
-    [
-     "Izzet Midrange",
-     8,
-     6,
-     0
-    ],
-    [
-     "Dimir Midrange",
-     5,
-     4,
-     0
-    ],
-    [
-     "Abzan Cradle Control",
-     4,
-     5,
-     2
-    ],
-    [
-     "Sultai Hogaak",
-     8,
-     3,
-     0
-    ],
-    [
-     "Oops ! All Spells",
-     3,
-     4,
-     0
-    ],
-    [
-     "Selesnya Depths",
-     4,
-     3,
-     0
-    ],
-    [
-     "Cephalid breakfast",
-     3,
-     2,
-     2
-    ],
-    [
-     "Painter",
-     5,
-     3,
-     0
-    ],
-    [
-     "Esper Midrange",
-     5,
-     4,
-     0
-    ],
-    [
-     "Stiflenought",
-     2,
-     6,
-     0
-    ],
-    [
-     "Naya Energy",
-     7,
-     3,
-     0
-    ],
-    [
-     "Ad Nauseam Tendrils",
-     1,
-     5,
-     0
-    ],
-    [
-     "Golgari Cradle Control",
-     2,
-     4,
-     0
-    ],
-    [
-     "Jeskai Energy",
-     2,
-     1,
-     0
-    ],
-    [
-     "Naya Stompy",
-     3,
-     0,
-     0
-    ],
-    [
-     "Loam Pox",
-     1,
-     2,
-     0
-    ],
-    [
-     "Rea Show",
-     3,
-     0,
-     0
-    ],
-    [
-     "Jeskai Control",
-     1,
-     2,
-     0
-    ],
-    [
-     "Dimir Ninjas",
-     1,
-     2,
-     0
-    ],
-    [
-     "Mono Black Midrange",
-     1,
-     1,
-     2
-    ]
-   ],
-   "metaWr": 52.3,
-   "core": [
-    [
-     "Goblin Welder",
-     4
-    ],
-    [
-     "Sewer-veillance Cam",
-     4
-    ],
-    [
-     "Lotus Petal",
-     4
-    ],
-    [
-     "Urza's Saga",
-     4
-    ],
-    [
-     "Emry, Lurker of the Loch",
-     4
-    ],
-    [
-     "Mishra's Bauble",
-     4
-    ],
-    [
-     "Mox Opal",
-     4
-    ],
-    [
-     "Goblin Engineer",
-     4
-    ],
-    [
-     "Volcanic Island",
-     4
-    ],
-    [
-     "Arena of Glory",
-     2
-    ],
-    [
-     "Seat of the Synod",
-     2
-    ],
-    [
-     "Legion Extruder",
-     1
-    ],
-    [
-     "Mountain",
-     1
-    ],
-    [
-     "Chromatic Star",
-     1
-    ],
-    [
-     "Agatha's Soul Cauldron",
-     1
-    ],
-    [
-     "Skateboard",
-     1
-    ],
-    [
-     "Phyrexian Dragon Engine",
-     1
-    ]
-   ],
-   "flex": [
-    [
-     "Scalding Tarn",
-     88,
-     1.7
-    ],
-    [
-     "Kappa Cannoneer",
-     81,
-     1.1
-    ],
-    [
-     "Lion's Eye Diamond",
-     80,
-     1.5
-    ],
-    [
-     "Bloodstained Mire",
-     76,
-     1.2
-    ],
-    [
-     "Wooded Foothills",
-     73,
-     1.2
-    ],
-    [
-     "Arid Mesa",
-     64,
-     1.1
-    ],
-    [
-     "Pyrite Spellbomb",
-     64,
-     1
-    ],
-    [
-     "Melded Moxite",
-     62,
-     2.9
-    ],
-    [
-     "Cori-Steel Cutter",
-     43,
-     1.9
-    ],
-    [
-     "Pinnacle Emissary",
-     39,
-     3.5
-    ],
-    [
-     "Urza's Bauble",
-     38,
-     2.6
-    ],
-    [
-     "Plateau",
-     27,
-     1
-    ],
-    [
-     "Great Furnace",
-     26,
-     1.1
-    ]
-   ],
-   "lists": 230,
-   "conv": [
-    3.1,
-    4.2,
-    32
-   ],
-   "prev": 3.2
+   "prev": 3.3
   },
   {
    "id": "legacy-tron",
    "name": "Tron",
    "share": 3.2,
    "tier": 1,
-   "count": 223,
+   "count": 218,
    "title": "Stefan Gussenhoven · Bottrop Series Dezember (Legacy) (2st Place)",
    "url": "https://melee.gg/Decklist/View/e0564124-0591-4db9-909a-b525014bfd46",
    "main": [
@@ -6198,7 +6169,7 @@
     "2 Hexing Squelcher"
    ],
    "history": [
-    9.6,
+    9.7,
     4.9,
     2.7,
     3.7,
@@ -6212,8 +6183,8 @@
     2.4
    ],
    "field": [
-    475,
-    501,
+    468,
+    497,
     67
    ],
    "mu": [
@@ -6225,14 +6196,14 @@
     ],
     [
      "Lands",
-     26,
+     25,
      26,
      10
     ],
     [
      "Doomsday",
      24,
-     32,
+     31,
      0
     ],
     [
@@ -6243,20 +6214,20 @@
     ],
     [
      "Eldrazi",
-     19,
+     17,
      25,
      4
     ],
     [
      "Sneak and Show",
      20,
-     21,
+     20,
      2
     ],
     [
      "Beanstalk Control",
-     25,
-     13,
+     24,
+     12,
      4
     ],
     [
@@ -6285,8 +6256,8 @@
     ],
     [
      "Boros Energy",
-     22,
-     15,
+     21,
+     14,
      2
     ],
     [
@@ -6428,14 +6399,14 @@
      0
     ],
     [
-     "Jeskai Energy",
-     2,
+     "Loam Pox",
+     4,
      2,
      0
     ],
     [
-     "Loam Pox",
-     4,
+     "Jeskai Energy",
+     2,
      2,
      0
     ],
@@ -6446,12 +6417,6 @@
      2
     ],
     [
-     "Jeskai Control",
-     2,
-     1,
-     0
-    ],
-    [
      "Burn",
      2,
      2,
@@ -6460,6 +6425,12 @@
     [
      "Mono Black Midrange",
      4,
+     1,
+     0
+    ],
+    [
+     "Azorius Stoneblade",
+     3,
      1,
      0
     ],
@@ -6533,7 +6504,7 @@
     ],
     [
      "Expedition Map",
-     64,
+     63,
      1.9
     ],
     [
@@ -6553,7 +6524,7 @@
     ],
     [
      "Force of Negation",
-     52,
+     51,
      2.5
     ],
     [
@@ -6563,7 +6534,7 @@
     ],
     [
      "Karakas",
-     49,
+     50,
      1
     ],
     [
@@ -6578,7 +6549,7 @@
     ],
     [
      "Disruptor Flute",
-     39,
+     40,
      2.3
     ],
     [
@@ -6587,20 +6558,20 @@
      3.1
     ]
    ],
-   "lists": 223,
+   "lists": 218,
    "conv": [
     2.6,
-    2.1,
+    2.2,
     16
    ],
-   "prev": 3.3
+   "prev": 3.2
   },
   {
    "id": "legacy-izzet-delver",
    "name": "Izzet Delver",
-   "share": 3.1,
+   "share": 3,
    "tier": 2,
-   "count": 217,
+   "count": 207,
    "title": "Can W · Munich Legacy Series #5 Season 26/27  (3st Place)",
    "url": "https://melee.gg/Decklist/View/7ee73c39-61d8-44bc-8e9f-b525010a8700",
    "main": [
@@ -6654,27 +6625,27 @@
     2.4
    ],
    "field": [
-    361,
-    479,
-    28
+    360,
+    473,
+    26
    ],
    "mu": [
     [
      "Dimir Hogaak",
      10,
-     59,
+     58,
      0
     ],
     [
      "Lands",
      8,
-     32,
+     31,
      0
     ],
     [
      "Doomsday",
      23,
-     20,
+     19,
      0
     ],
     [
@@ -6690,16 +6661,16 @@
      0
     ],
     [
-     "Beanstalk Control",
-     20,
-     19,
-     6
-    ],
-    [
      "Eldrazi",
      13,
      17,
      0
+    ],
+    [
+     "Beanstalk Control",
+     20,
+     19,
+     4
     ],
     [
      "Jeskai Midrange",
@@ -6733,7 +6704,7 @@
     ],
     [
      "Boros Energy",
-     8,
+     7,
      24,
      0
     ],
@@ -6758,7 +6729,7 @@
     [
      "Blue Artifacts",
      5,
-     19,
+     18,
      0
     ],
     [
@@ -6876,6 +6847,12 @@
      0
     ],
     [
+     "Azorius Stoneblade",
+     2,
+     1,
+     0
+    ],
+    [
      "Dimir Ninjas",
      1,
      3,
@@ -6900,7 +6877,7 @@
      0
     ]
    ],
-   "metaWr": 42.2,
+   "metaWr": 42.3,
    "core": [
     [
      "Brainstorm",
@@ -6951,6 +6928,10 @@
      2
     ],
     [
+     "Murktide Regent",
+     2
+    ],
+    [
      "Island",
      1
     ],
@@ -6961,18 +6942,13 @@
    ],
    "flex": [
     [
-     "Murktide Regent",
-     90,
-     2.1
-    ],
-    [
      "Misty Rainforest",
-     89,
+     90,
      2.2
     ],
     [
      "Flooded Strand",
-     83,
+     84,
      2.3
     ],
     [
@@ -6987,12 +6963,12 @@
     ],
     [
      "Prismari Charm",
-     66,
+     67,
      1
     ],
     [
      "Unholy Heat",
-     62,
+     61,
      1.5
     ],
     [
@@ -7002,24 +6978,24 @@
     ],
     [
      "Brazen Borrower",
-     30,
+     31,
      1.1
     ]
    ],
-   "lists": 217,
+   "lists": 207,
    "conv": [
-    3,
-    2.4,
-    18
+    2.9,
+    2.3,
+    17
    ],
    "prev": 3.1
   },
   {
    "id": "legacy-boros-energy",
    "name": "Boros Energy",
-   "share": 3.1,
+   "share": 3,
    "tier": 2,
-   "count": 215,
+   "count": 207,
    "title": "Zhanmao · Munich Legacy Series #5 Season 26/27  (1st Place)",
    "url": "https://melee.gg/Decklist/View/8235559f-287f-4fc2-8b60-b525010b709e",
    "main": [
@@ -7056,7 +7032,7 @@
     "1 White Orchid Phantom"
    ],
    "history": [
-    5.6,
+    5.7,
     3.7,
     2.5,
     2.4,
@@ -7070,20 +7046,20 @@
     1.9
    ],
    "field": [
-    429,
-    449,
+    426,
+    441,
     41
    ],
    "mu": [
     [
      "Dimir Hogaak",
-     45,
+     44,
      22,
      8
     ],
     [
      "Lands",
-     29,
+     28,
      20,
      4
     ],
@@ -7096,26 +7072,26 @@
     [
      "Aluren",
      22,
-     30,
+     28,
      0
     ],
     [
      "Sneak and Show",
      11,
-     16,
+     15,
      0
-    ],
-    [
-     "Beanstalk Control",
-     16,
-     18,
-     6
     ],
     [
      "Eldrazi",
      10,
      16,
      1
+    ],
+    [
+     "Beanstalk Control",
+     16,
+     18,
+     6
     ],
     [
      "Jeskai Midrange",
@@ -7143,14 +7119,14 @@
     ],
     [
      "Tron",
-     15,
-     22,
+     14,
+     21,
      2
     ],
     [
      "Izzet Delver",
      24,
-     8,
+     7,
      0
     ],
     [
@@ -7216,7 +7192,7 @@
     [
      "Izzet Midrange",
      7,
-     8,
+     7,
      0
     ],
     [
@@ -7280,9 +7256,9 @@
      0
     ],
     [
-     "Jeskai Energy",
-     3,
+     "Sultai Reanimator",
      2,
+     1,
      0
     ],
     [
@@ -7292,15 +7268,15 @@
      0
     ],
     [
-     "Post",
+     "Jeskai Energy",
      3,
-     4,
+     2,
      0
     ],
     [
-     "Sultai Reanimator",
-     2,
-     1,
+     "Post",
+     3,
+     4,
      0
     ],
     [
@@ -7322,19 +7298,19 @@
      0
     ],
     [
+     "Azorius Stoneblade",
+     1,
+     2,
+     0
+    ],
+    [
      "Dimir Ninjas",
      2,
      3,
      0
-    ],
-    [
-     "Jeskai Control",
-     1,
-     2,
-     0
     ]
    ],
-   "metaWr": 48.9,
+   "metaWr": 49,
    "core": [
     [
      "Ajani, Nacatl Pariah",
@@ -7408,7 +7384,7 @@
    "flex": [
     [
      "Hexing Squelcher",
-     89,
+     88,
      2.1
     ],
     [
@@ -7418,7 +7394,7 @@
     ],
     [
      "Marsh Flats",
-     73,
+     72,
      2.1
     ],
     [
@@ -7442,9 +7418,9 @@
      1.1
     ]
    ],
-   "lists": 215,
+   "lists": 207,
    "conv": [
-    2.5,
+    2.4,
     1.5,
     11
    ],
@@ -7455,7 +7431,7 @@
    "name": "Elves",
    "share": 2.9,
    "tier": 2,
-   "count": 201,
+   "count": 199,
    "title": "Benat · Legacy League (5-0)",
    "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-2011321#deck_Benat",
    "main": [
@@ -7495,7 +7471,7 @@
     "3 Snuff Out"
    ],
    "history": [
-    1.2,
+    0.9,
     2.3,
     1.6,
     1.6,
@@ -7545,15 +7521,15 @@
      0
     ],
     [
-     "Beanstalk Control",
-     14,
-     8,
-     0
-    ],
-    [
      "Eldrazi",
      14,
      7,
+     0
+    ],
+    [
+     "Beanstalk Control",
+     14,
+     8,
      0
     ],
     [
@@ -7741,12 +7717,6 @@
      1,
      2,
      0
-    ],
-    [
-     "Jeskai Control",
-     0,
-     1,
-     2
     ]
    ],
    "metaWr": 53.8,
@@ -7840,7 +7810,7 @@
     ],
     [
      "Verdant Catacombs",
-     89,
+     88,
      2
     ],
     [
@@ -7855,7 +7825,7 @@
     ],
     [
      "Collector Ouphe",
-     72,
+     71,
      1
     ],
     [
@@ -7870,14 +7840,14 @@
     ],
     [
      "Eladamri, Korvecdal",
-     27,
+     26,
      1.1
     ]
    ],
-   "lists": 201,
+   "lists": 199,
    "conv": [
-    2.6,
-    2.8,
+    2.7,
+    2.9,
     21
    ],
    "prev": 2.9
@@ -7887,7 +7857,7 @@
    "name": "Mystic Forge Combo",
    "share": 2.9,
    "tier": 2,
-   "count": 200,
+   "count": 196,
    "title": "demo_gosu · Legacy League (5-0)",
    "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-2011321#deck_demo_gosu",
    "main": [
@@ -7926,7 +7896,7 @@
     "1 Tormod's Crypt"
    ],
    "history": [
-    2.4,
+    2.6,
     3,
     2.7,
     4.2,
@@ -7970,12 +7940,6 @@
      0
     ],
     [
-     "Beanstalk Control",
-     13,
-     19,
-     1
-    ],
-    [
      "Sneak and Show",
      14,
      9,
@@ -7986,6 +7950,12 @@
      10,
      10,
      0
+    ],
+    [
+     "Beanstalk Control",
+     13,
+     19,
+     1
     ],
     [
      "Jeskai Midrange",
@@ -8156,15 +8126,15 @@
      0
     ],
     [
-     "Jeskai Energy",
-     3,
-     1,
-     0
-    ],
-    [
      "Post",
      3,
      4,
+     0
+    ],
+    [
+     "Jeskai Energy",
+     3,
+     1,
      0
     ],
     [
@@ -8174,7 +8144,7 @@
      0
     ]
    ],
-   "metaWr": 49.2,
+   "metaWr": 49.3,
    "core": [
     [
      "Ancient Tomb",
@@ -8266,20 +8236,20 @@
      2.1
     ]
    ],
-   "lists": 200,
+   "lists": 196,
    "conv": [
     2.9,
-    1.7,
+    1.8,
     13
    ],
-   "prev": 2.8
+   "prev": 2.9
   },
   {
    "id": "legacy-dimir-tempo",
    "name": "Dimir Tempo",
    "share": 2.5,
    "tier": 2,
-   "count": 177,
+   "count": 169,
    "title": "ecobaronen · Legacy League (5-0)",
    "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-1911321#deck_ecobaronen",
    "main": [
@@ -8321,7 +8291,7 @@
     "2 Toxic Deluge"
    ],
    "history": [
-    5.6,
+    5.3,
     7.9,
     4.5,
     5.5,
@@ -8335,15 +8305,15 @@
     0.6
    ],
    "field": [
-    349,
-    354,
+    347,
+    350,
     23
    ],
    "mu": [
     [
      "Dimir Hogaak",
      15,
-     37,
+     35,
      0
     ],
     [
@@ -8365,22 +8335,22 @@
      0
     ],
     [
-     "Beanstalk Control",
-     16,
-     18,
-     1
-    ],
-    [
      "Eldrazi",
-     11,
+     10,
      12,
      0
     ],
     [
      "Sneak and Show",
-     15,
+     14,
      10,
      0
+    ],
+    [
+     "Beanstalk Control",
+     16,
+     18,
+     1
     ],
     [
      "Jeskai Midrange",
@@ -8499,7 +8469,7 @@
     [
      "Sultai Hogaak",
      2,
-     4,
+     3,
      0
     ],
     [
@@ -8539,6 +8509,12 @@
      0
     ],
     [
+     "Sultai Reanimator",
+     1,
+     2,
+     0
+    ],
+    [
      "Jeskai Energy",
      1,
      3,
@@ -8548,12 +8524,6 @@
      "Post",
      2,
      1,
-     0
-    ],
-    [
-     "Sultai Reanimator",
-     1,
-     2,
      0
     ],
     [
@@ -8632,7 +8602,7 @@
     ],
     [
      "Brazen Borrower",
-     80,
+     81,
      1.2
     ],
     [
@@ -8647,7 +8617,7 @@
     ],
     [
      "Bloodstained Mire",
-     71,
+     70,
      1.3
     ],
     [
@@ -8657,7 +8627,7 @@
     ],
     [
      "Scalding Tarn",
-     68,
+     69,
      1.2
     ],
     [
@@ -8667,7 +8637,7 @@
     ],
     [
      "Flooded Strand",
-     63,
+     64,
      1.3
     ],
     [
@@ -8682,12 +8652,12 @@
     ],
     [
      "Bilbo, Thief in the Night",
-     53,
+     52,
      2
     ],
     [
      "Verdant Catacombs",
-     45,
+     44,
      1.5
     ],
     [
@@ -8696,20 +8666,20 @@
      3.7
     ]
    ],
-   "lists": 177,
+   "lists": 169,
    "conv": [
-    2.5,
-    2.8,
-    21
+    2.4,
+    2.6,
+    19
    ],
-   "prev": 2.6
+   "prev": 2.5
   },
   {
    "id": "legacy-blue-artifacts",
    "name": "Blue Artifacts",
    "share": 2.2,
    "tier": 2,
-   "count": 152,
+   "count": 146,
    "title": "TonyScapone · Legacy Challenge 16 (2nd Place)",
    "url": "https://www.mtgo.com/decklist/legacy-challenge-16-2026-12-2012862654#deck_TonyScapone",
    "main": [
@@ -8741,7 +8711,7 @@
     "1 Talon Gates of Madara"
    ],
    "history": [
-    5.6,
+    5.7,
     3.9,
     2.5,
     2.3,
@@ -8755,8 +8725,8 @@
     3.2
    ],
    "field": [
-    299,
-    300,
+    297,
+    297,
     22
    ],
    "mu": [
@@ -8769,13 +8739,13 @@
     [
      "Lands",
      13,
-     10,
+     9,
      4
     ],
     [
      "Doomsday",
      13,
-     10,
+     9,
      0
     ],
     [
@@ -8783,12 +8753,6 @@
      10,
      22,
      0
-    ],
-    [
-     "Beanstalk Control",
-     13,
-     11,
-     4
     ],
     [
      "Sneak and Show",
@@ -8801,6 +8765,12 @@
      5,
      7,
      0
+    ],
+    [
+     "Beanstalk Control",
+     13,
+     10,
+     4
     ],
     [
      "Jeskai Midrange",
@@ -8816,7 +8786,7 @@
     ],
     [
      "Death & Taxes",
-     11,
+     10,
      9,
      0
     ],
@@ -8834,7 +8804,7 @@
     ],
     [
      "Izzet Delver",
-     19,
+     18,
      5,
      0
     ],
@@ -8947,12 +8917,6 @@
      2
     ],
     [
-     "Jeskai Energy",
-     3,
-     2,
-     0
-    ],
-    [
      "Naya Stompy",
      3,
      0,
@@ -8965,13 +8929,19 @@
      0
     ],
     [
+     "Jeskai Energy",
+     3,
+     2,
+     0
+    ],
+    [
      "Dimir Ninjas",
      2,
      1,
      0
     ]
    ],
-   "metaWr": 49.5,
+   "metaWr": 49.6,
    "core": [
     [
      "Mox Opal",
@@ -8990,17 +8960,17 @@
     [
      "Mishra's Bauble",
      74,
-     3.6
+     3.5
     ],
     [
      "Skateboard",
-     70,
+     69,
      1
     ],
     [
      "Seat of the Synod",
      68,
-     3.5
+     3.4
     ],
     [
      "Sink into Stupor",
@@ -9008,18 +8978,18 @@
      3
     ],
     [
+     "Island",
+     62,
+     1.4
+    ],
+    [
      "Ancient Tomb",
      61,
      3.9
     ],
     [
-     "Island",
-     60,
-     1.4
-    ],
-    [
      "Emry, Lurker of the Loch",
-     54,
+     53,
      3.9
     ],
     [
@@ -9029,28 +8999,28 @@
     ],
     [
      "Kappa Cannoneer",
-     50,
-     3.4
+     49,
+     3.3
     ],
     [
      "Pinnacle Emissary",
-     49,
+     48,
      4
     ],
     [
      "Lion's Eye Diamond",
-     48,
-     3.8
+     47,
+     3.9
     ],
     [
      "Force of Will",
-     45,
+     46,
      4
     ],
     [
      "Chrome Mox",
-     41,
-     3.7
+     40,
+     3.8
     ],
     [
      "Pithing Needle",
@@ -9058,10 +9028,10 @@
      1
     ]
    ],
-   "lists": 152,
+   "lists": 146,
    "conv": [
     2.5,
-    3.2,
+    3.3,
     24
    ],
    "prev": 2.2
@@ -9069,9 +9039,9 @@
   {
    "id": "legacy-grixis-reanimator",
    "name": "Grixis Reanimator",
-   "share": 1.8,
+   "share": 1.9,
    "tier": 2,
-   "count": 127,
+   "count": 126,
    "title": "Matiuzzzo · Legacy Challenge 32 (1st Place)",
    "url": "https://www.mtgo.com/decklist/legacy-challenge-32-2026-12-2012862659#deck_Matiuzzzo",
    "main": [
@@ -9106,7 +9076,7 @@
     "2 Stronghold Gambit"
    ],
    "history": [
-    2.4,
+    2.6,
     2.1,
     2.2,
     0.6,
@@ -9121,7 +9091,7 @@
    ],
    "field": [
     166,
-    182,
+    181,
     0
    ],
    "mu": [
@@ -9140,19 +9110,13 @@
     [
      "Doomsday",
      8,
-     6,
+     5,
      0
     ],
     [
      "Aluren",
      7,
      10,
-     0
-    ],
-    [
-     "Beanstalk Control",
-     8,
-     11,
      0
     ],
     [
@@ -9165,6 +9129,12 @@
      "Eldrazi",
      9,
      2,
+     0
+    ],
+    [
+     "Beanstalk Control",
+     8,
+     11,
      0
     ],
     [
@@ -9294,19 +9264,13 @@
      0
     ],
     [
-     "Jeskai Control",
-     1,
-     2,
-     0
-    ],
-    [
      "Rea Show",
      1,
      2,
      0
     ]
    ],
-   "metaWr": 48.7,
+   "metaWr": 48.8,
    "core": [
     [
      "Dark Ritual",
@@ -9398,20 +9362,20 @@
     ],
     [
      "Marsh Flats",
-     76,
+     75,
      1.9
     ],
     [
      "Collective Brutality",
-     32,
+     33,
      2.5
     ]
    ],
-   "lists": 127,
+   "lists": 126,
    "conv": [
-    2.6,
+    2.7,
     2.2,
-    17
+    16
    ],
    "prev": 1.8
   },
@@ -9420,7 +9384,7 @@
    "name": "TES",
    "share": 1.7,
    "tier": 2,
-   "count": 118,
+   "count": 113,
    "title": "Luvilon · Legacy League (5-0)",
    "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-2011321#deck_Luvilon",
    "main": [
@@ -9463,7 +9427,7 @@
     "1 Veil of Summer"
    ],
    "history": [
-    2.4,
+    2.2,
     2.1,
     2.4,
     1.5,
@@ -9507,12 +9471,6 @@
      2
     ],
     [
-     "Beanstalk Control",
-     10,
-     10,
-     0
-    ],
-    [
      "Sneak and Show",
      6,
      9,
@@ -9522,6 +9480,12 @@
      "Eldrazi",
      7,
      8,
+     0
+    ],
+    [
+     "Beanstalk Control",
+     10,
+     10,
      0
     ],
     [
@@ -9663,12 +9627,6 @@
      0
     ],
     [
-     "Jeskai Energy",
-     2,
-     1,
-     0
-    ],
-    [
      "Creative combo",
      2,
      2,
@@ -9684,6 +9642,12 @@
      "Post",
      1,
      3,
+     0
+    ],
+    [
+     "Jeskai Energy",
+     2,
+     1,
      0
     ],
     [
@@ -9783,27 +9747,27 @@
     ],
     [
      "Giant's Boulder",
-     80,
+     79,
      2.8
     ],
     [
      "Underground Sea",
-     76,
-     1
-    ],
-    [
-     "Taiga",
      75,
      1
     ],
     [
+     "Taiga",
+     74,
+     1
+    ],
+    [
      "Scalding Tarn",
-     73,
+     72,
      1.3
     ],
     [
      "Verdant Catacombs",
-     71,
+     70,
      1.8
     ],
     [
@@ -9813,14 +9777,14 @@
     ],
     [
      "Simian Spirit Guide",
-     30,
+     31,
      4
     ]
    ],
-   "lists": 118,
+   "lists": 113,
    "conv": [
     1.6,
-    2.4,
+    2.5,
     18
    ],
    "prev": 1.7
@@ -9830,7 +9794,7 @@
    "name": "Mardu Energy",
    "share": 1.5,
    "tier": 2,
-   "count": 106,
+   "count": 105,
    "title": "Alfredo Obregón · FINAL MLL - Mont Legacy League (7th Place)",
    "url": "https://melee.gg/Decklist/View/a1413aae-7994-402c-9b54-b524017ad1b8",
    "main": [
@@ -9866,7 +9830,7 @@
     "2 Red Elemental Blast"
    ],
    "history": [
-    0.4,
+    0,
     0.7,
     0.8,
     1,
@@ -9916,13 +9880,13 @@
      0
     ],
     [
-     "Beanstalk Control",
+     "Eldrazi",
      5,
      3,
      0
     ],
     [
-     "Eldrazi",
+     "Beanstalk Control",
      5,
      3,
      0
@@ -10148,12 +10112,12 @@
     ],
     [
      "Silent Clearing",
-     56,
+     55,
      1
     ],
     [
      "Swamp",
-     46,
+     47,
      1
     ],
     [
@@ -10162,10 +10126,10 @@
      2.5
     ]
    ],
-   "lists": 106,
+   "lists": 105,
    "conv": [
     2.2,
-    2.8,
+    2.9,
     21
    ],
    "prev": 1.5
@@ -10175,7 +10139,7 @@
    "name": "Omni - Tell",
    "share": 1.3,
    "tier": 2,
-   "count": 91,
+   "count": 88,
    "title": "Devn012 · Legacy League (5-0)",
    "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-1311321#deck_Devn012",
    "main": [
@@ -10218,7 +10182,7 @@
     "1 Veil of Summer"
    ],
    "history": [
-    1.6,
+    1.8,
     0.9,
     1.3,
     1.9,
@@ -10232,14 +10196,14 @@
     0.6
    ],
    "field": [
+    185,
     188,
-    189,
-    18
+    14
    ],
    "mu": [
     [
      "Dimir Hogaak",
-     16,
+     15,
      24,
      0
     ],
@@ -10257,14 +10221,14 @@
     ],
     [
      "Aluren",
-     17,
+     16,
      15,
-     2
+     0
     ],
     [
      "Sneak and Show",
      9,
-     5,
+     4,
      2
     ],
     [
@@ -10275,7 +10239,7 @@
     ],
     [
      "Beanstalk Control",
-     6,
+     5,
      4,
      0
     ],
@@ -10301,7 +10265,7 @@
      "Sewer - Cam Combo",
      7,
      14,
-     2
+     0
     ],
     [
      "Tron",
@@ -10406,15 +10370,15 @@
      0
     ],
     [
-     "Jeskai Energy",
-     1,
-     3,
-     0
-    ],
-    [
      "Naya Stompy",
      2,
      2,
+     0
+    ],
+    [
+     "Jeskai Energy",
+     1,
+     3,
      0
     ],
     [
@@ -10424,7 +10388,7 @@
      0
     ]
    ],
-   "metaWr": 50.3,
+   "metaWr": 50.1,
    "core": [
     [
      "Force of Will",
@@ -10456,13 +10420,13 @@
     ],
     [
      "Emrakul, the Aeons Torn",
-     2
+     1
     ]
    ],
    "flex": [
     [
      "Brainstorm",
-     87,
+     88,
      4
     ],
     [
@@ -10478,7 +10442,7 @@
     [
      "Cunning Wish",
      73,
-     3.1
+     3.2
     ],
     [
      "Lotus Petal",
@@ -10487,7 +10451,7 @@
     ],
     [
      "Polluted Delta",
-     62,
+     63,
      1.8
     ],
     [
@@ -10502,18 +10466,8 @@
     ],
     [
      "Veil of Summer",
-     52,
-     2.8
-    ],
-    [
-     "Lórien Revealed",
-     52,
-     1.7
-    ],
-    [
-     "Sink into Stupor",
      51,
-     1.2
+     2.8
     ],
     [
      "Flooded Strand",
@@ -10521,21 +10475,31 @@
      1.9
     ],
     [
+     "Lórien Revealed",
+     51,
+     1.7
+    ],
+    [
+     "Sink into Stupor",
+     50,
+     1.2
+    ],
+    [
      "City of Traitors",
-     46,
+     47,
      1.3
     ],
     [
      "The One Ring",
-     44,
-     3
+     43,
+     2.9
     ]
    ],
-   "lists": 91,
+   "lists": 88,
    "conv": [
     1.4,
-    1.5,
-    11
+    1.4,
+    10
    ],
    "prev": 1.3
   },
@@ -10627,15 +10591,15 @@
      0
     ],
     [
-     "Beanstalk Control",
-     12,
-     7,
-     0
-    ],
-    [
      "Sneak and Show",
      4,
      15,
+     0
+    ],
+    [
+     "Beanstalk Control",
+     12,
+     7,
      0
     ],
     [
@@ -10845,18 +10809,18 @@
    ],
    "lists": 81,
    "conv": [
-    1.1,
-    0.9,
+    1.2,
+    1,
     7
    ],
-   "prev": 1.1
+   "prev": 1.2
   },
   {
    "id": "legacy-dredge",
    "name": "Dredge",
    "share": 1.1,
    "tier": 2,
-   "count": 76,
+   "count": 74,
    "title": "MahfuzVanGogh · Legacy League (5-0)",
    "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-2011321#deck_MahfuzVanGogh",
    "main": [
@@ -10907,7 +10871,7 @@
    ],
    "field": [
     127,
-    136,
+    135,
     0
    ],
    "mu": [
@@ -10938,7 +10902,7 @@
     [
      "Sneak and Show",
      8,
-     10,
+     9,
      0
     ],
     [
@@ -11042,9 +11006,15 @@
      3,
      0,
      0
+    ],
+    [
+     "Azorius Stoneblade",
+     0,
+     3,
+     0
     ]
    ],
-   "metaWr": 49.2,
+   "metaWr": 49.3,
    "core": [
     [
      "Cephalid Coliseum",
@@ -11099,6 +11069,10 @@
      3
     ],
     [
+     "Volcanic Island",
+     2
+    ],
+    [
      "Dread Return",
      2
     ],
@@ -11113,27 +11087,21 @@
     [
      "Island",
      1
+    ],
+    [
+     "Underground Sea",
+     1
     ]
    ],
    "flex": [
     [
-     "Underground Sea",
-     89,
-     1
-    ],
-    [
-     "Volcanic Island",
-     89,
-     2
-    ],
-    [
      "Anger",
-     88,
+     89,
      1
     ],
     [
      "Ashen Rider",
-     88,
+     89,
      1
     ],
     [
@@ -11142,11 +11110,11 @@
      1
     ]
    ],
-   "lists": 76,
+   "lists": 74,
    "conv": [
     1.3,
     1.7,
-    13
+    12
    ],
    "prev": 1.1
   },
@@ -11155,7 +11123,7 @@
    "name": "Izzet Midrange",
    "share": 1,
    "tier": 2,
-   "count": 68,
+   "count": 66,
    "title": "Eric11111 · Bottrop Series Dezember (Legacy) (1st Place)",
    "url": "https://melee.gg/Decklist/View/594f67bf-418c-4171-871c-b5240102c453",
    "main": [
@@ -11207,8 +11175,8 @@
     0.4
    ],
    "field": [
-    146,
-    138,
+    143,
+    135,
     14
    ],
    "mu": [
@@ -11220,7 +11188,7 @@
     ],
     [
      "Lands",
-     5,
+     4,
      10,
      0
     ],
@@ -11239,19 +11207,19 @@
     [
      "Sneak and Show",
      7,
-     4,
-     0
-    ],
-    [
-     "Beanstalk Control",
-     5,
-     2,
+     3,
      0
     ],
     [
      "Eldrazi",
      8,
      8,
+     0
+    ],
+    [
+     "Beanstalk Control",
+     5,
+     2,
      0
     ],
     [
@@ -11274,7 +11242,7 @@
     ],
     [
      "Death & Taxes",
-     8,
+     7,
      2,
      0
     ],
@@ -11286,7 +11254,7 @@
     ],
     [
      "Boros Energy",
-     8,
+     7,
      7,
      0
     ],
@@ -11381,7 +11349,7 @@
      0
     ]
    ],
-   "metaWr": 50.1,
+   "metaWr": 49.9,
    "core": [
     [
      "Brainstorm",
@@ -11447,12 +11415,12 @@
    "flex": [
     [
      "Flooded Strand",
-     90,
+     89,
      1.5
     ],
     [
      "Polluted Delta",
-     90,
+     89,
      1.5
     ],
     [
@@ -11462,12 +11430,12 @@
     ],
     [
      "Misty Rainforest",
-     81,
+     80,
      1.6
     ],
     [
      "Mountain",
-     69,
+     70,
      1
     ],
     [
@@ -11481,7 +11449,7 @@
      1
     ]
    ],
-   "lists": 68,
+   "lists": 66,
    "conv": [
     0.9,
     0.8,
@@ -11494,7 +11462,7 @@
    "name": "Dimir Midrange",
    "share": 0.9,
    "tier": 2,
-   "count": 64,
+   "count": 63,
    "title": "Popolow · Legacy League (5-0)",
    "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-2011321#deck_Popolow",
    "main": [
@@ -11576,12 +11544,6 @@
      0
     ],
     [
-     "Beanstalk Control",
-     2,
-     5,
-     0
-    ],
-    [
      "Eldrazi",
      3,
      6,
@@ -11591,6 +11553,12 @@
      "Sneak and Show",
      5,
      4,
+     0
+    ],
+    [
+     "Beanstalk Control",
+     2,
+     5,
      0
     ],
     [
@@ -11732,18 +11700,18 @@
    "flex": [
     [
      "Swamp",
-     88,
+     89,
      1.1
+    ],
+    [
+     "Island",
+     86,
+     1.2
     ],
     [
      "Wasteland",
      86,
-     3.1
-    ],
-    [
-     "Island",
-     84,
-     1.2
+     3
     ],
     [
      "Bloodstained Mire",
@@ -11752,12 +11720,12 @@
     ],
     [
      "Reanimate",
-     72,
+     73,
      3.9
     ],
     [
      "Atraxa, Grand Unifier",
-     70,
+     71,
      3.9
     ],
     [
@@ -11767,22 +11735,22 @@
     ],
     [
      "Animate Dead",
-     67,
+     68,
      3
     ],
     [
      "Archon of Cruelty",
-     67,
+     68,
      2.5
     ],
     [
      "Flooded Strand",
-     64,
+     63,
      1.3
     ],
     [
      "Scalding Tarn",
-     63,
+     62,
      1.4
     ],
     [
@@ -11791,339 +11759,23 @@
      3.9
     ],
     [
-     "Brazen Borrower",
-     50,
-     1.2
+     "Misty Rainforest",
+     51,
+     1.3
     ],
     [
-     "Misty Rainforest",
-     50,
-     1.3
+     "Brazen Borrower",
+     49,
+     1.2
     ]
    ],
-   "lists": 64,
+   "lists": 63,
    "conv": [
     0.6,
     0.3,
     2
    ],
    "prev": 0.9
-  },
-  {
-   "id": "legacy-sultai-hogaak",
-   "name": "Sultai Hogaak",
-   "share": 0.8,
-   "tier": 2,
-   "count": 58,
-   "title": "ecobaronen · Legacy Challenge 16 (1st Place)",
-   "url": "https://www.mtgo.com/decklist/legacy-challenge-16-2026-12-2012862654#deck_ecobaronen",
-   "main": [
-    "4 Brainstorm",
-    "2 Cabal Therapy",
-    "4 Dark Matter Manipulator",
-    "4 Daze",
-    "1 Dryad Arbor",
-    "1 Force of Negation",
-    "4 Force of Will",
-    "4 Hogaak, Arisen Necropolis",
-    "2 Kaito, Bane of Nightmares",
-    "4 Lotus Petal",
-    "4 Misty Rainforest",
-    "4 Mockingbird",
-    "4 Moonshadow",
-    "3 Once Upon a Time",
-    "3 Stitcher's Supplier",
-    "1 Swamp",
-    "1 Undercity Sewers",
-    "4 Underground Sea",
-    "4 Verdant Catacombs",
-    "2 Wasteland"
-   ],
-   "side": [
-    "2 Brazen Borrower",
-    "2 Dauthi Voidwalker",
-    "4 Fatal Push",
-    "2 Force of Negation",
-    "1 Kaito, Bane of Nightmares",
-    "2 Karakas",
-    "2 Snuff Out"
-   ],
-   "history": [
-    0,
-    0,
-    0,
-    0.8,
-    0.5,
-    1.1,
-    0.6,
-    0.2,
-    0.5,
-    0.8,
-    1.6,
-    2.6
-   ],
-   "field": [
-    108,
-    94,
-    2
-   ],
-   "mu": [
-    [
-     "Dimir Hogaak",
-     12,
-     17,
-     0
-    ],
-    [
-     "Lands",
-     2,
-     6,
-     0
-    ],
-    [
-     "Doomsday",
-     4,
-     2,
-     0
-    ],
-    [
-     "Aluren",
-     7,
-     7,
-     0
-    ],
-    [
-     "Eldrazi",
-     4,
-     1,
-     0
-    ],
-    [
-     "Beanstalk Control",
-     5,
-     1,
-     0
-    ],
-    [
-     "Sneak and Show",
-     1,
-     2,
-     0
-    ],
-    [
-     "Jeskai Midrange",
-     4,
-     4,
-     0
-    ],
-    [
-     "Azorius Midrange",
-     3,
-     1,
-     0
-    ],
-    [
-     "Death & Taxes",
-     3,
-     4,
-     0
-    ],
-    [
-     "Sewer - Cam Combo",
-     3,
-     8,
-     0
-    ],
-    [
-     "Tron",
-     4,
-     3,
-     0
-    ],
-    [
-     "Boros Energy",
-     5,
-     4,
-     0
-    ],
-    [
-     "Izzet Delver",
-     4,
-     1,
-     2
-    ],
-    [
-     "Mystic Forge Combo",
-     2,
-     6,
-     0
-    ],
-    [
-     "Elves",
-     3,
-     1,
-     0
-    ],
-    [
-     "Dimir Tempo",
-     4,
-     2,
-     0
-    ],
-    [
-     "Blue Artifacts",
-     6,
-     2,
-     0
-    ],
-    [
-     "TES",
-     0,
-     3,
-     0
-    ],
-    [
-     "Mardu Energy",
-     3,
-     0,
-     0
-    ],
-    [
-     "Mono Red Stompy",
-     1,
-     3,
-     0
-    ],
-    [
-     "Izzet Midrange",
-     4,
-     1,
-     0
-    ],
-    [
-     "Ad Nauseam Tendrils",
-     2,
-     2,
-     0
-    ]
-   ],
-   "metaWr": 50.3,
-   "core": [
-    [
-     "Brainstorm",
-     4
-    ],
-    [
-     "Dark Matter Manipulator",
-     4
-    ],
-    [
-     "Force of Will",
-     4
-    ],
-    [
-     "Hogaak, Arisen Necropolis",
-     4
-    ],
-    [
-     "Moonshadow",
-     4
-    ],
-    [
-     "Verdant Catacombs",
-     4
-    ],
-    [
-     "Underground Sea",
-     4
-    ],
-    [
-     "Misty Rainforest",
-     4
-    ],
-    [
-     "Daze",
-     4
-    ],
-    [
-     "Stitcher's Supplier",
-     3
-    ],
-    [
-     "Mockingbird",
-     3
-    ],
-    [
-     "Wasteland",
-     3
-    ],
-    [
-     "Dryad Arbor",
-     1
-    ],
-    [
-     "Swamp",
-     1
-    ],
-    [
-     "Undercity Sewers",
-     1
-    ]
-   ],
-   "flex": [
-    [
-     "Kaito, Bane of Nightmares",
-     81,
-     1.5
-    ],
-    [
-     "Cabal Therapy",
-     57,
-     2.4
-    ],
-    [
-     "Orcish Bowmasters",
-     57,
-     2.5
-    ],
-    [
-     "Once Upon a Time",
-     53,
-     2.5
-    ],
-    [
-     "Lotus Petal",
-     53,
-     3.5
-    ],
-    [
-     "Bayou",
-     45,
-     1
-    ],
-    [
-     "Ponder",
-     41,
-     3.1
-    ],
-    [
-     "Force of Negation",
-     41,
-     1.5
-    ],
-    [
-     "Brazen Borrower",
-     33,
-     1.1
-    ]
-   ],
-   "lists": 58,
-   "conv": [
-    0.9,
-    1.2,
-    9
-   ],
-   "prev": 0.8
   },
   {
    "id": "legacy-oops-all-spells",
@@ -12384,9 +12036,325 @@
    ],
    "lists": 57,
    "conv": [
-    0.8,
+    0.9,
     0.8,
     6
+   ],
+   "prev": 0.8
+  },
+  {
+   "id": "legacy-sultai-hogaak",
+   "name": "Sultai Hogaak",
+   "share": 0.8,
+   "tier": 2,
+   "count": 57,
+   "title": "ecobaronen · Legacy Challenge 16 (1st Place)",
+   "url": "https://www.mtgo.com/decklist/legacy-challenge-16-2026-12-2012862654#deck_ecobaronen",
+   "main": [
+    "4 Brainstorm",
+    "2 Cabal Therapy",
+    "4 Dark Matter Manipulator",
+    "4 Daze",
+    "1 Dryad Arbor",
+    "1 Force of Negation",
+    "4 Force of Will",
+    "4 Hogaak, Arisen Necropolis",
+    "2 Kaito, Bane of Nightmares",
+    "4 Lotus Petal",
+    "4 Misty Rainforest",
+    "4 Mockingbird",
+    "4 Moonshadow",
+    "3 Once Upon a Time",
+    "3 Stitcher's Supplier",
+    "1 Swamp",
+    "1 Undercity Sewers",
+    "4 Underground Sea",
+    "4 Verdant Catacombs",
+    "2 Wasteland"
+   ],
+   "side": [
+    "2 Brazen Borrower",
+    "2 Dauthi Voidwalker",
+    "4 Fatal Push",
+    "2 Force of Negation",
+    "1 Kaito, Bane of Nightmares",
+    "2 Karakas",
+    "2 Snuff Out"
+   ],
+   "history": [
+    0,
+    0,
+    0,
+    0.8,
+    0.5,
+    1.1,
+    0.6,
+    0.2,
+    0.5,
+    0.8,
+    1.6,
+    2.6
+   ],
+   "field": [
+    105,
+    94,
+    2
+   ],
+   "mu": [
+    [
+     "Dimir Hogaak",
+     12,
+     17,
+     0
+    ],
+    [
+     "Lands",
+     2,
+     6,
+     0
+    ],
+    [
+     "Doomsday",
+     4,
+     2,
+     0
+    ],
+    [
+     "Aluren",
+     7,
+     7,
+     0
+    ],
+    [
+     "Eldrazi",
+     4,
+     1,
+     0
+    ],
+    [
+     "Sneak and Show",
+     1,
+     2,
+     0
+    ],
+    [
+     "Beanstalk Control",
+     4,
+     1,
+     0
+    ],
+    [
+     "Jeskai Midrange",
+     4,
+     4,
+     0
+    ],
+    [
+     "Azorius Midrange",
+     3,
+     1,
+     0
+    ],
+    [
+     "Death & Taxes",
+     3,
+     4,
+     0
+    ],
+    [
+     "Sewer - Cam Combo",
+     3,
+     8,
+     0
+    ],
+    [
+     "Tron",
+     4,
+     3,
+     0
+    ],
+    [
+     "Boros Energy",
+     5,
+     4,
+     0
+    ],
+    [
+     "Izzet Delver",
+     4,
+     1,
+     2
+    ],
+    [
+     "Mystic Forge Combo",
+     2,
+     6,
+     0
+    ],
+    [
+     "Elves",
+     3,
+     1,
+     0
+    ],
+    [
+     "Dimir Tempo",
+     3,
+     2,
+     0
+    ],
+    [
+     "Blue Artifacts",
+     6,
+     2,
+     0
+    ],
+    [
+     "TES",
+     0,
+     3,
+     0
+    ],
+    [
+     "Mardu Energy",
+     3,
+     0,
+     0
+    ],
+    [
+     "Mono Red Stompy",
+     1,
+     3,
+     0
+    ],
+    [
+     "Izzet Midrange",
+     4,
+     1,
+     0
+    ],
+    [
+     "Ad Nauseam Tendrils",
+     2,
+     2,
+     0
+    ]
+   ],
+   "metaWr": 49.9,
+   "core": [
+    [
+     "Brainstorm",
+     4
+    ],
+    [
+     "Dark Matter Manipulator",
+     4
+    ],
+    [
+     "Force of Will",
+     4
+    ],
+    [
+     "Hogaak, Arisen Necropolis",
+     4
+    ],
+    [
+     "Moonshadow",
+     4
+    ],
+    [
+     "Verdant Catacombs",
+     4
+    ],
+    [
+     "Underground Sea",
+     4
+    ],
+    [
+     "Misty Rainforest",
+     4
+    ],
+    [
+     "Daze",
+     4
+    ],
+    [
+     "Mockingbird",
+     3
+    ],
+    [
+     "Stitcher's Supplier",
+     3
+    ],
+    [
+     "Wasteland",
+     3
+    ],
+    [
+     "Dryad Arbor",
+     1
+    ],
+    [
+     "Swamp",
+     1
+    ],
+    [
+     "Undercity Sewers",
+     1
+    ]
+   ],
+   "flex": [
+    [
+     "Kaito, Bane of Nightmares",
+     81,
+     1.5
+    ],
+    [
+     "Cabal Therapy",
+     58,
+     2.4
+    ],
+    [
+     "Orcish Bowmasters",
+     56,
+     2.5
+    ],
+    [
+     "Once Upon a Time",
+     54,
+     2.5
+    ],
+    [
+     "Lotus Petal",
+     54,
+     3.5
+    ],
+    [
+     "Bayou",
+     44,
+     1
+    ],
+    [
+     "Force of Negation",
+     42,
+     1.5
+    ],
+    [
+     "Ponder",
+     40,
+     3
+    ],
+    [
+     "Brazen Borrower",
+     33,
+     1.1
+    ]
+   ],
+   "lists": 57,
+   "conv": [
+    0.9,
+    1.1,
+    8
    ],
    "prev": 0.8
   },
@@ -12395,7 +12363,7 @@
    "name": "Cephalid breakfast",
    "share": 0.8,
    "tier": 2,
-   "count": 54,
+   "count": 53,
    "title": "karador_ · Legacy League (5-0)",
    "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-1411321#deck_karador_",
    "main": [
@@ -12439,7 +12407,7 @@
     "2 Serenity"
    ],
    "history": [
-    2,
+    2.2,
     1.4,
     1.3,
     1,
@@ -12609,7 +12577,7 @@
      0
     ]
    ],
-   "metaWr": 47.2,
+   "metaWr": 47.1,
    "core": [
     [
      "Brainstorm",
@@ -12709,7 +12677,7 @@
     ],
     [
      "Undercity Sewers",
-     61,
+     62,
      1
     ],
     [
@@ -12719,378 +12687,40 @@
     ],
     [
      "Prismatic Ending",
-     52,
+     53,
      1.1
     ],
     [
      "Daze",
-     52,
+     51,
      1.6
     ],
     [
      "Misty Rainforest",
-     44,
+     45,
      1.7
     ],
     [
      "Orim's Chant",
-     37,
-     1.1
-    ],
-    [
-     "Step Through",
-     37,
-     2.8
-    ],
-    [
-     "Scalding Tarn",
-     35,
-     1.1
-    ]
-   ],
-   "lists": 54,
-   "conv": [
-    0.7,
-    0.5,
-    4
-   ],
-   "prev": 0.8
-  },
-  {
-   "id": "legacy-selesnya-depths",
-   "name": "Selesnya Depths",
-   "share": 0.8,
-   "tier": 2,
-   "count": 53,
-   "title": "Rhysiner · Legacy League (5-0)",
-   "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-1911321#deck_Rhysiner",
-   "main": [
-    "1 Avatar of Burgeoning Echoes",
-    "3 Badgermole Cub",
-    "1 Bojuka Bog",
-    "1 Boseiju, Who Endures",
-    "2 Carnivorous Cultivator",
-    "3 Crop Rotation",
-    "2 Dark Depths",
-    "1 Dryad Arbor",
-    "1 Echoing Deeps",
-    "4 Elvish Reclaimer",
-    "2 Flagstones of Trokair",
-    "1 Forest",
-    "4 Green Sun's Zenith",
-    "1 Icetill Explorer",
-    "1 Karakas",
-    "3 Knight of the Reliquary",
-    "1 Lush Portico",
-    "3 Misty Rainforest",
-    "3 Mox Diamond",
-    "3 Once Upon a Time",
-    "2 Savannah",
-    "1 Scythecat Cub",
-    "1 Sejiri Steppe",
-    "4 Swords to Plowshares",
-    "1 Sylvan Safekeeper",
-    "1 Talon Gates of Madara",
-    "2 Thespian's Stage",
-    "1 Tropical Island",
-    "1 Tundra",
-    "3 Wasteland",
-    "1 Windswept Heath",
-    "1 Yavimaya, Cradle of Growth"
-   ],
-   "side": [
-    "1 Collector Ouphe",
-    "3 Consign to Memory",
-    "2 Doorkeeper Thrull",
-    "2 Force of Vigor",
-    "1 Gaddock Teeg",
-    "1 Lavinia, Azorius Renegade",
-    "2 Legolas's Quick Reflexes",
-    "1 Prismatic Ending",
-    "1 The Tabernacle at Pendrell Vale",
-    "1 Wrath of the Skies"
-   ],
-   "history": [
-    0.8,
-    1.4,
-    1,
-    0.8,
-    0.3,
-    0.5,
-    0.8,
-    1.2,
-    1.1,
-    0.6,
-    1.1,
-    1.7
-   ],
-   "field": [
-    60,
-    58,
-    12
-   ],
-   "mu": [
-    [
-     "Dimir Hogaak",
-     8,
-     4,
-     2
-    ],
-    [
-     "Lands",
-     2,
-     2,
-     0
-    ],
-    [
-     "Doomsday",
-     2,
-     1,
-     1
-    ],
-    [
-     "Aluren",
-     4,
-     4,
-     0
-    ],
-    [
-     "Eldrazi",
-     2,
-     3,
-     0
-    ],
-    [
-     "Beanstalk Control",
-     0,
-     2,
-     1
-    ],
-    [
-     "Sneak and Show",
-     4,
-     1,
-     0
-    ],
-    [
-     "Azorius Midrange",
-     3,
-     1,
-     2
-    ],
-    [
-     "Jeskai Midrange",
-     1,
-     2,
-     0
-    ],
-    [
-     "Death & Taxes",
-     2,
-     4,
-     4
-    ],
-    [
-     "Sewer - Cam Combo",
-     3,
-     4,
-     0
-    ],
-    [
-     "Boros Energy",
-     3,
-     4,
-     0
-    ],
-    [
-     "Elves",
-     2,
-     1,
-     0
-    ],
-    [
-     "Mystic Forge Combo",
-     4,
-     0,
-     0
-    ],
-    [
-     "Dimir Tempo",
-     1,
-     3,
-     0
-    ],
-    [
-     "Blue Artifacts",
-     1,
-     3,
-     2
-    ],
-    [
-     "Omni - Tell",
-     1,
-     2,
-     0
-    ]
-   ],
-   "metaWr": 52,
-   "core": [
-    [
-     "Elvish Reclaimer",
-     4
-    ],
-    [
-     "Swords to Plowshares",
-     4
-    ],
-    [
-     "Green Sun's Zenith",
-     4
-    ],
-    [
-     "Crop Rotation",
-     3
-    ],
-    [
-     "Windswept Heath",
-     3
-    ],
-    [
-     "Mox Diamond",
-     3
-    ],
-    [
-     "Wasteland",
-     3
-    ],
-    [
-     "Knight of the Reliquary",
-     3
-    ],
-    [
-     "Savannah",
-     2
-    ],
-    [
-     "Thespian's Stage",
-     2
-    ],
-    [
-     "Dark Depths",
-     2
-    ],
-    [
-     "Yavimaya, Cradle of Growth",
-     2
-    ],
-    [
-     "Flagstones of Trokair",
-     1
-    ],
-    [
-     "Boseiju, Who Endures",
-     1
-    ],
-    [
-     "Forest",
-     1
-    ],
-    [
-     "Echoing Deeps",
-     1
-    ],
-    [
-     "Bojuka Bog",
-     1
-    ],
-    [
-     "Dryad Arbor",
-     1
-    ],
-    [
-     "Icetill Explorer",
-     1
-    ],
-    [
-     "Karakas",
-     1
-    ],
-    [
-     "Sejiri Steppe",
-     1
-    ],
-    [
-     "Talon Gates of Madara",
-     1
-    ]
-   ],
-   "flex": [
-    [
-     "Lush Portico",
-     85,
-     1
-    ],
-    [
-     "Sylvan Safekeeper",
-     83,
-     1
-    ],
-    [
-     "Plains",
-     68,
-     1
-    ],
-    [
-     "Carnivorous Cultivator",
-     62,
-     3.3
-    ],
-    [
-     "Badgermole Cub",
-     53,
-     2.9
-    ],
-    [
-     "Scythecat Cub",
-     51,
-     1.9
-    ],
-    [
-     "Ghost Quarter",
-     47,
-     1
-    ],
-    [
-     "Once Upon a Time",
-     47,
-     2.9
-    ],
-    [
-     "Endurance",
      38,
      1.1
     ],
     [
-     "Tropical Island",
-     32,
+     "Step Through",
+     38,
+     2.8
+    ],
+    [
+     "Scalding Tarn",
+     36,
      1.1
-    ],
-    [
-     "Carnivorous Cultivator // Enroot",
-     30,
-     3.3
-    ],
-    [
-     "Maze of Ith",
-     28,
-     1
     ]
    ],
    "lists": 53,
    "conv": [
-    1.1,
-    1.1,
-    8
+    0.7,
+    0.6,
+    4
    ],
    "prev": 0.8
   },
@@ -13190,12 +12820,6 @@
      0
     ],
     [
-     "Beanstalk Control",
-     2,
-     6,
-     2
-    ],
-    [
      "Eldrazi",
      2,
      1,
@@ -13206,6 +12830,12 @@
      1,
      4,
      0
+    ],
+    [
+     "Beanstalk Control",
+     2,
+     6,
+     2
     ],
     [
      "Azorius Midrange",
@@ -13439,6 +13069,665 @@
     0.4,
     3
    ],
+   "prev": 0.8
+  },
+  {
+   "id": "legacy-selesnya-depths",
+   "name": "Selesnya Depths",
+   "share": 0.8,
+   "tier": 2,
+   "count": 51,
+   "title": "Rhysiner · Legacy League (5-0)",
+   "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-1911321#deck_Rhysiner",
+   "main": [
+    "1 Avatar of Burgeoning Echoes",
+    "3 Badgermole Cub",
+    "1 Bojuka Bog",
+    "1 Boseiju, Who Endures",
+    "2 Carnivorous Cultivator",
+    "3 Crop Rotation",
+    "2 Dark Depths",
+    "1 Dryad Arbor",
+    "1 Echoing Deeps",
+    "4 Elvish Reclaimer",
+    "2 Flagstones of Trokair",
+    "1 Forest",
+    "4 Green Sun's Zenith",
+    "1 Icetill Explorer",
+    "1 Karakas",
+    "3 Knight of the Reliquary",
+    "1 Lush Portico",
+    "3 Misty Rainforest",
+    "3 Mox Diamond",
+    "3 Once Upon a Time",
+    "2 Savannah",
+    "1 Scythecat Cub",
+    "1 Sejiri Steppe",
+    "4 Swords to Plowshares",
+    "1 Sylvan Safekeeper",
+    "1 Talon Gates of Madara",
+    "2 Thespian's Stage",
+    "1 Tropical Island",
+    "1 Tundra",
+    "3 Wasteland",
+    "1 Windswept Heath",
+    "1 Yavimaya, Cradle of Growth"
+   ],
+   "side": [
+    "1 Collector Ouphe",
+    "3 Consign to Memory",
+    "2 Doorkeeper Thrull",
+    "2 Force of Vigor",
+    "1 Gaddock Teeg",
+    "1 Lavinia, Azorius Renegade",
+    "2 Legolas's Quick Reflexes",
+    "1 Prismatic Ending",
+    "1 The Tabernacle at Pendrell Vale",
+    "1 Wrath of the Skies"
+   ],
+   "history": [
+    0.9,
+    1.4,
+    1,
+    0.8,
+    0.3,
+    0.5,
+    0.8,
+    1.2,
+    1.1,
+    0.6,
+    1.1,
+    1.7
+   ],
+   "field": [
+    58,
+    57,
+    12
+   ],
+   "mu": [
+    [
+     "Dimir Hogaak",
+     7,
+     4,
+     2
+    ],
+    [
+     "Lands",
+     2,
+     2,
+     0
+    ],
+    [
+     "Doomsday",
+     2,
+     1,
+     1
+    ],
+    [
+     "Aluren",
+     4,
+     4,
+     0
+    ],
+    [
+     "Eldrazi",
+     2,
+     3,
+     0
+    ],
+    [
+     "Sneak and Show",
+     4,
+     1,
+     0
+    ],
+    [
+     "Beanstalk Control",
+     0,
+     2,
+     1
+    ],
+    [
+     "Azorius Midrange",
+     3,
+     1,
+     2
+    ],
+    [
+     "Death & Taxes",
+     2,
+     4,
+     4
+    ],
+    [
+     "Sewer - Cam Combo",
+     3,
+     3,
+     0
+    ],
+    [
+     "Boros Energy",
+     3,
+     4,
+     0
+    ],
+    [
+     "Elves",
+     2,
+     1,
+     0
+    ],
+    [
+     "Mystic Forge Combo",
+     4,
+     0,
+     0
+    ],
+    [
+     "Dimir Tempo",
+     1,
+     3,
+     0
+    ],
+    [
+     "Blue Artifacts",
+     1,
+     3,
+     2
+    ],
+    [
+     "Omni - Tell",
+     1,
+     2,
+     0
+    ]
+   ],
+   "metaWr": 51.9,
+   "core": [
+    [
+     "Elvish Reclaimer",
+     4
+    ],
+    [
+     "Swords to Plowshares",
+     4
+    ],
+    [
+     "Green Sun's Zenith",
+     4
+    ],
+    [
+     "Crop Rotation",
+     3
+    ],
+    [
+     "Windswept Heath",
+     3
+    ],
+    [
+     "Mox Diamond",
+     3
+    ],
+    [
+     "Wasteland",
+     3
+    ],
+    [
+     "Knight of the Reliquary",
+     3
+    ],
+    [
+     "Savannah",
+     2
+    ],
+    [
+     "Thespian's Stage",
+     2
+    ],
+    [
+     "Yavimaya, Cradle of Growth",
+     2
+    ],
+    [
+     "Dark Depths",
+     2
+    ],
+    [
+     "Flagstones of Trokair",
+     1
+    ],
+    [
+     "Boseiju, Who Endures",
+     1
+    ],
+    [
+     "Forest",
+     1
+    ],
+    [
+     "Echoing Deeps",
+     1
+    ],
+    [
+     "Bojuka Bog",
+     1
+    ],
+    [
+     "Dryad Arbor",
+     1
+    ],
+    [
+     "Icetill Explorer",
+     1
+    ],
+    [
+     "Karakas",
+     1
+    ],
+    [
+     "Sejiri Steppe",
+     1
+    ],
+    [
+     "Talon Gates of Madara",
+     1
+    ]
+   ],
+   "flex": [
+    [
+     "Lush Portico",
+     84,
+     1
+    ],
+    [
+     "Sylvan Safekeeper",
+     82,
+     1
+    ],
+    [
+     "Plains",
+     69,
+     1
+    ],
+    [
+     "Carnivorous Cultivator",
+     61,
+     3.3
+    ],
+    [
+     "Badgermole Cub",
+     53,
+     2.9
+    ],
+    [
+     "Scythecat Cub",
+     53,
+     1.9
+    ],
+    [
+     "Ghost Quarter",
+     47,
+     1
+    ],
+    [
+     "Once Upon a Time",
+     47,
+     2.9
+    ],
+    [
+     "Endurance",
+     37,
+     1.1
+    ],
+    [
+     "Tropical Island",
+     31,
+     1.1
+    ],
+    [
+     "Carnivorous Cultivator // Enroot",
+     31,
+     3.3
+    ],
+    [
+     "Maze of Ith",
+     29,
+     1
+    ],
+    [
+     "Sylvan Library",
+     25,
+     1.9
+    ],
+    [
+     "Pithing Needle",
+     25,
+     1
+    ]
+   ],
+   "lists": 51,
+   "conv": [
+    1.1,
+    1,
+    7
+   ],
+   "prev": 0.8
+  },
+  {
+   "id": "legacy-painter",
+   "name": "Painter",
+   "share": 0.7,
+   "tier": 2,
+   "count": 50,
+   "title": "JeromeAlce · Legacy Challenge 32 (5th Place)",
+   "url": "https://www.mtgo.com/decklist/legacy-challenge-32-2026-12-2012862659#deck_JeromeAlce",
+   "main": [
+    "1 Agatha's Soul Cauldron",
+    "4 Ancient Tomb",
+    "1 Arena of Glory",
+    "1 Chaos Defiler",
+    "1 Chromatic Star",
+    "2 City of Traitors",
+    "1 Ensnaring Bridge",
+    "4 Fable of the Mirror-Breaker",
+    "4 Goblin Engineer",
+    "4 Goblin Welder",
+    "2 Great Furnace",
+    "2 Grindstone",
+    "1 Legion Extruder",
+    "3 Lightning Bolt",
+    "1 Lotus Petal",
+    "8 Mountain",
+    "1 Mox Opal",
+    "4 Painter's Servant",
+    "1 Phyrexian Dragon Engine",
+    "4 Pyroblast",
+    "1 Red Elemental Blast",
+    "1 Sewer-veillance Cam",
+    "2 Simian Spirit Guide",
+    "1 Skateboard",
+    "1 Soul-Guide Lantern",
+    "4 Urza's Saga"
+   ],
+   "side": [
+    "3 Blood Moon",
+    "1 Disruptor Flute",
+    "3 Fury",
+    "4 Leyline of the Void",
+    "1 Null Rod",
+    "1 Pithing Needle",
+    "2 Void Mirror"
+   ],
+   "history": [
+    0.9,
+    0.2,
+    1,
+    0,
+    1,
+    0.5,
+    0.2,
+    0.5,
+    0.5,
+    0.9,
+    0,
+    1.3
+   ],
+   "field": [
+    79,
+    98,
+    14
+   ],
+   "mu": [
+    [
+     "Dimir Hogaak",
+     8,
+     8,
+     2
+    ],
+    [
+     "Lands",
+     1,
+     4,
+     0
+    ],
+    [
+     "Doomsday",
+     4,
+     5,
+     0
+    ],
+    [
+     "Aluren",
+     8,
+     6,
+     0
+    ],
+    [
+     "Sneak and Show",
+     1,
+     2,
+     0
+    ],
+    [
+     "Eldrazi",
+     2,
+     4,
+     0
+    ],
+    [
+     "Beanstalk Control",
+     3,
+     4,
+     2
+    ],
+    [
+     "Azorius Midrange",
+     5,
+     1,
+     0
+    ],
+    [
+     "Jeskai Midrange",
+     0,
+     4,
+     2
+    ],
+    [
+     "Sewer - Cam Combo",
+     3,
+     5,
+     0
+    ],
+    [
+     "Death & Taxes",
+     1,
+     2,
+     2
+    ],
+    [
+     "Tron",
+     4,
+     5,
+     0
+    ],
+    [
+     "Izzet Delver",
+     4,
+     4,
+     0
+    ],
+    [
+     "Boros Energy",
+     5,
+     3,
+     0
+    ],
+    [
+     "Mystic Forge Combo",
+     1,
+     3,
+     0
+    ],
+    [
+     "Elves",
+     0,
+     4,
+     0
+    ],
+    [
+     "Dimir Tempo",
+     3,
+     2,
+     4
+    ],
+    [
+     "Blue Artifacts",
+     3,
+     1,
+     0
+    ],
+    [
+     "TES",
+     3,
+     6,
+     0
+    ],
+    [
+     "Mardu Energy",
+     1,
+     3,
+     0
+    ],
+    [
+     "Omni - Tell",
+     1,
+     2,
+     2
+    ],
+    [
+     "Mono Red Stompy",
+     3,
+     0,
+     0
+    ]
+   ],
+   "metaWr": 48.1,
+   "core": [
+    [
+     "Mountain",
+     6
+    ],
+    [
+     "Goblin Engineer",
+     4
+    ],
+    [
+     "Goblin Welder",
+     4
+    ],
+    [
+     "Urza's Saga",
+     4
+    ],
+    [
+     "Painter's Servant",
+     4
+    ],
+    [
+     "Ancient Tomb",
+     4
+    ],
+    [
+     "Great Furnace",
+     2
+    ],
+    [
+     "Grindstone",
+     2
+    ],
+    [
+     "Lotus Petal",
+     2
+    ]
+   ],
+   "flex": [
+    [
+     "Ensnaring Bridge",
+     88,
+     1
+    ],
+    [
+     "Mox Opal",
+     88,
+     1.2
+    ],
+    [
+     "Phyrexian Dragon Engine",
+     88,
+     1
+    ],
+    [
+     "Pyroblast",
+     88,
+     3.9
+    ],
+    [
+     "Soul-Guide Lantern",
+     86,
+     1
+    ],
+    [
+     "Skateboard",
+     84,
+     1
+    ],
+    [
+     "Chaos Defiler",
+     82,
+     1
+    ],
+    [
+     "Red Elemental Blast",
+     82,
+     2
+    ],
+    [
+     "Sewer-veillance Cam",
+     82,
+     1.6
+    ],
+    [
+     "City of Traitors",
+     80,
+     1.9
+    ],
+    [
+     "Agatha's Soul Cauldron",
+     76,
+     1
+    ],
+    [
+     "Arena of Glory",
+     76,
+     1.1
+    ],
+    [
+     "Legion Extruder",
+     74,
+     1
+    ],
+    [
+     "Fable of the Mirror-Breaker",
+     74,
+     3.6
+    ]
+   ],
+   "lists": 50,
+   "conv": [
+    0.6,
+    0.6,
+    4
+   ],
    "prev": 0.7
   },
   {
@@ -13446,7 +13735,7 @@
    "name": "Esper Midrange",
    "share": 0.7,
    "tier": 2,
-   "count": 52,
+   "count": 50,
    "title": "Carroz · Legacy Challenge 32 (6th Place)",
    "url": "https://www.mtgo.com/decklist/legacy-challenge-32-2026-12-1912862646#deck_Carroz",
    "main": [
@@ -13496,7 +13785,7 @@
     "1 Yorion, Sky Nomad"
    ],
    "history": [
-    0.8,
+    0.9,
     0.5,
     0.3,
     0.3,
@@ -13718,57 +14007,57 @@
     ],
     [
      "Thoughtseize",
-     85,
+     86,
      3.3
     ],
     [
-     "Plains",
-     83,
-     1.2
-    ],
-    [
      "Prismatic Ending",
-     83,
+     84,
      1.7
     ],
     [
+     "Plains",
+     82,
+     1.2
+    ],
+    [
      "Quantum Riddler",
-     79,
+     80,
      3.4
     ],
     [
      "Meticulous Archive",
-     75,
+     76,
      1
     ],
     [
      "Phelia, Exuberant Shepherd",
-     75,
+     76,
      3.3
     ],
     [
      "Wasteland",
-     75,
-     3
+     76,
+     3.1
     ],
     [
      "Marsh Flats",
-     73,
+     72,
      2.2
     ],
     [
      "Ponder",
-     73,
+     72,
      3.8
     ],
     [
      "Swamp",
-     71,
+     70,
      1.1
     ],
     [
      "Karakas",
-     65,
+     66,
      1.6
     ],
     [
@@ -13777,328 +14066,11 @@
      1.3
     ]
    ],
-   "lists": 52,
+   "lists": 50,
    "conv": [
     0.6,
     0.7,
     5
-   ],
-   "prev": 0.7
-  },
-  {
-   "id": "legacy-painter",
-   "name": "Painter",
-   "share": 0.7,
-   "tier": 2,
-   "count": 50,
-   "title": "JeromeAlce · Legacy Challenge 32 (5th Place)",
-   "url": "https://www.mtgo.com/decklist/legacy-challenge-32-2026-12-2012862659#deck_JeromeAlce",
-   "main": [
-    "1 Agatha's Soul Cauldron",
-    "4 Ancient Tomb",
-    "1 Arena of Glory",
-    "1 Chaos Defiler",
-    "1 Chromatic Star",
-    "2 City of Traitors",
-    "1 Ensnaring Bridge",
-    "4 Fable of the Mirror-Breaker",
-    "4 Goblin Engineer",
-    "4 Goblin Welder",
-    "2 Great Furnace",
-    "2 Grindstone",
-    "1 Legion Extruder",
-    "3 Lightning Bolt",
-    "1 Lotus Petal",
-    "8 Mountain",
-    "1 Mox Opal",
-    "4 Painter's Servant",
-    "1 Phyrexian Dragon Engine",
-    "4 Pyroblast",
-    "1 Red Elemental Blast",
-    "1 Sewer-veillance Cam",
-    "2 Simian Spirit Guide",
-    "1 Skateboard",
-    "1 Soul-Guide Lantern",
-    "4 Urza's Saga"
-   ],
-   "side": [
-    "3 Blood Moon",
-    "1 Disruptor Flute",
-    "3 Fury",
-    "4 Leyline of the Void",
-    "1 Null Rod",
-    "1 Pithing Needle",
-    "2 Void Mirror"
-   ],
-   "history": [
-    1.2,
-    0.2,
-    1,
-    0,
-    1,
-    0.5,
-    0.2,
-    0.5,
-    0.5,
-    0.9,
-    0,
-    1.3
-   ],
-   "field": [
-    79,
-    98,
-    14
-   ],
-   "mu": [
-    [
-     "Dimir Hogaak",
-     8,
-     8,
-     2
-    ],
-    [
-     "Lands",
-     1,
-     4,
-     0
-    ],
-    [
-     "Doomsday",
-     4,
-     5,
-     0
-    ],
-    [
-     "Aluren",
-     8,
-     6,
-     0
-    ],
-    [
-     "Sneak and Show",
-     1,
-     2,
-     0
-    ],
-    [
-     "Beanstalk Control",
-     3,
-     4,
-     2
-    ],
-    [
-     "Eldrazi",
-     2,
-     4,
-     0
-    ],
-    [
-     "Azorius Midrange",
-     5,
-     1,
-     0
-    ],
-    [
-     "Jeskai Midrange",
-     0,
-     4,
-     2
-    ],
-    [
-     "Sewer - Cam Combo",
-     3,
-     5,
-     0
-    ],
-    [
-     "Death & Taxes",
-     1,
-     2,
-     2
-    ],
-    [
-     "Tron",
-     4,
-     5,
-     0
-    ],
-    [
-     "Izzet Delver",
-     4,
-     4,
-     0
-    ],
-    [
-     "Boros Energy",
-     5,
-     3,
-     0
-    ],
-    [
-     "Mystic Forge Combo",
-     1,
-     3,
-     0
-    ],
-    [
-     "Elves",
-     0,
-     4,
-     0
-    ],
-    [
-     "Dimir Tempo",
-     3,
-     2,
-     4
-    ],
-    [
-     "Blue Artifacts",
-     3,
-     1,
-     0
-    ],
-    [
-     "TES",
-     3,
-     6,
-     0
-    ],
-    [
-     "Mardu Energy",
-     1,
-     3,
-     0
-    ],
-    [
-     "Omni - Tell",
-     1,
-     2,
-     2
-    ],
-    [
-     "Mono Red Stompy",
-     3,
-     0,
-     0
-    ]
-   ],
-   "metaWr": 48.1,
-   "core": [
-    [
-     "Mountain",
-     6
-    ],
-    [
-     "Goblin Engineer",
-     4
-    ],
-    [
-     "Goblin Welder",
-     4
-    ],
-    [
-     "Urza's Saga",
-     4
-    ],
-    [
-     "Painter's Servant",
-     4
-    ],
-    [
-     "Ancient Tomb",
-     4
-    ],
-    [
-     "Great Furnace",
-     2
-    ],
-    [
-     "Grindstone",
-     2
-    ],
-    [
-     "Lotus Petal",
-     2
-    ]
-   ],
-   "flex": [
-    [
-     "Ensnaring Bridge",
-     88,
-     1
-    ],
-    [
-     "Mox Opal",
-     88,
-     1.2
-    ],
-    [
-     "Phyrexian Dragon Engine",
-     88,
-     1
-    ],
-    [
-     "Pyroblast",
-     88,
-     3.9
-    ],
-    [
-     "Soul-Guide Lantern",
-     86,
-     1
-    ],
-    [
-     "Skateboard",
-     84,
-     1
-    ],
-    [
-     "Chaos Defiler",
-     82,
-     1
-    ],
-    [
-     "Red Elemental Blast",
-     82,
-     2
-    ],
-    [
-     "Sewer-veillance Cam",
-     82,
-     1.6
-    ],
-    [
-     "City of Traitors",
-     80,
-     1.9
-    ],
-    [
-     "Agatha's Soul Cauldron",
-     76,
-     1
-    ],
-    [
-     "Arena of Glory",
-     76,
-     1.1
-    ],
-    [
-     "Legion Extruder",
-     74,
-     1
-    ],
-    [
-     "Fable of the Mirror-Breaker",
-     74,
-     3.6
-    ]
-   ],
-   "lists": 50,
-   "conv": [
-    0.6,
-    0.5,
-    4
    ],
    "prev": 0.7
   },
@@ -14197,12 +14169,6 @@
      0
     ],
     [
-     "Beanstalk Control",
-     1,
-     3,
-     0
-    ],
-    [
      "Eldrazi",
      2,
      5,
@@ -14212,6 +14178,12 @@
      "Sneak and Show",
      3,
      4,
+     0
+    ],
+    [
+     "Beanstalk Control",
+     1,
+     3,
      0
     ],
     [
@@ -14501,12 +14473,6 @@
      0
     ],
     [
-     "Beanstalk Control",
-     5,
-     0,
-     0
-    ],
-    [
      "Eldrazi",
      1,
      7,
@@ -14516,6 +14482,12 @@
      "Sneak and Show",
      1,
      4,
+     0
+    ],
+    [
+     "Beanstalk Control",
+     5,
+     0,
      0
     ],
     [
@@ -14714,7 +14686,7 @@
    ],
    "lists": 41,
    "conv": [
-    0.3,
+    0.4,
     0.8,
     6
    ],
@@ -14725,7 +14697,7 @@
    "name": "Naya Energy",
    "share": 0.6,
    "tier": 2,
-   "count": 39,
+   "count": 38,
    "title": "Takizawa · Legacy League (5-0)",
    "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-1311321#deck_Takizawa",
    "main": [
@@ -14761,7 +14733,7 @@
     "2 Pyroblast"
    ],
    "history": [
-    2.4,
+    2.6,
     0.7,
     0.8,
     0.5,
@@ -14946,11 +14918,11 @@
      3
     ],
     [
-     "Plateau",
+     "Goblin Bombardment",
      2
     ],
     [
-     "Goblin Bombardment",
+     "Plateau",
      2
     ],
     [
@@ -14996,49 +14968,529 @@
     ],
     [
      "Flooded Strand",
-     72,
+     71,
      2.1
     ],
     [
      "Marsh Flats",
-     59,
+     58,
      1.7
     ],
     [
      "Hexing Squelcher",
-     51,
+     53,
      2
     ],
     [
      "Phlage, Titan of Fire's Fury",
-     51,
+     50,
      1.1
     ],
     [
      "Sunbaked Canyon",
-     46,
+     47,
      1.3
     ],
     [
      "Forth Eorlingas!",
-     41,
+     39,
      1
     ]
    ],
-   "lists": 39,
+   "lists": 38,
    "conv": [
-    0.6,
+    0.5,
     0.3,
     2
    ],
    "prev": 0.6
   },
   {
-   "id": "legacy-jeskai-energy",
-   "name": "Jeskai Energy",
+   "id": "legacy-golgari-cradle-control",
+   "name": "Golgari Cradle Control",
    "share": 0.5,
    "tier": 2,
-   "count": 34,
+   "count": 33,
+   "title": "bkud51 · Legacy League (5-0)",
+   "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-1411321#deck_bkud51",
+   "main": [
+    "1 Abrupt Decay",
+    "1 Ba Sing Se",
+    "1 Badgermole Cub",
+    "2 Bayou",
+    "2 Birthing Ritual",
+    "1 Bojuka Bog",
+    "2 Boseiju, Who Endures",
+    "2 Cabal Therapy",
+    "2 Carnivorous Cultivator",
+    "1 Crop Rotation",
+    "1 Dryad Arbor",
+    "1 Elvish Reclaimer",
+    "2 Eumidian Hatchery",
+    "4 Eyetwitch",
+    "2 Fatal Push",
+    "1 Forest",
+    "1 Formidable Speaker",
+    "2 Green Sun's Zenith",
+    "1 Grist, the Hunger Tide",
+    "1 Hogaak, Arisen Necropolis",
+    "1 Lazotep Quarry",
+    "4 Orcish Bowmasters",
+    "2 Scythecat Cub",
+    "1 Swamp",
+    "2 Sylvan Safekeeper",
+    "1 Talon Gates of Madara",
+    "4 Thoughtseize",
+    "1 Underground Mortuary",
+    "4 Verdant Catacombs",
+    "3 Wasteland",
+    "4 Wight of the Reliquary",
+    "1 Windswept Heath",
+    "1 Wooded Foothills"
+   ],
+   "side": [
+    "1 Collector Ouphe",
+    "1 Desperate Plea",
+    "1 Disruptor Flute",
+    "1 Endurance",
+    "2 Force of Vigor",
+    "1 Karakas",
+    "1 Legion's End",
+    "3 Leyline of the Void",
+    "1 Mindbreak Trap",
+    "1 Origin of Metalbending",
+    "1 Ruinous Waterbending",
+    "1 Snuff Out"
+   ],
+   "history": [
+    0.9,
+    2.8,
+    1.1,
+    0.8,
+    0.4,
+    1,
+    1.3,
+    0.9,
+    0.3,
+    0.2,
+    0.3,
+    0.6
+   ],
+   "field": [
+    66,
+    63,
+    8
+   ],
+   "mu": [
+    [
+     "Dimir Hogaak",
+     7,
+     8,
+     0
+    ],
+    [
+     "Lands",
+     3,
+     3,
+     2
+    ],
+    [
+     "Doomsday",
+     3,
+     2,
+     0
+    ],
+    [
+     "Aluren",
+     5,
+     3,
+     0
+    ],
+    [
+     "Eldrazi",
+     3,
+     2,
+     0
+    ],
+    [
+     "Sneak and Show",
+     3,
+     5,
+     0
+    ],
+    [
+     "Beanstalk Control",
+     3,
+     2,
+     0
+    ],
+    [
+     "Azorius Midrange",
+     2,
+     2,
+     2
+    ],
+    [
+     "Jeskai Midrange",
+     2,
+     1,
+     2
+    ],
+    [
+     "Sewer - Cam Combo",
+     4,
+     2,
+     0
+    ],
+    [
+     "Death & Taxes",
+     3,
+     3,
+     0
+    ],
+    [
+     "Tron",
+     6,
+     3,
+     0
+    ],
+    [
+     "Boros Energy",
+     2,
+     7,
+     0
+    ],
+    [
+     "Mystic Forge Combo",
+     4,
+     0,
+     0
+    ]
+   ],
+   "metaWr": 50.8,
+   "core": [
+    [
+     "Wight of the Reliquary",
+     4
+    ],
+    [
+     "Verdant Catacombs",
+     4
+    ],
+    [
+     "Wasteland",
+     3
+    ],
+    [
+     "Bayou",
+     2
+    ],
+    [
+     "Forest",
+     2
+    ],
+    [
+     "Talon Gates of Madara",
+     1
+    ],
+    [
+     "Dryad Arbor",
+     1
+    ],
+    [
+     "Bojuka Bog",
+     1
+    ]
+   ],
+   "flex": [
+    [
+     "Badgermole Cub",
+     85,
+     3.3
+    ],
+    [
+     "Grist, the Hunger Tide",
+     85,
+     1.1
+    ],
+    [
+     "Sylvan Safekeeper",
+     85,
+     1.5
+    ],
+    [
+     "Boseiju, Who Endures",
+     85,
+     1.4
+    ],
+    [
+     "Once Upon a Time",
+     82,
+     2.9
+    ],
+    [
+     "Green Sun's Zenith",
+     82,
+     3.7
+    ],
+    [
+     "Ba Sing Se",
+     79,
+     1
+    ],
+    [
+     "Gaea's Cradle",
+     76,
+     2.4
+    ],
+    [
+     "Ignoble Hierarch",
+     76,
+     3.8
+    ],
+    [
+     "Misty Rainforest",
+     73,
+     2.3
+    ],
+    [
+     "Thoughtseize",
+     61,
+     3.5
+    ],
+    [
+     "Underground Mortuary",
+     61,
+     1
+    ],
+    [
+     "Craterhoof Behemoth",
+     58,
+     1
+    ],
+    [
+     "Natural Order",
+     58,
+     3.3
+    ]
+   ],
+   "lists": 33,
+   "conv": [
+    0.7,
+    0.8,
+    6
+   ],
+   "prev": 0.5
+  },
+  {
+   "id": "legacy-naya-stompy",
+   "name": "Naya Stompy",
+   "share": 0.4,
+   "tier": 2,
+   "count": 30,
+   "title": "kozz27 · Legacy League (5-0)",
+   "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-1411321#deck_kozz27",
+   "main": [
+    "4 Ancient Tomb",
+    "4 Anointed Peacekeeper",
+    "4 Cavern of Souls",
+    "4 Caves of Chaos Adventurer",
+    "4 Chancellor of the Annex",
+    "1 Chrome Mox",
+    "4 City of Traitors",
+    "4 Elvish Spirit Guide",
+    "1 Forest",
+    "2 Forth Eorlingas!",
+    "2 Karakas",
+    "4 Lotus Petal",
+    "1 Mountain",
+    "2 Once Upon a Time",
+    "1 Plains",
+    "4 Seasoned Dungeoneer",
+    "4 Simian Spirit Guide",
+    "4 Undermountain Adventurer",
+    "4 Voice of Victory",
+    "2 Witch Enchanter"
+   ],
+   "side": [
+    "3 Fury",
+    "4 Karn, the Great Creator",
+    "1 Liquimetal Coating",
+    "3 Pyrokinesis",
+    "4 Trinisphere"
+   ],
+   "history": [
+    1.3,
+    0.7,
+    0.3,
+    0.5,
+    0.7,
+    0.3,
+    0.2,
+    0.7,
+    0.2,
+    0.3,
+    0.8,
+    0.7
+   ],
+   "field": [
+    32,
+    31,
+    0
+   ],
+   "mu": [
+    [
+     "Dimir Hogaak",
+     2,
+     2,
+     0
+    ],
+    [
+     "Lands",
+     1,
+     2,
+     0
+    ],
+    [
+     "Doomsday",
+     1,
+     3,
+     0
+    ],
+    [
+     "Beanstalk Control",
+     2,
+     3,
+     0
+    ],
+    [
+     "Sewer - Cam Combo",
+     0,
+     3,
+     0
+    ],
+    [
+     "Blue Artifacts",
+     0,
+     3,
+     0
+    ],
+    [
+     "Omni - Tell",
+     2,
+     2,
+     0
+    ]
+   ],
+   "metaWr": null,
+   "core": [
+    [
+     "Ancient Tomb",
+     4
+    ],
+    [
+     "Cavern of Souls",
+     4
+    ],
+    [
+     "Caves of Chaos Adventurer",
+     4
+    ],
+    [
+     "Lotus Petal",
+     4
+    ],
+    [
+     "Seasoned Dungeoneer",
+     4
+    ],
+    [
+     "Simian Spirit Guide",
+     4
+    ],
+    [
+     "Undermountain Adventurer",
+     4
+    ],
+    [
+     "City of Traitors",
+     4
+    ],
+    [
+     "Elvish Spirit Guide",
+     4
+    ],
+    [
+     "Once Upon a Time",
+     2
+    ],
+    [
+     "Chrome Mox",
+     1
+    ],
+    [
+     "Karakas",
+     1
+    ],
+    [
+     "Forest",
+     1
+    ],
+    [
+     "Mountain",
+     1
+    ],
+    [
+     "Plains",
+     1
+    ]
+   ],
+   "flex": [
+    [
+     "Chancellor of the Annex",
+     87,
+     4
+    ],
+    [
+     "Chalice of the Void",
+     83,
+     4
+    ],
+    [
+     "Trinisphere",
+     73,
+     4
+    ],
+    [
+     "Forth Eorlingas!",
+     70,
+     2.8
+    ],
+    [
+     "Eldrazi Confluence",
+     57,
+     2
+    ],
+    [
+     "Broadside Bombardiers",
+     50,
+     1.5
+    ]
+   ],
+   "lists": 30,
+   "conv": [
+    0.7,
+    0.7,
+    5
+   ],
+   "prev": 0.4
+  },
+  {
+   "id": "legacy-jeskai-energy",
+   "name": "Jeskai Energy",
+   "share": 0.4,
+   "tier": 2,
+   "count": 29,
    "title": "Blauwe_Smurf · Legacy League (5-0)",
    "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-1811321#deck_Blauwe_Smurf",
    "main": [
@@ -15124,12 +15576,6 @@
      0
     ],
     [
-     "Beanstalk Control",
-     4,
-     1,
-     2
-    ],
-    [
      "Sneak and Show",
      0,
      3,
@@ -15140,6 +15586,12 @@
      2,
      4,
      0
+    ],
+    [
+     "Beanstalk Control",
+     4,
+     1,
+     2
     ],
     [
      "Jeskai Midrange",
@@ -15302,522 +15754,42 @@
    "flex": [
     [
      "Flooded Strand",
-     88,
+     86,
      1.5
     ],
     [
      "Marsh Flats",
-     85,
-     1.8
+     86,
+     1.9
     ],
     [
      "Windswept Heath",
      76,
-     1.8
+     1.7
     ],
     [
      "Phlage, Titan of Fire's Fury",
-     59,
-     1.1
-    ],
-    [
-     "Galvanic Discharge",
-     35,
-     1.1
+     52,
+     1
     ],
     [
      "Lavinia, Azorius Renegade",
-     35,
+     41,
      2
+    ],
+    [
+     "Galvanic Discharge",
+     28,
+     1.1
     ]
    ],
-   "lists": 34,
+   "lists": 29,
    "conv": [
-    0.6,
+    0.5,
     0.4,
     3
    ],
    "prev": 0.5
-  },
-  {
-   "id": "legacy-golgari-cradle-control",
-   "name": "Golgari Cradle Control",
-   "share": 0.5,
-   "tier": 2,
-   "count": 33,
-   "title": "bkud51 · Legacy League (5-0)",
-   "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-1411321#deck_bkud51",
-   "main": [
-    "1 Abrupt Decay",
-    "1 Ba Sing Se",
-    "1 Badgermole Cub",
-    "2 Bayou",
-    "2 Birthing Ritual",
-    "1 Bojuka Bog",
-    "2 Boseiju, Who Endures",
-    "2 Cabal Therapy",
-    "2 Carnivorous Cultivator",
-    "1 Crop Rotation",
-    "1 Dryad Arbor",
-    "1 Elvish Reclaimer",
-    "2 Eumidian Hatchery",
-    "4 Eyetwitch",
-    "2 Fatal Push",
-    "1 Forest",
-    "1 Formidable Speaker",
-    "2 Green Sun's Zenith",
-    "1 Grist, the Hunger Tide",
-    "1 Hogaak, Arisen Necropolis",
-    "1 Lazotep Quarry",
-    "4 Orcish Bowmasters",
-    "2 Scythecat Cub",
-    "1 Swamp",
-    "2 Sylvan Safekeeper",
-    "1 Talon Gates of Madara",
-    "4 Thoughtseize",
-    "1 Underground Mortuary",
-    "4 Verdant Catacombs",
-    "3 Wasteland",
-    "4 Wight of the Reliquary",
-    "1 Windswept Heath",
-    "1 Wooded Foothills"
-   ],
-   "side": [
-    "1 Collector Ouphe",
-    "1 Desperate Plea",
-    "1 Disruptor Flute",
-    "1 Endurance",
-    "2 Force of Vigor",
-    "1 Karakas",
-    "1 Legion's End",
-    "3 Leyline of the Void",
-    "1 Mindbreak Trap",
-    "1 Origin of Metalbending",
-    "1 Ruinous Waterbending",
-    "1 Snuff Out"
-   ],
-   "history": [
-    1.2,
-    2.8,
-    1.1,
-    0.8,
-    0.4,
-    1,
-    1.3,
-    0.9,
-    0.3,
-    0.2,
-    0.3,
-    0.6
-   ],
-   "field": [
-    66,
-    63,
-    8
-   ],
-   "mu": [
-    [
-     "Dimir Hogaak",
-     7,
-     8,
-     0
-    ],
-    [
-     "Lands",
-     3,
-     3,
-     2
-    ],
-    [
-     "Doomsday",
-     3,
-     2,
-     0
-    ],
-    [
-     "Aluren",
-     5,
-     3,
-     0
-    ],
-    [
-     "Beanstalk Control",
-     3,
-     2,
-     0
-    ],
-    [
-     "Eldrazi",
-     3,
-     2,
-     0
-    ],
-    [
-     "Sneak and Show",
-     3,
-     5,
-     0
-    ],
-    [
-     "Azorius Midrange",
-     2,
-     2,
-     2
-    ],
-    [
-     "Jeskai Midrange",
-     2,
-     1,
-     2
-    ],
-    [
-     "Sewer - Cam Combo",
-     4,
-     2,
-     0
-    ],
-    [
-     "Death & Taxes",
-     3,
-     3,
-     0
-    ],
-    [
-     "Tron",
-     6,
-     3,
-     0
-    ],
-    [
-     "Boros Energy",
-     2,
-     7,
-     0
-    ],
-    [
-     "Mystic Forge Combo",
-     4,
-     0,
-     0
-    ]
-   ],
-   "metaWr": 50.8,
-   "core": [
-    [
-     "Wight of the Reliquary",
-     4
-    ],
-    [
-     "Verdant Catacombs",
-     4
-    ],
-    [
-     "Wasteland",
-     3
-    ],
-    [
-     "Bayou",
-     2
-    ],
-    [
-     "Forest",
-     2
-    ],
-    [
-     "Talon Gates of Madara",
-     1
-    ],
-    [
-     "Dryad Arbor",
-     1
-    ],
-    [
-     "Bojuka Bog",
-     1
-    ]
-   ],
-   "flex": [
-    [
-     "Badgermole Cub",
-     85,
-     3.3
-    ],
-    [
-     "Grist, the Hunger Tide",
-     85,
-     1.1
-    ],
-    [
-     "Sylvan Safekeeper",
-     85,
-     1.5
-    ],
-    [
-     "Boseiju, Who Endures",
-     85,
-     1.4
-    ],
-    [
-     "Once Upon a Time",
-     82,
-     2.9
-    ],
-    [
-     "Green Sun's Zenith",
-     82,
-     3.7
-    ],
-    [
-     "Ba Sing Se",
-     79,
-     1
-    ],
-    [
-     "Gaea's Cradle",
-     76,
-     2.4
-    ],
-    [
-     "Ignoble Hierarch",
-     76,
-     3.8
-    ],
-    [
-     "Misty Rainforest",
-     73,
-     2.3
-    ],
-    [
-     "Thoughtseize",
-     61,
-     3.5
-    ],
-    [
-     "Underground Mortuary",
-     61,
-     1
-    ],
-    [
-     "Craterhoof Behemoth",
-     58,
-     1
-    ],
-    [
-     "Natural Order",
-     58,
-     3.3
-    ]
-   ],
-   "lists": 33,
-   "conv": [
-    0.6,
-    0.8,
-    6
-   ],
-   "prev": 0.5
-  },
-  {
-   "id": "legacy-naya-stompy",
-   "name": "Naya Stompy",
-   "share": 0.4,
-   "tier": 2,
-   "count": 31,
-   "title": "kozz27 · Legacy League (5-0)",
-   "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-1411321#deck_kozz27",
-   "main": [
-    "4 Ancient Tomb",
-    "4 Anointed Peacekeeper",
-    "4 Cavern of Souls",
-    "4 Caves of Chaos Adventurer",
-    "4 Chancellor of the Annex",
-    "1 Chrome Mox",
-    "4 City of Traitors",
-    "4 Elvish Spirit Guide",
-    "1 Forest",
-    "2 Forth Eorlingas!",
-    "2 Karakas",
-    "4 Lotus Petal",
-    "1 Mountain",
-    "2 Once Upon a Time",
-    "1 Plains",
-    "4 Seasoned Dungeoneer",
-    "4 Simian Spirit Guide",
-    "4 Undermountain Adventurer",
-    "4 Voice of Victory",
-    "2 Witch Enchanter"
-   ],
-   "side": [
-    "3 Fury",
-    "4 Karn, the Great Creator",
-    "1 Liquimetal Coating",
-    "3 Pyrokinesis",
-    "4 Trinisphere"
-   ],
-   "history": [
-    1.2,
-    0.7,
-    0.3,
-    0.5,
-    0.7,
-    0.3,
-    0.2,
-    0.7,
-    0.2,
-    0.3,
-    0.8,
-    0.7
-   ],
-   "field": [
-    32,
-    31,
-    0
-   ],
-   "mu": [
-    [
-     "Dimir Hogaak",
-     2,
-     2,
-     0
-    ],
-    [
-     "Lands",
-     1,
-     2,
-     0
-    ],
-    [
-     "Doomsday",
-     1,
-     3,
-     0
-    ],
-    [
-     "Beanstalk Control",
-     2,
-     3,
-     0
-    ],
-    [
-     "Sewer - Cam Combo",
-     0,
-     3,
-     0
-    ],
-    [
-     "Blue Artifacts",
-     0,
-     3,
-     0
-    ],
-    [
-     "Omni - Tell",
-     2,
-     2,
-     0
-    ]
-   ],
-   "metaWr": null,
-   "core": [
-    [
-     "Ancient Tomb",
-     4
-    ],
-    [
-     "Cavern of Souls",
-     4
-    ],
-    [
-     "Caves of Chaos Adventurer",
-     4
-    ],
-    [
-     "Lotus Petal",
-     4
-    ],
-    [
-     "Seasoned Dungeoneer",
-     4
-    ],
-    [
-     "Simian Spirit Guide",
-     4
-    ],
-    [
-     "Undermountain Adventurer",
-     4
-    ],
-    [
-     "City of Traitors",
-     4
-    ],
-    [
-     "Elvish Spirit Guide",
-     4
-    ],
-    [
-     "Once Upon a Time",
-     2
-    ],
-    [
-     "Chrome Mox",
-     1
-    ],
-    [
-     "Karakas",
-     1
-    ],
-    [
-     "Forest",
-     1
-    ],
-    [
-     "Mountain",
-     1
-    ],
-    [
-     "Plains",
-     1
-    ]
-   ],
-   "flex": [
-    [
-     "Chancellor of the Annex",
-     87,
-     4
-    ],
-    [
-     "Chalice of the Void",
-     84,
-     4
-    ],
-    [
-     "Trinisphere",
-     74,
-     4
-    ],
-    [
-     "Forth Eorlingas!",
-     68,
-     2.8
-    ],
-    [
-     "Eldrazi Confluence",
-     58,
-     1.9
-    ],
-    [
-     "Broadside Bombardiers",
-     52,
-     1.6
-    ]
-   ],
-   "lists": 31,
-   "conv": [
-    0.7,
-    0.7,
-    5
-   ],
-   "prev": 0.4
   },
   {
    "id": "legacy-post",
@@ -15864,7 +15836,7 @@
     "1 Tormod's Crypt"
    ],
    "history": [
-    0.8,
+    0.9,
     0.9,
     0.8,
     0.2,
@@ -15908,12 +15880,6 @@
      0
     ],
     [
-     "Beanstalk Control",
-     1,
-     2,
-     2
-    ],
-    [
      "Sneak and Show",
      2,
      5,
@@ -15924,6 +15890,12 @@
      1,
      4,
      0
+    ],
+    [
+     "Beanstalk Control",
+     1,
+     2,
+     2
     ],
     [
      "Jeskai Midrange",
@@ -16102,7 +16074,7 @@
    "name": "Creative combo",
    "share": 0.4,
    "tier": 2,
-   "count": 27,
+   "count": 26,
    "title": "Kilian Cooley · Charlotte Legacy League Season 4 Week 11 (4th Place)",
    "url": "https://melee.gg/Decklist/View/04a0c809-cc48-4e3d-9579-b5200174fe91",
    "main": [
@@ -16157,7 +16129,7 @@
    ],
    "field": [
     55,
-    49,
+    48,
     6
    ],
    "mu": [
@@ -16186,12 +16158,6 @@
      0
     ],
     [
-     "Beanstalk Control",
-     1,
-     5,
-     0
-    ],
-    [
      "Eldrazi",
      3,
      1,
@@ -16201,6 +16167,12 @@
      "Sneak and Show",
      3,
      1,
+     0
+    ],
+    [
+     "Beanstalk Control",
+     1,
+     5,
      0
     ],
     [
@@ -16316,12 +16288,12 @@
    "flex": [
     [
      "Mountain",
-     85,
+     88,
      1.1
     ],
     [
      "Petrified Hamlet",
-     85,
+     88,
      3.3
     ],
     [
@@ -16331,291 +16303,37 @@
     ],
     [
      "Etali, Primal Conqueror",
-     74,
+     73,
      1
     ],
     [
      "Taiga",
-     67,
-     1.4
+     65,
+     1.3
     ],
     [
      "Emergent Ultimatum",
-     48,
+     50,
      2.1
     ],
     [
      "Forest",
-     48,
+     50,
      1
     ]
    ],
-   "lists": 27,
+   "lists": 26,
    "conv": [
     0.3,
-    0.3,
-    2
-   ],
-   "prev": 0.4
-  },
-  {
-   "id": "legacy-loam-pox",
-   "name": "Loam Pox",
-   "share": 0.4,
-   "tier": 2,
-   "count": 25,
-   "title": "Didackith · Legacy League (5-0)",
-   "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-1411321#deck_Didackith",
-   "main": [
-    "2 Bayou",
-    "2 Boseiju, Who Endures",
-    "4 Eumidian Hatchery",
-    "1 Fatal Push",
-    "1 Forest",
-    "1 Ghost Quarter",
-    "2 Grist, the Hunger Tide",
-    "2 Hogaak, Arisen Necropolis",
-    "1 Karakas",
-    "3 Life from the Loam",
-    "4 Malevolent Rumble",
-    "4 Mox Diamond",
-    "1 Nihil Spellbomb",
-    "4 Orcish Bowmasters",
-    "1 Pithing Needle",
-    "1 Skateboard",
-    "4 Smallpox",
-    "2 Swamp",
-    "4 Thoughtseize",
-    "1 Underground Mortuary",
-    "4 Urza's Saga",
-    "4 Verdant Catacombs",
-    "4 Wasteland",
-    "3 Witherbloom Command"
-   ],
-   "side": [
-    "2 Barrowgoyf",
-    "2 Damping Sphere",
-    "2 Fatal Push",
-    "2 Force of Vigor",
-    "1 Haywire Mite",
-    "4 Leyline of the Void",
-    "2 Massacre"
-   ],
-   "history": [
-    0,
-    0.2,
-    0.6,
-    0.3,
-    0.3,
-    0,
-    0.2,
-    0.5,
-    0.2,
-    0.3,
-    1.1,
-    0.7
-   ],
-   "field": [
-    29,
-    52,
-    2
-   ],
-   "mu": [
-    [
-     "Dimir Hogaak",
-     1,
-     4,
-     0
-    ],
-    [
-     "Lands",
-     0,
-     4,
-     0
-    ],
-    [
-     "Doomsday",
-     1,
-     2,
-     0
-    ],
-    [
-     "Aluren",
-     3,
-     2,
-     0
-    ],
-    [
-     "Beanstalk Control",
-     3,
-     2,
-     0
-    ],
-    [
-     "Sneak and Show",
-     0,
-     4,
-     0
-    ],
-    [
-     "Sewer - Cam Combo",
-     2,
-     1,
-     0
-    ],
-    [
-     "Tron",
-     2,
-     4,
-     0
-    ],
-    [
-     "Izzet Delver",
-     3,
-     5,
-     0
-    ],
-    [
-     "Elves",
-     2,
-     1,
-     0
-    ],
-    [
-     "TES",
-     1,
-     2,
-     0
-    ]
-   ],
-   "metaWr": null,
-   "core": [
-    [
-     "Verdant Catacombs",
-     4
-    ],
-    [
-     "Smallpox",
-     4
-    ],
-    [
-     "Thoughtseize",
-     4
-    ],
-    [
-     "Urza's Saga",
-     4
-    ],
-    [
-     "Wasteland",
-     4
-    ],
-    [
-     "Eumidian Hatchery",
-     4
-    ],
-    [
-     "Orcish Bowmasters",
-     4
-    ],
-    [
-     "Life from the Loam",
-     3
-    ],
-    [
-     "Bayou",
-     2
-    ],
-    [
-     "Boseiju, Who Endures",
-     2
-    ],
-    [
-     "Swamp",
-     2
-    ],
-    [
-     "Ghost Quarter",
-     1
-    ],
-    [
-     "Forest",
-     1
-    ],
-    [
-     "Underground Mortuary",
-     1
-    ]
-   ],
-   "flex": [
-    [
-     "Mox Diamond",
-     88,
-     3.9
-    ],
-    [
-     "Nihil Spellbomb",
-     88,
-     1
-    ],
-    [
-     "Pithing Needle",
-     88,
-     1
-    ],
-    [
-     "Grist, the Hunger Tide",
-     84,
-     1.8
-    ],
-    [
-     "Hogaak, Arisen Necropolis",
-     80,
-     2
-    ],
-    [
-     "Karakas",
-     76,
-     1
-    ],
-    [
-     "Witherbloom Command",
-     72,
-     2.5
-    ],
-    [
-     "Malevolent Rumble",
-     68,
-     3.4
-    ],
-    [
-     "Skateboard",
-     68,
-     1
-    ],
-    [
-     "Witherbloom Charm",
-     48,
-     1.8
-    ],
-    [
-     "Fatal Push",
-     48,
-     1.3
-    ]
-   ],
-   "lists": 25,
-   "conv": [
-    0.3,
-    0.3,
-    2
+    0.1,
+    1
    ],
    "prev": 0.4
   },
   {
    "id": "legacy-sultai-reanimator",
    "name": "Sultai Reanimator",
-   "share": 0.3,
+   "share": 0.4,
    "tier": 2,
    "count": 24,
    "title": "maytwer · Legacy Challenge 16 (5th Place)",
@@ -16825,6 +16543,270 @@
     0.7,
     0.8,
     6
+   ],
+   "prev": 0.3
+  },
+  {
+   "id": "legacy-loam-pox",
+   "name": "Loam Pox",
+   "share": 0.4,
+   "tier": 2,
+   "count": 24,
+   "title": "Didackith · Legacy League (5-0)",
+   "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-1411321#deck_Didackith",
+   "main": [
+    "2 Bayou",
+    "2 Boseiju, Who Endures",
+    "4 Eumidian Hatchery",
+    "1 Fatal Push",
+    "1 Forest",
+    "1 Ghost Quarter",
+    "2 Grist, the Hunger Tide",
+    "2 Hogaak, Arisen Necropolis",
+    "1 Karakas",
+    "3 Life from the Loam",
+    "4 Malevolent Rumble",
+    "4 Mox Diamond",
+    "1 Nihil Spellbomb",
+    "4 Orcish Bowmasters",
+    "1 Pithing Needle",
+    "1 Skateboard",
+    "4 Smallpox",
+    "2 Swamp",
+    "4 Thoughtseize",
+    "1 Underground Mortuary",
+    "4 Urza's Saga",
+    "4 Verdant Catacombs",
+    "4 Wasteland",
+    "3 Witherbloom Command"
+   ],
+   "side": [
+    "2 Barrowgoyf",
+    "2 Damping Sphere",
+    "2 Fatal Push",
+    "2 Force of Vigor",
+    "1 Haywire Mite",
+    "4 Leyline of the Void",
+    "2 Massacre"
+   ],
+   "history": [
+    0,
+    0.2,
+    0.6,
+    0.3,
+    0.3,
+    0,
+    0.2,
+    0.5,
+    0.2,
+    0.3,
+    1.1,
+    0.7
+   ],
+   "field": [
+    26,
+    49,
+    2
+   ],
+   "mu": [
+    [
+     "Dimir Hogaak",
+     1,
+     4,
+     0
+    ],
+    [
+     "Lands",
+     0,
+     3,
+     0
+    ],
+    [
+     "Doomsday",
+     1,
+     2,
+     0
+    ],
+    [
+     "Aluren",
+     2,
+     1,
+     0
+    ],
+    [
+     "Sneak and Show",
+     0,
+     4,
+     0
+    ],
+    [
+     "Beanstalk Control",
+     3,
+     1,
+     0
+    ],
+    [
+     "Sewer - Cam Combo",
+     2,
+     1,
+     0
+    ],
+    [
+     "Tron",
+     2,
+     4,
+     0
+    ],
+    [
+     "Izzet Delver",
+     3,
+     5,
+     0
+    ],
+    [
+     "Elves",
+     2,
+     1,
+     0
+    ],
+    [
+     "TES",
+     1,
+     2,
+     0
+    ]
+   ],
+   "metaWr": null,
+   "core": [
+    [
+     "Verdant Catacombs",
+     4
+    ],
+    [
+     "Smallpox",
+     4
+    ],
+    [
+     "Thoughtseize",
+     4
+    ],
+    [
+     "Urza's Saga",
+     4
+    ],
+    [
+     "Wasteland",
+     4
+    ],
+    [
+     "Eumidian Hatchery",
+     4
+    ],
+    [
+     "Orcish Bowmasters",
+     4
+    ],
+    [
+     "Life from the Loam",
+     3
+    ],
+    [
+     "Bayou",
+     2
+    ],
+    [
+     "Boseiju, Who Endures",
+     2
+    ],
+    [
+     "Swamp",
+     2
+    ],
+    [
+     "Ghost Quarter",
+     1
+    ],
+    [
+     "Forest",
+     1
+    ],
+    [
+     "Underground Mortuary",
+     1
+    ]
+   ],
+   "flex": [
+    [
+     "Mox Diamond",
+     88,
+     3.9
+    ],
+    [
+     "Nihil Spellbomb",
+     88,
+     1
+    ],
+    [
+     "Pithing Needle",
+     88,
+     1
+    ],
+    [
+     "Grist, the Hunger Tide",
+     83,
+     1.8
+    ],
+    [
+     "Hogaak, Arisen Necropolis",
+     83,
+     2
+    ],
+    [
+     "Karakas",
+     79,
+     1
+    ],
+    [
+     "Witherbloom Command",
+     75,
+     2.5
+    ],
+    [
+     "Skateboard",
+     71,
+     1
+    ],
+    [
+     "Malevolent Rumble",
+     67,
+     3.5
+    ],
+    [
+     "Fatal Push",
+     50,
+     1.3
+    ],
+    [
+     "Witherbloom Charm",
+     46,
+     1.7
+    ],
+    [
+     "Barrowgoyf",
+     25,
+     2.3
+    ],
+    [
+     "Mole Man, Moloid Master",
+     25,
+     1.2
+    ]
+   ],
+   "lists": 24,
+   "conv": [
+    0.3,
+    0.3,
+    2
    ],
    "prev": 0.4
   },
@@ -17146,12 +17128,6 @@
      0
     ],
     [
-     "Beanstalk Control",
-     0,
-     2,
-     2
-    ],
-    [
      "Eldrazi",
      5,
      0,
@@ -17162,6 +17138,12 @@
      1,
      4,
      0
+    ],
+    [
+     "Beanstalk Control",
+     0,
+     2,
+     2
     ],
     [
      "Death & Taxes",
@@ -17492,198 +17474,9 @@
    ],
    "lists": 19,
    "conv": [
-    0.3,
+    0.4,
     0.4,
     3
-   ],
-   "prev": 0.3
-  },
-  {
-   "id": "legacy-burn",
-   "name": "Burn",
-   "share": 0.3,
-   "tier": 2,
-   "count": 19,
-   "title": "HubVet · 12 Etapa Legacy Sul de Minas - Cabala Games (5th Place)",
-   "url": "https://melee.gg/Decklist/View/3ae4f2d6-feea-42dc-b2a5-b507016b9d4a",
-   "main": [
-    "4 Goblin Guide",
-    "4 Chain Lightning",
-    "4 Price of Progress",
-    "4 Lightning Bolt",
-    "18 Mountain",
-    "2 Eidolon of the Great Revel",
-    "4 Fireblast",
-    "4 Skewer the Critics",
-    "4 Rift Bolt",
-    "4 Monastery Swiftspear",
-    "4 Boltwave",
-    "4 Lava Spike"
-   ],
-   "side": [],
-   "history": [
-    0.4,
-    0.9,
-    0.3,
-    0.3,
-    0.4,
-    0.2,
-    0,
-    0.5,
-    0.2,
-    0.2,
-    0.3,
-    0.6
-   ],
-   "field": [
-    20,
-    50,
-    0
-   ],
-   "mu": [
-    [
-     "Dimir Hogaak",
-     3,
-     5,
-     0
-    ],
-    [
-     "Lands",
-     1,
-     2,
-     0
-    ],
-    [
-     "Sneak and Show",
-     1,
-     2,
-     0
-    ],
-    [
-     "Jeskai Midrange",
-     0,
-     3,
-     0
-    ],
-    [
-     "Death & Taxes",
-     0,
-     3,
-     0
-    ],
-    [
-     "Tron",
-     2,
-     2,
-     0
-    ],
-    [
-     "Boros Energy",
-     0,
-     4,
-     0
-    ],
-    [
-     "Izzet Delver",
-     2,
-     2,
-     0
-    ],
-    [
-     "Dimir Tempo",
-     1,
-     2,
-     0
-    ]
-   ],
-   "metaWr": null,
-   "core": [
-    [
-     "Mountain",
-     13
-    ],
-    [
-     "Lightning Bolt",
-     4
-    ],
-    [
-     "Monastery Swiftspear",
-     4
-    ],
-    [
-     "Price of Progress",
-     4
-    ],
-    [
-     "Chain Lightning",
-     4
-    ],
-    [
-     "Lava Spike",
-     4
-    ],
-    [
-     "Fireblast",
-     3
-    ]
-   ],
-   "flex": [
-    [
-     "Goblin Guide",
-     79,
-     4
-    ],
-    [
-     "Boltwave",
-     79,
-     3.5
-    ],
-    [
-     "Eidolon of the Great Revel",
-     79,
-     3.5
-    ],
-    [
-     "Rift Bolt",
-     68,
-     3.4
-    ],
-    [
-     "Skewer the Critics",
-     68,
-     3.2
-    ],
-    [
-     "Bloodstained Mire",
-     42,
-     3.1
-    ],
-    [
-     "Roiling Vortex",
-     37,
-     2
-    ],
-    [
-     "Arid Mesa",
-     37,
-     2.3
-    ],
-    [
-     "Scalding Tarn",
-     32,
-     2.7
-    ],
-    [
-     "Hexing Squelcher",
-     26,
-     2.6
-    ]
-   ],
-   "lists": 19,
-   "conv": [
-    0.2,
-    0.1,
-    1
    ],
    "prev": 0.3
   },
@@ -17779,12 +17572,6 @@
      0
     ],
     [
-     "Beanstalk Control",
-     1,
-     2,
-     2
-    ],
-    [
      "Eldrazi",
      0,
      3,
@@ -17795,6 +17582,12 @@
      2,
      1,
      0
+    ],
+    [
+     "Beanstalk Control",
+     1,
+     2,
+     2
     ],
     [
      "Azorius Midrange",
@@ -17953,269 +17746,193 @@
    "prev": 0.3
   },
   {
-   "id": "legacy-jeskai-control",
-   "name": "Jeskai Control",
+   "id": "legacy-burn",
+   "name": "Burn",
    "share": 0.3,
    "tier": 2,
    "count": 18,
-   "title": "morpheus38 · Legacy Challenge 16 (3rd Place)",
-   "url": "https://www.mtgo.com/decklist/legacy-challenge-16-2026-12-1612862797#deck_morpheus38",
+   "title": "HubVet · 12 Etapa Legacy Sul de Minas - Cabala Games (5th Place)",
+   "url": "https://melee.gg/Decklist/View/3ae4f2d6-feea-42dc-b2a5-b507016b9d4a",
    "main": [
-    "1 Arid Mesa",
-    "4 Brainstorm",
-    "4 Flooded Strand",
-    "3 Flow State",
-    "2 Force of Negation",
-    "4 Force of Will",
-    "2 Forth Eorlingas!",
-    "3 Island",
-    "1 Jace, the Mind Sculptor",
-    "1 Karakas",
-    "4 Lórien Revealed",
-    "1 Meticulous Archive",
-    "1 Mountain",
-    "2 Phlage, Titan of Fire's Fury",
-    "2 Plains",
-    "1 Plateau",
-    "1 Prismatic Ending",
-    "2 Prismatic Vista",
-    "3 Snapcaster Mage",
-    "4 Swords to Plowshares",
-    "2 Teferi, Time Raveler",
-    "2 Tundra",
-    "4 Tune the Narrative",
-    "2 Volcanic Island",
-    "4 Wrath of the Skies"
+    "4 Goblin Guide",
+    "4 Chain Lightning",
+    "4 Price of Progress",
+    "4 Lightning Bolt",
+    "18 Mountain",
+    "2 Eidolon of the Great Revel",
+    "4 Fireblast",
+    "4 Skewer the Critics",
+    "4 Rift Bolt",
+    "4 Monastery Swiftspear",
+    "4 Boltwave",
+    "4 Lava Spike"
    ],
-   "side": [
-    "4 Consign to Memory",
-    "1 From the Ashes",
-    "2 Hydroblast",
-    "2 Price of Freedom",
-    "2 Pyroblast",
-    "1 Red Elemental Blast",
-    "2 Surgical Extraction",
-    "1 The Wandering Emperor"
-   ],
+   "side": [],
    "history": [
     0.4,
-    0,
-    0.2,
+    0.9,
     0.3,
-    0.1,
-    0,
-    0,
-    0.2,
     0.3,
     0.4,
+    0.2,
+    0,
+    0.5,
+    0.2,
+    0.2,
     0.3,
-    0.7
+    0.6
    ],
    "field": [
-    40,
-    30,
-    12
+    20,
+    50,
+    0
    ],
    "mu": [
     [
      "Dimir Hogaak",
-     2,
-     6,
+     3,
+     5,
      0
     ],
     [
      "Lands",
-     4,
      1,
-     2
-    ],
-    [
-     "Doomsday",
-     0,
-     5,
+     2,
      0
     ],
     [
-     "Aluren",
-     3,
-     0,
-     0
-    ],
-    [
-     "Beanstalk Control",
-     3,
+     "Sneak and Show",
      1,
-     2
+     2,
+     0
     ],
     [
      "Jeskai Midrange",
-     5,
-     1,
+     0,
+     3,
      0
     ],
     [
-     "Azorius Midrange",
-     4,
-     1,
-     0
-    ],
-    [
-     "Sewer - Cam Combo",
-     2,
-     1,
+     "Death & Taxes",
+     0,
+     3,
      0
     ],
     [
      "Tron",
-     1,
+     2,
      2,
      0
     ],
     [
      "Boros Energy",
-     2,
-     1,
+     0,
+     4,
      0
     ],
     [
-     "Elves",
-     1,
-     0,
-     2
+     "Izzet Delver",
+     2,
+     2,
+     0
     ],
     [
-     "Grixis Reanimator",
-     2,
+     "Dimir Tempo",
      1,
+     2,
      0
     ]
    ],
-   "metaWr": 49,
+   "metaWr": null,
    "core": [
     [
-     "Brainstorm",
+     "Mountain",
+     12
+    ],
+    [
+     "Lightning Bolt",
      4
     ],
     [
-     "Flooded Strand",
+     "Monastery Swiftspear",
      4
     ],
     [
-     "Force of Will",
+     "Price of Progress",
      4
     ],
     [
-     "Swords to Plowshares",
+     "Chain Lightning",
      4
     ],
     [
-     "Island",
+     "Lava Spike",
+     4
+    ],
+    [
+     "Fireblast",
      3
-    ],
-    [
-     "Teferi, Time Raveler",
-     2
-    ],
-    [
-     "Force of Negation",
-     2
-    ],
-    [
-     "Plains",
-     2
-    ],
-    [
-     "Tundra",
-     2
-    ],
-    [
-     "Volcanic Island",
-     2
-    ],
-    [
-     "Prismatic Ending",
-     2
     ]
    ],
    "flex": [
     [
-     "Forth Eorlingas!",
-     89,
-     1.8
+     "Goblin Guide",
+     78,
+     4
     ],
     [
-     "Prismatic Vista",
-     89,
-     2.4
+     "Boltwave",
+     78,
+     3.4
     ],
     [
-     "Flow State",
-     89,
+     "Eidolon of the Great Revel",
+     78,
+     3.5
+    ],
+    [
+     "Rift Bolt",
+     67,
      3.3
     ],
     [
-     "Mountain",
-     89,
-     1
-    ],
-    [
-     "Lórien Revealed",
-     89,
-     3.8
-    ],
-    [
-     "Snapcaster Mage",
-     78,
-     2.9
-    ],
-    [
-     "Tune the Narrative",
-     78,
-     4
-    ],
-    [
-     "The Theorist, Jace Beleren",
-     78,
-     1.3
-    ],
-    [
-     "Meticulous Archive",
-     78,
-     1.1
-    ],
-    [
-     "Wrath of the Skies",
-     78,
-     4
-    ],
-    [
-     "Karakas",
-     72,
-     1
-    ],
-    [
-     "Phlage, Titan of Fire's Fury",
+     "Skewer the Critics",
      67,
-     1.8
+     3.2
     ],
     [
-     "Plateau",
-     67,
-     1
+     "Bloodstained Mire",
+     44,
+     3.1
+    ],
+    [
+     "Roiling Vortex",
+     39,
+     2
     ],
     [
      "Arid Mesa",
-     61,
-     1
+     39,
+     2.3
+    ],
+    [
+     "Scalding Tarn",
+     33,
+     2.7
+    ],
+    [
+     "Hexing Squelcher",
+     28,
+     2.6
     ]
    ],
    "lists": 18,
    "conv": [
-    0.3,
-    0.4,
-    3
+    0.2,
+    0.1,
+    1
    ],
-   "prev": null
+   "prev": 0.3
   },
   {
    "id": "legacy-rea-show",
@@ -18293,12 +18010,6 @@
      2
     ],
     [
-     "Beanstalk Control",
-     2,
-     4,
-     0
-    ],
-    [
      "Eldrazi",
      3,
      3,
@@ -18308,6 +18019,12 @@
      "Sneak and Show",
      1,
      2,
+     0
+    ],
+    [
+     "Beanstalk Control",
+     2,
+     4,
      0
     ],
     [
@@ -18479,6 +18196,258 @@
     2
    ],
    "prev": 0.3
+  },
+  {
+   "id": "legacy-azorius-stoneblade",
+   "name": "Azorius Stoneblade",
+   "share": 0.3,
+   "tier": 2,
+   "count": 17,
+   "title": "faustosouza · Legacy League (5-0)",
+   "url": "https://www.mtgo.com/decklist/legacy-league-2026-12-0711321#deck_faustosouza",
+   "main": [
+    "2 Arid Mesa",
+    "4 Brainstorm",
+    "2 Erode",
+    "4 Flooded Strand",
+    "1 Force of Negation",
+    "4 Force of Will",
+    "2 Island",
+    "1 Kaldra Compleat",
+    "1 Karakas",
+    "1 Meteor Sword",
+    "1 Meticulous Archive",
+    "2 Misty Rainforest",
+    "4 Phelia, Exuberant Shepherd",
+    "1 Plains",
+    "4 Ponder",
+    "1 Pre-War Formalwear",
+    "2 Prismatic Ending",
+    "4 Quantum Riddler",
+    "1 Snow-Covered Plains",
+    "4 Stoneforge Mystic",
+    "4 Swords to Plowshares",
+    "4 Tamiyo, Inquisitive Student",
+    "2 Tundra",
+    "4 Wasteland"
+   ],
+   "side": [
+    "1 Batterskull",
+    "1 Celestial Purge",
+    "2 Consign to Memory",
+    "1 Force of Negation",
+    "2 Lavinia, Azorius Renegade",
+    "1 Lion Sash",
+    "2 Rest in Peace",
+    "1 Stony Silence",
+    "2 Winter Moon",
+    "2 Wrath of the Skies"
+   ],
+   "history": [
+    0,
+    0.2,
+    0.5,
+    0.2,
+    0.3,
+    0.2,
+    0,
+    0.2,
+    0.4,
+    0.1,
+    0.5,
+    0.4
+   ],
+   "field": [
+    25,
+    44,
+    10
+   ],
+   "mu": [
+    [
+     "Dimir Hogaak",
+     2,
+     1,
+     2
+    ],
+    [
+     "Lands",
+     2,
+     5,
+     0
+    ],
+    [
+     "Eldrazi",
+     1,
+     2,
+     0
+    ],
+    [
+     "Beanstalk Control",
+     2,
+     2,
+     0
+    ],
+    [
+     "Azorius Midrange",
+     1,
+     2,
+     0
+    ],
+    [
+     "Sewer - Cam Combo",
+     1,
+     3,
+     0
+    ],
+    [
+     "Death & Taxes",
+     1,
+     2,
+     2
+    ],
+    [
+     "Tron",
+     1,
+     3,
+     0
+    ],
+    [
+     "Izzet Delver",
+     1,
+     2,
+     0
+    ],
+    [
+     "Boros Energy",
+     2,
+     1,
+     0
+    ],
+    [
+     "Dredge",
+     3,
+     0,
+     0
+    ]
+   ],
+   "metaWr": null,
+   "core": [
+    [
+     "Brainstorm",
+     4
+    ],
+    [
+     "Flooded Strand",
+     4
+    ],
+    [
+     "Force of Will",
+     4
+    ],
+    [
+     "Swords to Plowshares",
+     4
+    ],
+    [
+     "Stoneforge Mystic",
+     4
+    ],
+    [
+     "Phelia, Exuberant Shepherd",
+     4
+    ],
+    [
+     "Ponder",
+     4
+    ],
+    [
+     "Quantum Riddler",
+     3
+    ],
+    [
+     "Tundra",
+     3
+    ]
+   ],
+   "flex": [
+    [
+     "Tamiyo, Inquisitive Student",
+     88,
+     3.7
+    ],
+    [
+     "Meticulous Archive",
+     88,
+     1.1
+    ],
+    [
+     "Wasteland",
+     88,
+     3.9
+    ],
+    [
+     "Meteor Sword",
+     82,
+     1
+    ],
+    [
+     "Stifle",
+     76,
+     2.8
+    ],
+    [
+     "Batterskull",
+     76,
+     1
+    ],
+    [
+     "Island",
+     76,
+     2.5
+    ],
+    [
+     "Plains",
+     76,
+     1.5
+    ],
+    [
+     "Karakas",
+     76,
+     1
+    ],
+    [
+     "Pre-War Formalwear",
+     59,
+     1
+    ],
+    [
+     "Force of Negation",
+     59,
+     1.5
+    ],
+    [
+     "Erode",
+     53,
+     1.4
+    ],
+    [
+     "Daze",
+     47,
+     2.9
+    ],
+    [
+     "Scalding Tarn",
+     47,
+     2.1
+    ]
+   ],
+   "lists": 17,
+   "conv": [
+    0.3,
+    0,
+    0
+   ],
+   "prev": null
   }
  ]
 }

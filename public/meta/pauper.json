@@ -1,58 +1,12 @@
 {
- "updated": "2026-12-24",
- "prevDate": "2026-12-23",
+ "updated": "2026-12-25",
+ "prevDate": "2026-12-24",
  "source": "MTGODecklistCache",
  "period": "ultimi 2 mesi",
  "sourceNote": "tornei MTGO, melee.gg e CardsRealm",
- "decksAnalyzed": 6786,
+ "decksAnalyzed": 6707,
  "unknownPct": 1,
  "rogue": [
-  {
-   "id": "pauper-rogue-wubr-synthesizer",
-   "name": "WUBR Synthesizer",
-   "rogue": true,
-   "results": 2,
-   "best": "2nd Place",
-   "signature": "Kor Skyfisher",
-   "share": 0.2,
-   "title": "BERNASTORRES · Pauper Challenge 16 (2nd Place)",
-   "url": "https://www.mtgo.com/decklist/pauper-challenge-16-2026-12-1612861786#deck_BERNASTORRES",
-   "main": [
-    "4 Ancient Den",
-    "1 Blood Fountain",
-    "3 Cryogen Relic",
-    "4 Dispatch",
-    "1 Drossforge Bridge",
-    "4 Experimental Synthesizer",
-    "4 Giant's Boulder",
-    "4 Glint Hawk",
-    "1 Goldmire Bridge",
-    "3 Great Furnace",
-    "4 Kor Skyfisher",
-    "3 Krark-Clan Shaman",
-    "1 Makeshift Munitions",
-    "1 Mistvault Bridge",
-    "2 Nihil Spellbomb",
-    "2 Razortide Bridge",
-    "4 Refurbished Familiar",
-    "1 Rustvale Bridge",
-    "3 Seat of the Synod",
-    "1 Silverbluff Bridge",
-    "4 Thoughtcast",
-    "2 Toxin Analysis",
-    "3 Vault of Whispers"
-   ],
-   "side": [
-    "1 Electrickery",
-    "2 Extract a Confession",
-    "4 Hydroblast",
-    "2 Navigator's Compass",
-    "1 Nihil Spellbomb",
-    "2 Pyroblast",
-    "2 Red Elemental Blast",
-    "1 Vandalblast"
-   ]
-  },
   {
    "id": "pauper-rogue-infect",
    "name": "Infect",
@@ -514,6 +468,39 @@
     "4 Weather the Storm",
     "2 Arms of Hadar"
    ]
+  },
+  {
+   "id": "pauper-rogue-black-burn",
+   "name": "Black Burn",
+   "rogue": true,
+   "results": 1,
+   "best": "4th Place",
+   "signature": "Prickly Boggart",
+   "share": 0.1,
+   "title": "Super_Pentelho · Empanadillahumana's Friday Pauper League 12 (4th Place)",
+   "url": "https://mtg.cardsrealm.com/en-us/decks/ojdd-black-rogues",
+   "main": [
+    "18 Swamp",
+    "4 Changeling Outcast",
+    "4 Night Market Lookout",
+    "4 Prickly Boggart",
+    "2 Hopeless Nightmare",
+    "4 Okiba Reckoner Raid",
+    "4 Vampire's Kiss",
+    "4 Sovereign's Bite",
+    "4 Tyrant's Choice",
+    "4 Soul Reap",
+    "4 Morsel Theft",
+    "4 Village Rites"
+   ],
+   "side": [
+    "2 Fourth Bridge Prowler",
+    "2 Cuombajj Witches",
+    "2 Crypt Rats",
+    "2 Divest",
+    "4 Geth's Verdict",
+    "3 Hideous End"
+   ]
   }
  ],
  "historyWeeks": [
@@ -537,7 +524,7 @@
     10,
     7.4,
     [
-     9.5,
+     11.9,
      7.8,
      7.6,
      8.9,
@@ -556,7 +543,7 @@
     13.1,
     10.8,
     [
-     3,
+     2.6,
      4.5,
      5.7,
      7,
@@ -575,7 +562,7 @@
     11.9,
     9.7,
     [
-     9.8,
+     10.9,
      9.5,
      10.5,
      9.7,
@@ -594,7 +581,7 @@
     7.6,
     5.5,
     [
-     3.8,
+     3.6,
      3.9,
      5.1,
      4.5,
@@ -613,7 +600,7 @@
     19.1,
     17.1,
     [
-     17.8,
+     17.6,
      15.5,
      17.6,
      16,
@@ -634,7 +621,7 @@
     9.2,
     12.2,
     [
-     20.5,
+     20.2,
      14.5,
      15,
      12.9,
@@ -653,7 +640,7 @@
     5.6,
     8.4,
     [
-     11.7,
+     11.9,
      10.3,
      8.9,
      9.2,
@@ -672,7 +659,7 @@
     14.3,
     16.9,
     [
-     21.6,
+     22.8,
      17.9,
      19,
      16.8,
@@ -691,7 +678,7 @@
     4.8,
     7.3,
     [
-     15.5,
+     16.6,
      8.6,
      9.3,
      8.5,
@@ -710,7 +697,7 @@
     14.6,
     17,
     [
-     12.5,
+     12.4,
      9,
      14,
      13.3,
@@ -729,7 +716,7 @@
     5.5,
     7.8,
     [
-     17.4,
+     19.7,
      10.4,
      12.2,
      9.8,
@@ -748,7 +735,7 @@
     10.8,
     12.9,
     [
-     8,
+     7.8,
      10.9,
      11.8,
      11.1,
@@ -830,14 +817,14 @@
     2.3
    ],
    [
-    "Cast into the Fire",
-    13.4,
-    -1.7
-   ],
-   [
     "Breath Weapon",
     13.4,
     1.6
+   ],
+   [
+    "Cast into the Fire",
+    13.4,
+    -1.7
    ],
    [
     "Weather the Storm",
@@ -873,7 +860,7 @@
    "name": "Red Madness",
    "share": 11.3,
    "tier": 1,
-   "count": 767,
+   "count": 760,
    "title": "EdoardoNessi · IPT - The Pauper Before Christmas (2st Place)",
    "url": "https://melee.gg/Decklist/View/43862e4a-553d-49d8-bf35-b52500bc2d67",
    "main": [
@@ -899,7 +886,7 @@
     "1 Crimson Fleet Commodore"
    ],
    "history": [
-    13.3,
+    13.5,
     11,
     11.4,
     12.6,
@@ -913,9 +900,9 @@
     10.6
    ],
    "field": [
-    1004,
-    979,
-    98
+    999,
+    973,
+    94
    ],
    "mu": [
     [
@@ -926,8 +913,8 @@
     ],
     [
      "Mono Blue Terror",
-     56,
-     64,
+     54,
+     63,
      2
     ],
     [
@@ -939,8 +926,8 @@
     [
      "Red Rally",
      38,
-     88,
-     4
+     86,
+     2
     ],
     [
      "Grixis Affinity",
@@ -949,16 +936,16 @@
      0
     ],
     [
-     "Ruby Storm",
-     34,
-     27,
-     8
-    ],
-    [
      "Elves",
      62,
      29,
      4
+    ],
+    [
+     "Ruby Storm",
+     34,
+     27,
+     8
     ],
     [
      "Esper Affinity",
@@ -992,7 +979,7 @@
     ],
     [
      "Ephemerate Tron",
-     23,
+     22,
      24,
      0
     ],
@@ -1005,13 +992,13 @@
     [
      "Grixis Control",
      21,
-     22,
+     21,
      6
     ],
     [
      "Golgari Garden",
      12,
-     18,
+     17,
      3
     ],
     [
@@ -1019,6 +1006,12 @@
      15,
      8,
      0
+    ],
+    [
+     "Turbo Fog",
+     8,
+     7,
+     5
     ],
     [
      "Gates",
@@ -1033,16 +1026,16 @@
      4
     ],
     [
-     "Turbo Fog",
-     8,
-     7,
-     5
-    ],
-    [
      "Rakdos Madness",
      15,
      8,
      0
+    ],
+    [
+     "Orzhov Midrange",
+     7,
+     6,
+     2
     ],
     [
      "Tireless Tribe",
@@ -1061,12 +1054,6 @@
      13,
      11,
      4
-    ],
-    [
-     "Orzhov Midrange",
-     7,
-     6,
-     2
     ],
     [
      "Mono Black Sacrifice",
@@ -1135,12 +1122,6 @@
      0
     ],
     [
-     "Caw Gates",
-     0,
-     3,
-     0
-    ],
-    [
      "Mono Red Burn",
      3,
      3,
@@ -1165,12 +1146,6 @@
      0
     ],
     [
-     "Burn",
-     2,
-     5,
-     0
-    ],
-    [
      "Cycle Storm",
      6,
      3,
@@ -1180,6 +1155,12 @@
      "Boros Synthesizer",
      6,
      0,
+     0
+    ],
+    [
+     "Caw Gates",
+     0,
+     3,
      0
     ],
     [
@@ -1201,10 +1182,16 @@
      0
     ],
     [
-     "Jeskai Familiars",
+     "Burn",
+     2,
      4,
-     4,
-     2
+     0
+    ],
+    [
+     "WUBR Synthesizer",
+     1,
+     2,
+     0
     ]
    ],
    "metaWr": 49.6,
@@ -1267,11 +1254,11 @@
      2.5
     ]
    ],
-   "lists": 767,
+   "lists": 760,
    "conv": [
     11.6,
-    10.8,
-    147
+    10.9,
+    146
    ],
    "prev": 11.3
   },
@@ -1280,7 +1267,7 @@
    "name": "Dimir Faeries",
    "share": 7.9,
    "tier": 1,
-   "count": 533,
+   "count": 531,
    "title": "Bryanpander · Pauper League (5-0)",
    "url": "https://www.mtgo.com/decklist/pauper-league-2026-12-2011345#deck_Bryanpander",
    "main": [
@@ -1319,7 +1306,7 @@
     "2 Relic of Progenitus"
    ],
    "history": [
-    7.6,
+    8.3,
     4.3,
     6.8,
     6.1,
@@ -1369,16 +1356,16 @@
      4
     ],
     [
-     "Ruby Storm",
-     38,
-     17,
-     4
-    ],
-    [
      "Elves",
      33,
      18,
      10
+    ],
+    [
+     "Ruby Storm",
+     38,
+     17,
+     4
     ],
     [
      "Esper Affinity",
@@ -1435,15 +1422,21 @@
      4
     ],
     [
-     "Gates",
-     11,
-     11,
-     6
-    ],
-    [
      "Jund Midrange",
      9,
      8,
+     6
+    ],
+    [
+     "Turbo Fog",
+     7,
+     8,
+     3
+    ],
+    [
+     "Gates",
+     11,
+     11,
      6
     ],
     [
@@ -1453,16 +1446,16 @@
      0
     ],
     [
-     "Turbo Fog",
-     7,
-     8,
-     3
-    ],
-    [
      "Rakdos Madness",
      4,
      6,
      0
+    ],
+    [
+     "Orzhov Midrange",
+     7,
+     5,
+     4
     ],
     [
      "Tireless Tribe",
@@ -1481,12 +1474,6 @@
      1,
      5,
      2
-    ],
-    [
-     "Orzhov Midrange",
-     7,
-     5,
-     4
     ],
     [
      "Azorius Familiars",
@@ -1561,12 +1548,6 @@
      0
     ],
     [
-     "Caw Gates",
-     2,
-     4,
-     0
-    ],
-    [
      "Mono Red Burn",
      1,
      3,
@@ -1585,12 +1566,6 @@
      2
     ],
     [
-     "Burn",
-     2,
-     1,
-     0
-    ],
-    [
      "Boros Synthesizer",
      1,
      2,
@@ -1603,10 +1578,28 @@
      2
     ],
     [
+     "Caw Gates",
+     2,
+     4,
+     0
+    ],
+    [
      "Grixis Faeries",
      4,
      3,
      4
+    ],
+    [
+     "Burn",
+     2,
+     1,
+     0
+    ],
+    [
+     "WUBR Synthesizer",
+     4,
+     3,
+     0
     ]
    ],
    "metaWr": 50.1,
@@ -1715,10 +1708,10 @@
      2
     ]
    ],
-   "lists": 533,
+   "lists": 531,
    "conv": [
-    8.2,
-    8.8,
+    8.3,
+    9,
     120
    ],
    "prev": 7.9
@@ -1728,7 +1721,7 @@
    "name": "Mono Blue Terror",
    "share": 6.5,
    "tier": 1,
-   "count": 440,
+   "count": 433,
    "title": "mike87 · 4^ TAPPA LEGA PAUPER TREVISO (1st Place)",
    "url": "https://melee.gg/Decklist/View/88155177-9907-49f0-9bbf-b525010e4227",
    "main": [
@@ -1762,7 +1755,7 @@
     "1 Deem Inferior"
    ],
    "history": [
-    5.7,
+    5.2,
     6.4,
     6.8,
     6.8,
@@ -1776,15 +1769,15 @@
     6.4
    ],
    "field": [
-    594,
-    620,
+    587,
+    612,
     85
    ],
    "mu": [
     [
      "Red Madness",
-     64,
-     56,
+     63,
+     54,
      2
     ],
     [
@@ -1856,7 +1849,7 @@
     [
      "Ephemerate Tron",
      12,
-     20,
+     19,
      3
     ],
     [
@@ -1867,14 +1860,14 @@
     ],
     [
      "Grixis Control",
-     12,
-     21,
+     11,
+     20,
      2
     ],
     [
      "Golgari Garden",
      6,
-     6,
+     5,
      2
     ],
     [
@@ -1884,9 +1877,21 @@
      0
     ],
     [
+     "Turbo Fog",
+     5,
+     11,
+     2
+    ],
+    [
      "Gates",
      5,
      16,
+     0
+    ],
+    [
+     "Rakdos Madness",
+     10,
+     3,
      0
     ],
     [
@@ -1896,27 +1901,21 @@
      2
     ],
     [
-     "Turbo Fog",
-     6,
-     11,
-     2
-    ],
-    [
-     "Rakdos Madness",
-     10,
-     3,
-     0
-    ],
-    [
      "Tireless Tribe",
      6,
      4,
      0
     ],
     [
+     "Orzhov Midrange",
+     11,
+     6,
+     0
+    ],
+    [
      "Mono Black Sacrifice",
      12,
-     9,
+     8,
      0
     ],
     [
@@ -1930,12 +1929,6 @@
      14,
      3,
      2
-    ],
-    [
-     "Orzhov Midrange",
-     11,
-     6,
-     0
     ],
     [
      "Jeskai Ephemerate",
@@ -1992,12 +1985,6 @@
      0
     ],
     [
-     "Caw Gates",
-     2,
-     3,
-     0
-    ],
-    [
      "Mono Red Burn",
      4,
      1,
@@ -2046,12 +2033,6 @@
      0
     ],
     [
-     "Burn",
-     3,
-     0,
-     0
-    ],
-    [
      "Petitioners",
      2,
      2,
@@ -2064,13 +2045,19 @@
      0
     ],
     [
-     "Jeskai Familiars",
-     4,
-     4,
+     "Caw Gates",
+     2,
+     1,
+     0
+    ],
+    [
+     "Burn",
+     3,
+     0,
      0
     ]
    ],
-   "metaWr": 47.8,
+   "metaWr": 47.9,
    "core": [
     [
      "Island",
@@ -2116,7 +2103,7 @@
    "flex": [
     [
      "Deem Inferior",
-     80,
+     81,
      2.4
     ],
     [
@@ -2155,10 +2142,10 @@
      2.9
     ]
    ],
-   "lists": 440,
+   "lists": 433,
    "conv": [
     7.2,
-    7,
+    7.1,
     95
    ],
    "prev": 6.5
@@ -2166,7 +2153,7 @@
   {
    "id": "pauper-spy-combo",
    "name": "Spy Combo",
-   "share": 5.7,
+   "share": 5.8,
    "tier": 1,
    "count": 388,
    "title": "Marcello Pasqualini · IPT - The Pauper Before Christmas (3st Place)",
@@ -2204,7 +2191,7 @@
     "1 Flaring Pain"
    ],
    "history": [
-    2.7,
+    2.1,
     5,
     4.7,
     4.4,
@@ -2254,15 +2241,15 @@
      4
     ],
     [
-     "Ruby Storm",
-     15,
-     36,
-     2
-    ],
-    [
      "Elves",
      33,
      35,
+     2
+    ],
+    [
+     "Ruby Storm",
+     15,
+     36,
      2
     ],
     [
@@ -2326,6 +2313,12 @@
      0
     ],
     [
+     "Turbo Fog",
+     5,
+     9,
+     2
+    ],
+    [
      "Gates",
      12,
      8,
@@ -2335,12 +2328,6 @@
      "Mono Blue Faeries",
      14,
      8,
-     2
-    ],
-    [
-     "Turbo Fog",
-     5,
-     9,
      2
     ],
     [
@@ -2354,6 +2341,12 @@
      3,
      10,
      1
+    ],
+    [
+     "Orzhov Midrange",
+     8,
+     2,
+     2
     ],
     [
      "Azorius Familiars",
@@ -2372,12 +2365,6 @@
      6,
      10,
      0
-    ],
-    [
-     "Orzhov Midrange",
-     8,
-     2,
-     2
     ],
     [
      "Jeskai Ephemerate",
@@ -2491,6 +2478,12 @@
      "Petitioners",
      3,
      1,
+     0
+    ],
+    [
+     "WUBR Synthesizer",
+     2,
+     2,
      0
     ]
    ],
@@ -2596,415 +2589,17 @@
    "lists": 388,
    "conv": [
     5,
-    6.2,
+    6.3,
     84
    ],
    "prev": 5.7
-  },
-  {
-   "id": "pauper-red-rally",
-   "name": "Red Rally",
-   "share": 4.3,
-   "tier": 1,
-   "count": 293,
-   "title": "Syns · Pauper League (5-0)",
-   "url": "https://www.mtgo.com/decklist/pauper-league-2026-12-2011345#deck_Syns",
-   "main": [
-    "4 Burning-Tree Emissary",
-    "2 Chain Lightning",
-    "4 Clockwork Percussionist",
-    "4 Galvanic Blast",
-    "4 Goblin Bushwhacker",
-    "4 Goblin Tomb Raider",
-    "4 Great Furnace",
-    "4 Inventor's Axe",
-    "4 K'un-Lun Warrior",
-    "4 Lightning Bolt",
-    "14 Mountain",
-    "4 Rally at the Hornburg",
-    "4 Voldaren Epicure"
-   ],
-   "side": [
-    "2 Cast into the Fire",
-    "2 End the Festivities",
-    "3 Pyroblast",
-    "2 Red Elemental Blast",
-    "3 Relic of Progenitus",
-    "3 Smash to Smithereens"
-   ],
-   "history": [
-    4.2,
-    4.7,
-    4.4,
-    5.2,
-    4.2,
-    4.5,
-    4.5,
-    3.7,
-    5.2,
-    4.9,
-    3.2,
-    2.8
-   ],
-   "field": [
-    486,
-    455,
-    34
-   ],
-   "mu": [
-    [
-     "Red Madness",
-     88,
-     38,
-     4
-    ],
-    [
-     "Dimir Faeries",
-     33,
-     20,
-     2
-    ],
-    [
-     "Mono Blue Terror",
-     31,
-     28,
-     0
-    ],
-    [
-     "Spy Combo",
-     17,
-     50,
-     2
-    ],
-    [
-     "Grixis Affinity",
-     20,
-     17,
-     0
-    ],
-    [
-     "Ruby Storm",
-     11,
-     17,
-     0
-    ],
-    [
-     "Elves",
-     18,
-     17,
-     4
-    ],
-    [
-     "Esper Affinity",
-     16,
-     25,
-     2
-    ],
-    [
-     "White Aggro",
-     11,
-     22,
-     4
-    ],
-    [
-     "Tron",
-     33,
-     17,
-     0
-    ],
-    [
-     "Mardu Midrange",
-     14,
-     23,
-     0
-    ],
-    [
-     "Aura Bogles",
-     10,
-     9,
-     0
-    ],
-    [
-     "Ephemerate Tron",
-     14,
-     12,
-     2
-    ],
-    [
-     "Dimir Control",
-     10,
-     4,
-     0
-    ],
-    [
-     "Grixis Control",
-     8,
-     10,
-     0
-    ],
-    [
-     "Golgari Garden",
-     7,
-     11,
-     2
-    ],
-    [
-     "Jund Midrange",
-     8,
-     6,
-     0
-    ],
-    [
-     "Gates",
-     9,
-     12,
-     0
-    ],
-    [
-     "Mono Blue Faeries",
-     5,
-     11,
-     2
-    ],
-    [
-     "Turbo Fog",
-     3,
-     3,
-     2
-    ],
-    [
-     "Rakdos Madness",
-     9,
-     2,
-     0
-    ],
-    [
-     "Tireless Tribe",
-     1,
-     6,
-     4
-    ],
-    [
-     "Azorius Familiars",
-     6,
-     6,
-     2
-    ],
-    [
-     "Mono Black Sacrifice",
-     5,
-     9,
-     0
-    ],
-    [
-     "Altar Tron",
-     6,
-     4,
-     0
-    ],
-    [
-     "Orzhov Midrange",
-     3,
-     3,
-     0
-    ],
-    [
-     "Jeskai Ephemerate",
-     5,
-     5,
-     0
-    ],
-    [
-     "Gruul Ramp",
-     7,
-     5,
-     0
-    ],
-    [
-     "Gruul Ponza",
-     6,
-     7,
-     0
-    ],
-    [
-     "Golgari Midrange",
-     3,
-     2,
-     0
-    ],
-    [
-     "Izzet Control",
-     2,
-     2,
-     0
-    ],
-    [
-     "Izzet Terror",
-     3,
-     5,
-     0
-    ],
-    [
-     "Dimir Terror",
-     2,
-     1,
-     0
-    ],
-    [
-     "Walls Combo",
-     3,
-     5,
-     0
-    ],
-    [
-     "Caw Gates",
-     2,
-     2,
-     0
-    ],
-    [
-     "WUBR Affinity",
-     3,
-     5,
-     0
-    ],
-    [
-     "Mono Red Burn",
-     3,
-     2,
-     0
-    ],
-    [
-     "Jund Graveyard",
-     2,
-     6,
-     0
-    ],
-    [
-     "Mono White Heroic",
-     4,
-     1,
-     0
-    ],
-    [
-     "Boros Synthesizer",
-     3,
-     1,
-     0
-    ],
-    [
-     "Petitioners",
-     0,
-     2,
-     2
-    ],
-    [
-     "Grixis Faeries",
-     2,
-     3,
-     0
-    ],
-    [
-     "Esper Ephemerate",
-     2,
-     1,
-     0
-    ]
-   ],
-   "metaWr": 51.2,
-   "core": [
-    [
-     "Mountain",
-     14
-    ],
-    [
-     "Lightning Bolt",
-     4
-    ],
-    [
-     "Great Furnace",
-     4
-    ],
-    [
-     "Goblin Tomb Raider",
-     4
-    ],
-    [
-     "Rally at the Hornburg",
-     4
-    ],
-    [
-     "Galvanic Blast",
-     4
-    ],
-    [
-     "Goblin Bushwhacker",
-     4
-    ],
-    [
-     "Burning-Tree Emissary",
-     4
-    ],
-    [
-     "Clockwork Percussionist",
-     4
-    ],
-    [
-     "Voldaren Epicure",
-     4
-    ]
-   ],
-   "flex": [
-    [
-     "Chain Lightning",
-     70,
-     2
-    ],
-    [
-     "Reckless Impulse",
-     58,
-     3.2
-    ],
-    [
-     "Experimental Synthesizer",
-     56,
-     3
-    ],
-    [
-     "Inventor's Axe",
-     47,
-     3.4
-    ],
-    [
-     "Wrenn's Resolve",
-     44,
-     3
-    ],
-    [
-     "Fireblast",
-     38,
-     1.1
-    ],
-    [
-     "End the Festivities",
-     34,
-     1.2
-    ]
-   ],
-   "lists": 293,
-   "conv": [
-    4,
-    5.1,
-    69
-   ],
-   "prev": 4.4
   },
   {
    "id": "pauper-grixis-affinity",
    "name": "Grixis Affinity",
    "share": 4.3,
    "tier": 1,
-   "count": 293,
+   "count": 290,
    "title": "Lorenzo Bachiorri · IPT - The Pauper Before Christmas (1st Place)",
    "url": "https://melee.gg/Decklist/View/81dc9d03-702b-4d08-a2b6-b5240153ae24",
    "main": [
@@ -3037,7 +2632,7 @@
     "2 Negate"
    ],
    "history": [
-    4.2,
+    3.6,
     3.4,
     4.3,
     4.6,
@@ -3051,8 +2646,8 @@
     5
    ],
    "field": [
-    433,
-    496,
+    431,
+    495,
     83
    ],
    "mu": [
@@ -3087,15 +2682,15 @@
      0
     ],
     [
-     "Ruby Storm",
-     12,
-     12,
-     2
-    ],
-    [
      "Elves",
      21,
      31,
+     2
+    ],
+    [
+     "Ruby Storm",
+     12,
+     11,
      2
     ],
     [
@@ -3159,21 +2754,15 @@
      4
     ],
     [
-     "Gates",
-     3,
-     14,
-     0
-    ],
-    [
      "Turbo Fog",
      5,
      2,
      5
     ],
     [
-     "Mono Blue Faeries",
-     2,
-     6,
+     "Gates",
+     3,
+     14,
      0
     ],
     [
@@ -3183,10 +2772,22 @@
      0
     ],
     [
+     "Mono Blue Faeries",
+     2,
+     6,
+     0
+    ],
+    [
      "Tireless Tribe",
      4,
      5,
      4
+    ],
+    [
+     "Orzhov Midrange",
+     4,
+     2,
+     0
     ],
     [
      "Altar Tron",
@@ -3196,7 +2797,7 @@
     ],
     [
      "Mono Black Sacrifice",
-     7,
+     6,
      7,
      2
     ],
@@ -3205,12 +2806,6 @@
      5,
      5,
      2
-    ],
-    [
-     "Orzhov Midrange",
-     4,
-     2,
-     0
     ],
     [
      "Jeskai Ephemerate",
@@ -3226,7 +2821,7 @@
     ],
     [
      "Boros Midrange",
-     3,
+     2,
      3,
      0
     ],
@@ -3267,22 +2862,10 @@
      2
     ],
     [
-     "Caw Gates",
-     2,
-     2,
-     0
-    ],
-    [
      "Jund Graveyard",
      1,
      5,
      2
-    ],
-    [
-     "Burn",
-     2,
-     2,
-     0
     ],
     [
      "Esper Ephemerate",
@@ -3297,7 +2880,19 @@
      0
     ],
     [
-     "Jeskai Familiars",
+     "Caw Gates",
+     2,
+     2,
+     0
+    ],
+    [
+     "Burn",
+     2,
+     2,
+     0
+    ],
+    [
+     "WUBR Synthesizer",
      1,
      2,
      0
@@ -3397,20 +2992,418 @@
      1
     ]
    ],
-   "lists": 293,
+   "lists": 290,
    "conv": [
     4.1,
     3.5,
-    48
+    47
+   ],
+   "prev": 4.3
+  },
+  {
+   "id": "pauper-red-rally",
+   "name": "Red Rally",
+   "share": 4.3,
+   "tier": 1,
+   "count": 287,
+   "title": "Syns · Pauper League (5-0)",
+   "url": "https://www.mtgo.com/decklist/pauper-league-2026-12-2011345#deck_Syns",
+   "main": [
+    "4 Burning-Tree Emissary",
+    "2 Chain Lightning",
+    "4 Clockwork Percussionist",
+    "4 Galvanic Blast",
+    "4 Goblin Bushwhacker",
+    "4 Goblin Tomb Raider",
+    "4 Great Furnace",
+    "4 Inventor's Axe",
+    "4 K'un-Lun Warrior",
+    "4 Lightning Bolt",
+    "14 Mountain",
+    "4 Rally at the Hornburg",
+    "4 Voldaren Epicure"
+   ],
+   "side": [
+    "2 Cast into the Fire",
+    "2 End the Festivities",
+    "3 Pyroblast",
+    "2 Red Elemental Blast",
+    "3 Relic of Progenitus",
+    "3 Smash to Smithereens"
+   ],
+   "history": [
+    3.6,
+    4.7,
+    4.4,
+    5.2,
+    4.2,
+    4.5,
+    4.5,
+    3.7,
+    5.2,
+    4.9,
+    3.2,
+    2.8
+   ],
+   "field": [
+    479,
+    454,
+    30
+   ],
+   "mu": [
+    [
+     "Red Madness",
+     86,
+     38,
+     2
+    ],
+    [
+     "Dimir Faeries",
+     33,
+     20,
+     2
+    ],
+    [
+     "Mono Blue Terror",
+     31,
+     28,
+     0
+    ],
+    [
+     "Spy Combo",
+     17,
+     50,
+     2
+    ],
+    [
+     "Grixis Affinity",
+     20,
+     17,
+     0
+    ],
+    [
+     "Elves",
+     18,
+     17,
+     4
+    ],
+    [
+     "Ruby Storm",
+     10,
+     16,
+     0
+    ],
+    [
+     "Esper Affinity",
+     16,
+     25,
+     2
+    ],
+    [
+     "White Aggro",
+     11,
+     22,
+     4
+    ],
+    [
+     "Tron",
+     33,
+     17,
+     0
+    ],
+    [
+     "Mardu Midrange",
+     14,
+     23,
+     0
+    ],
+    [
+     "Aura Bogles",
+     10,
+     9,
+     0
+    ],
+    [
+     "Dimir Control",
+     10,
+     4,
+     0
+    ],
+    [
+     "Ephemerate Tron",
+     14,
+     12,
+     2
+    ],
+    [
+     "Grixis Control",
+     7,
+     10,
+     0
+    ],
+    [
+     "Golgari Garden",
+     7,
+     11,
+     2
+    ],
+    [
+     "Jund Midrange",
+     8,
+     6,
+     0
+    ],
+    [
+     "Turbo Fog",
+     3,
+     3,
+     2
+    ],
+    [
+     "Gates",
+     9,
+     12,
+     0
+    ],
+    [
+     "Rakdos Madness",
+     9,
+     2,
+     0
+    ],
+    [
+     "Mono Blue Faeries",
+     5,
+     11,
+     0
+    ],
+    [
+     "Tireless Tribe",
+     1,
+     6,
+     4
+    ],
+    [
+     "Orzhov Midrange",
+     3,
+     3,
+     0
+    ],
+    [
+     "Azorius Familiars",
+     6,
+     6,
+     2
+    ],
+    [
+     "Mono Black Sacrifice",
+     4,
+     9,
+     0
+    ],
+    [
+     "Altar Tron",
+     6,
+     4,
+     0
+    ],
+    [
+     "Jeskai Ephemerate",
+     5,
+     5,
+     0
+    ],
+    [
+     "Gruul Ramp",
+     7,
+     5,
+     0
+    ],
+    [
+     "Gruul Ponza",
+     6,
+     7,
+     0
+    ],
+    [
+     "Golgari Midrange",
+     3,
+     2,
+     0
+    ],
+    [
+     "Izzet Control",
+     2,
+     2,
+     0
+    ],
+    [
+     "Izzet Terror",
+     3,
+     5,
+     0
+    ],
+    [
+     "Dimir Terror",
+     2,
+     1,
+     0
+    ],
+    [
+     "Walls Combo",
+     3,
+     5,
+     0
+    ],
+    [
+     "WUBR Affinity",
+     3,
+     5,
+     0
+    ],
+    [
+     "Mono Red Burn",
+     3,
+     2,
+     0
+    ],
+    [
+     "Jund Graveyard",
+     2,
+     6,
+     0
+    ],
+    [
+     "Mono White Heroic",
+     4,
+     1,
+     0
+    ],
+    [
+     "Boros Synthesizer",
+     3,
+     1,
+     0
+    ],
+    [
+     "Petitioners",
+     0,
+     2,
+     2
+    ],
+    [
+     "Grixis Faeries",
+     2,
+     3,
+     0
+    ],
+    [
+     "Caw Gates",
+     1,
+     2,
+     0
+    ],
+    [
+     "Esper Ephemerate",
+     2,
+     1,
+     0
+    ]
+   ],
+   "metaWr": 51.1,
+   "core": [
+    [
+     "Mountain",
+     14
+    ],
+    [
+     "Lightning Bolt",
+     4
+    ],
+    [
+     "Great Furnace",
+     4
+    ],
+    [
+     "Goblin Tomb Raider",
+     4
+    ],
+    [
+     "Rally at the Hornburg",
+     4
+    ],
+    [
+     "Galvanic Blast",
+     4
+    ],
+    [
+     "Goblin Bushwhacker",
+     4
+    ],
+    [
+     "Burning-Tree Emissary",
+     4
+    ],
+    [
+     "Clockwork Percussionist",
+     4
+    ],
+    [
+     "Voldaren Epicure",
+     4
+    ]
+   ],
+   "flex": [
+    [
+     "Chain Lightning",
+     70,
+     2
+    ],
+    [
+     "Reckless Impulse",
+     57,
+     3.2
+    ],
+    [
+     "Experimental Synthesizer",
+     56,
+     3
+    ],
+    [
+     "Inventor's Axe",
+     48,
+     3.4
+    ],
+    [
+     "Wrenn's Resolve",
+     44,
+     3
+    ],
+    [
+     "Fireblast",
+     38,
+     1.1
+    ],
+    [
+     "End the Festivities",
+     34,
+     1.2
+    ]
+   ],
+   "lists": 287,
+   "conv": [
+    4,
+    5,
+    67
    ],
    "prev": 4.3
   },
   {
    "id": "pauper-ruby-storm",
    "name": "Ruby Storm",
-   "share": 4.1,
+   "share": 4,
    "tier": 1,
-   "count": 276,
+   "count": 271,
    "title": "CrouchingPig · Pauper League (5-0)",
    "url": "https://www.mtgo.com/decklist/pauper-league-2026-12-2011345#deck_CrouchingPig",
    "main": [
@@ -3459,8 +3452,8 @@
     4.4
    ],
    "field": [
-    349,
-    289,
+    346,
+    288,
     62
    ],
    "mu": [
@@ -3490,13 +3483,13 @@
     ],
     [
      "Red Rally",
-     17,
-     11,
+     16,
+     10,
      0
     ],
     [
      "Grixis Affinity",
-     12,
+     11,
      12,
      2
     ],
@@ -3556,7 +3549,7 @@
     ],
     [
      "Golgari Garden",
-     5,
+     4,
      4,
      2
     ],
@@ -3573,21 +3566,27 @@
      10
     ],
     [
-     "Mono Blue Faeries",
-     5,
-     6,
-     2
-    ],
-    [
      "Turbo Fog",
      5,
      5,
      0
     ],
     [
+     "Mono Blue Faeries",
+     5,
+     6,
+     2
+    ],
+    [
      "Rakdos Madness",
      6,
      3,
+     0
+    ],
+    [
+     "Orzhov Midrange",
+     3,
+     1,
      0
     ],
     [
@@ -3613,12 +3612,6 @@
      5,
      6,
      2
-    ],
-    [
-     "Orzhov Midrange",
-     3,
-     1,
-     0
     ],
     [
      "Jeskai Ephemerate",
@@ -3687,7 +3680,7 @@
      0
     ]
    ],
-   "metaWr": 51.1,
+   "metaWr": 51,
    "core": [
     [
      "Manamorphose",
@@ -3767,20 +3760,20 @@
      1
     ]
    ],
-   "lists": 276,
+   "lists": 271,
    "conv": [
     3.8,
-    4.4,
-    60
+    4.3,
+    58
    ],
    "prev": 4.1
   },
   {
    "id": "pauper-elves",
    "name": "Elves",
-   "share": 3.9,
+   "share": 4,
    "tier": 1,
-   "count": 267,
+   "count": 265,
    "title": "LokiMTG · Season 1 Invitational (3st Place)",
    "url": "https://melee.gg/Decklist/View/ea68d32c-4410-4b9a-8641-b525011e21c4",
    "main": [
@@ -3807,7 +3800,7 @@
     "4 Vitu-Ghazi Inspector"
    ],
    "history": [
-    5.3,
+    5.7,
     5.2,
     5.9,
     4.2,
@@ -3899,16 +3892,16 @@
      0
     ],
     [
-     "Ephemerate Tron",
-     7,
-     5,
-     6
-    ],
-    [
      "Dimir Control",
      10,
      10,
      3
+    ],
+    [
+     "Ephemerate Tron",
+     7,
+     5,
+     6
     ],
     [
      "Grixis Control",
@@ -3923,27 +3916,27 @@
      0
     ],
     [
-     "Gates",
-     10,
-     9,
-     4
-    ],
-    [
      "Jund Midrange",
      6,
      4,
      4
     ],
     [
-     "Mono Blue Faeries",
-     23,
-     3,
-     0
+     "Gates",
+     10,
+     9,
+     4
     ],
     [
      "Turbo Fog",
      4,
      7,
+     0
+    ],
+    [
+     "Mono Blue Faeries",
+     23,
+     3,
      0
     ],
     [
@@ -3953,15 +3946,15 @@
      0
     ],
     [
-     "Tireless Tribe",
-     2,
-     9,
-     0
-    ],
-    [
      "Orzhov Midrange",
      5,
      2,
+     0
+    ],
+    [
+     "Tireless Tribe",
+     2,
+     9,
      0
     ],
     [
@@ -4025,12 +4018,6 @@
      0
     ],
     [
-     "Caw Gates",
-     3,
-     3,
-     0
-    ],
-    [
      "Mono Red Burn",
      6,
      7,
@@ -4061,6 +4048,12 @@
      0
     ],
     [
+     "Caw Gates",
+     3,
+     3,
+     0
+    ],
+    [
      "Esper Ephemerate",
      5,
      2,
@@ -4070,12 +4063,6 @@
      "Boros Synthesizer",
      1,
      2,
-     0
-    ],
-    [
-     "Jeskai Familiars",
-     3,
-     0,
      0
     ]
    ],
@@ -4129,7 +4116,7 @@
    "flex": [
     [
      "Sagu Wildling",
-     88,
+     89,
      2.2
     ],
     [
@@ -4139,7 +4126,7 @@
     ],
     [
      "Gingerbread Cabin",
-     84,
+     83,
      1
     ],
     [
@@ -4153,10 +4140,10 @@
      2.3
     ]
    ],
-   "lists": 267,
+   "lists": 265,
    "conv": [
     3.7,
-    4.3,
+    4.4,
     59
    ],
    "prev": 3.9
@@ -4164,7 +4151,7 @@
   {
    "id": "pauper-esper-affinity",
    "name": "Esper Affinity",
-   "share": 3.6,
+   "share": 3.7,
    "tier": 1,
    "count": 247,
    "title": "Purgatory_01 · Pauper League (5-0)",
@@ -4199,7 +4186,7 @@
     "3 Return to Dust"
    ],
    "history": [
-    4.5,
+    4.1,
     3.8,
     2.9,
     3.2,
@@ -4255,16 +4242,16 @@
      2
     ],
     [
-     "Ruby Storm",
-     16,
-     10,
-     0
-    ],
-    [
      "Elves",
      9,
      43,
      2
+    ],
+    [
+     "Ruby Storm",
+     16,
+     10,
+     0
     ],
     [
      "Tron",
@@ -4315,12 +4302,6 @@
      0
     ],
     [
-     "Gates",
-     5,
-     6,
-     6
-    ],
-    [
      "Jund Midrange",
      9,
      5,
@@ -4333,10 +4314,10 @@
      1
     ],
     [
-     "Mono Blue Faeries",
-     8,
-     8,
-     2
+     "Gates",
+     5,
+     6,
+     6
     ],
     [
      "Rakdos Madness",
@@ -4345,10 +4326,22 @@
      2
     ],
     [
+     "Mono Blue Faeries",
+     8,
+     8,
+     2
+    ],
+    [
      "Tireless Tribe",
      5,
      1,
      6
+    ],
+    [
+     "Orzhov Midrange",
+     4,
+     2,
+     0
     ],
     [
      "Mono Black Sacrifice",
@@ -4366,12 +4359,6 @@
      "Azorius Familiars",
      2,
      4,
-     0
-    ],
-    [
-     "Orzhov Midrange",
-     4,
-     2,
      0
     ],
     [
@@ -4435,21 +4422,9 @@
      2
     ],
     [
-     "Caw Gates",
-     2,
-     1,
-     0
-    ],
-    [
      "Jund Graveyard",
      0,
      3,
-     0
-    ],
-    [
-     "Burn",
-     4,
-     1,
      0
     ],
     [
@@ -4465,13 +4440,25 @@
      2
     ],
     [
+     "Caw Gates",
+     2,
+     1,
+     0
+    ],
+    [
      "Petitioners",
      2,
      1,
      0
+    ],
+    [
+     "Burn",
+     4,
+     1,
+     0
     ]
    ],
-   "metaWr": 49.8,
+   "metaWr": 49.7,
    "core": [
     [
      "Refurbished Familiar",
@@ -4569,7 +4556,7 @@
    ],
    "lists": 247,
    "conv": [
-    3.6,
+    3.7,
     3.8,
     51
    ],
@@ -4580,7 +4567,7 @@
    "name": "Tron",
    "share": 3.5,
    "tier": 2,
-   "count": 237,
+   "count": 236,
    "title": "paupea-nyan-nyan · Pauper League (5-0)",
    "url": "https://www.mtgo.com/decklist/pauper-league-2026-12-1811345#deck_paupea-nyan-nyan",
    "main": [
@@ -4616,7 +4603,7 @@
     "2 Vandalblast"
    ],
    "history": [
-    3.4,
+    2.6,
     3.3,
     4.8,
     3.8,
@@ -4630,8 +4617,8 @@
     2.8
    ],
    "field": [
-    424,
-    465,
+    423,
+    464,
     139
    ],
    "mu": [
@@ -4672,16 +4659,16 @@
      6
     ],
     [
-     "Ruby Storm",
-     6,
-     19,
-     2
-    ],
-    [
      "Elves",
      12,
      24,
      6
+    ],
+    [
+     "Ruby Storm",
+     6,
+     19,
+     2
     ],
     [
      "Esper Affinity",
@@ -4728,7 +4715,19 @@
     [
      "Golgari Garden",
      5,
-     2,
+     1,
+     2
+    ],
+    [
+     "Jund Midrange",
+     5,
+     6,
+     2
+    ],
+    [
+     "Turbo Fog",
+     4,
+     3,
      2
     ],
     [
@@ -4738,22 +4737,10 @@
      4
     ],
     [
-     "Jund Midrange",
-     5,
-     6,
-     2
-    ],
-    [
      "Mono Blue Faeries",
      8,
      7,
      0
-    ],
-    [
-     "Turbo Fog",
-     4,
-     3,
-     2
     ],
     [
      "Rakdos Madness",
@@ -4766,6 +4753,12 @@
      5,
      3,
      0
+    ],
+    [
+     "Orzhov Midrange",
+     2,
+     2,
+     2
     ],
     [
      "Azorius Familiars",
@@ -4784,12 +4777,6 @@
      1,
      7,
      0
-    ],
-    [
-     "Orzhov Midrange",
-     2,
-     2,
-     2
     ],
     [
      "Jeskai Ephemerate",
@@ -4876,12 +4863,6 @@
      0
     ],
     [
-     "Burn",
-     3,
-     1,
-     0
-    ],
-    [
      "Cycle Storm",
      3,
      0,
@@ -4900,10 +4881,10 @@
      2
     ],
     [
-     "Jeskai Familiars",
-     0,
-     0,
-     4
+     "Burn",
+     2,
+     1,
+     0
     ]
    ],
    "metaWr": 48.1,
@@ -4958,7 +4939,7 @@
     [
      "Barrels of Blasting Jelly",
      88,
-     3.2
+     3.1
     ],
     [
      "Conduit Pylons",
@@ -4992,7 +4973,7 @@
     ],
     [
      "Haunted Fengraf",
-     48,
+     47,
      1
     ],
     [
@@ -5021,11 +5002,11 @@
      1
     ]
    ],
-   "lists": 237,
+   "lists": 236,
    "conv": [
-    3.3,
+    3.4,
     3.5,
-    48
+    47
    ],
    "prev": 3.5
   },
@@ -5034,7 +5015,7 @@
    "name": "White Aggro",
    "share": 3.5,
    "tier": 2,
-   "count": 235,
+   "count": 233,
    "title": "TortellinoNinja · 4^ TAPPA LEGA PAUPER TREVISO (8th Place)",
    "url": "https://melee.gg/Decklist/View/a0d5d64d-6a32-42d7-a495-b525011e0c76",
    "main": [
@@ -5061,7 +5042,7 @@
     "2 Apostle's Blessing"
    ],
    "history": [
-    4.2,
+    4.1,
     4.3,
     3.7,
     2.8,
@@ -5077,7 +5058,7 @@
    "field": [
     351,
     363,
-    57
+    55
    ],
    "mu": [
     [
@@ -5117,16 +5098,16 @@
      9
     ],
     [
-     "Ruby Storm",
-     7,
-     17,
-     0
-    ],
-    [
      "Elves",
      18,
      22,
      2
+    ],
+    [
+     "Ruby Storm",
+     7,
+     17,
+     0
     ],
     [
      "Esper Affinity",
@@ -5177,6 +5158,12 @@
      0
     ],
     [
+     "Turbo Fog",
+     3,
+     3,
+     2
+    ],
+    [
      "Gates",
      3,
      8,
@@ -5189,12 +5176,6 @@
      2
     ],
     [
-     "Turbo Fog",
-     3,
-     3,
-     2
-    ],
-    [
      "Rakdos Madness",
      5,
      2,
@@ -5203,6 +5184,12 @@
     [
      "Tireless Tribe",
      5,
+     3,
+     0
+    ],
+    [
+     "Orzhov Midrange",
+     2,
      3,
      0
     ],
@@ -5222,12 +5209,6 @@
      "Mono Black Sacrifice",
      5,
      1,
-     0
-    ],
-    [
-     "Orzhov Midrange",
-     2,
-     3,
      0
     ],
     [
@@ -5285,12 +5266,6 @@
      0
     ],
     [
-     "Caw Gates",
-     4,
-     1,
-     0
-    ],
-    [
      "Mono Red Burn",
      3,
      1,
@@ -5309,16 +5284,16 @@
      0
     ],
     [
+     "Caw Gates",
+     4,
+     1,
+     0
+    ],
+    [
      "Grixis Faeries",
      3,
      1,
      2
-    ],
-    [
-     "Jeskai Familiars",
-     3,
-     0,
-     0
     ]
    ],
    "metaWr": 49.2,
@@ -5398,7 +5373,7 @@
     ],
     [
      "Prismatic Strands",
-     40,
+     39,
      3.2
     ],
     [
@@ -5412,20 +5387,20 @@
      3.9
     ]
    ],
-   "lists": 235,
+   "lists": 233,
    "conv": [
     3.3,
-    3,
+    3.1,
     41
    ],
-   "prev": 3.4
+   "prev": 3.5
   },
   {
    "id": "pauper-mardu-midrange",
    "name": "Mardu Midrange",
    "share": 3.3,
    "tier": 2,
-   "count": 222,
+   "count": 220,
    "title": "viashinoperuano · Pauper Challenge 32 (1st Place)",
    "url": "https://www.mtgo.com/decklist/pauper-challenge-32-2026-12-2012862660#deck_viashinoperuano",
    "main": [
@@ -5462,7 +5437,7 @@
     "2 Vulshok Sorcerer"
    ],
    "history": [
-    2.3,
+    2.6,
     0.6,
     0.7,
     1.2,
@@ -5518,16 +5493,16 @@
      0
     ],
     [
-     "Ruby Storm",
-     11,
-     9,
-     4
-    ],
-    [
      "Elves",
      19,
      8,
      0
+    ],
+    [
+     "Ruby Storm",
+     11,
+     9,
+     4
     ],
     [
      "Esper Affinity",
@@ -5578,16 +5553,16 @@
      0
     ],
     [
-     "Gates",
-     5,
-     4,
-     6
-    ],
-    [
      "Jund Midrange",
      12,
      3,
      4
+    ],
+    [
+     "Gates",
+     5,
+     4,
+     6
     ],
     [
      "Turbo Fog",
@@ -5614,6 +5589,12 @@
      6
     ],
     [
+     "Orzhov Midrange",
+     2,
+     0,
+     2
+    ],
+    [
      "Azorius Familiars",
      1,
      9,
@@ -5630,12 +5611,6 @@
      6,
      12,
      4
-    ],
-    [
-     "Orzhov Midrange",
-     2,
-     0,
-     2
     ],
     [
      "Jeskai Ephemerate",
@@ -5714,12 +5689,6 @@
      1,
      3,
      0
-    ],
-    [
-     "Jeskai Familiars",
-     2,
-     0,
-     2
     ]
    ],
    "metaWr": 53.3,
@@ -5791,14 +5760,14 @@
    ],
    "flex": [
     [
-     "Kabira Crossroads",
-     87,
-     1.2
-    ],
-    [
      "Prismatic Strands",
      87,
      2
+    ],
+    [
+     "Kabira Crossroads",
+     87,
+     1.2
     ],
     [
      "Makeshift Munitions",
@@ -5812,12 +5781,12 @@
     ],
     [
      "Lembas",
-     73,
-     2
+     72,
+     2.1
     ],
     [
      "Thraben Charm",
-     68,
+     69,
      1.3
     ],
     [
@@ -5831,7 +5800,7 @@
      1
     ]
    ],
-   "lists": 222,
+   "lists": 220,
    "conv": [
     3.1,
     3.4,
@@ -5844,7 +5813,7 @@
    "name": "Aura Bogles",
    "share": 2.5,
    "tier": 2,
-   "count": 171,
+   "count": 169,
    "title": "Dr_dej96 · Pauper League (5-0)",
    "url": "https://www.mtgo.com/decklist/pauper-league-2026-12-1911345#deck_Dr_dej96",
    "main": [
@@ -5875,7 +5844,7 @@
     "2 Thraben Charm"
    ],
    "history": [
-    8,
+    9.8,
     3.7,
     2.5,
     3.2,
@@ -5931,15 +5900,15 @@
      0
     ],
     [
-     "Ruby Storm",
-     2,
-     7,
-     0
-    ],
-    [
      "Elves",
      7,
      11,
+     0
+    ],
+    [
+     "Ruby Storm",
+     2,
+     7,
      0
     ],
     [
@@ -5997,20 +5966,14 @@
      0
     ],
     [
-     "Mono Blue Faeries",
-     2,
-     3,
-     0
-    ],
-    [
      "Rakdos Madness",
      2,
      2,
      0
     ],
     [
-     "Tireless Tribe",
-     1,
+     "Mono Blue Faeries",
+     2,
      3,
      0
     ],
@@ -6018,6 +5981,12 @@
      "Orzhov Midrange",
      1,
      2,
+     0
+    ],
+    [
+     "Tireless Tribe",
+     1,
+     3,
      0
     ],
     [
@@ -6139,7 +6108,7 @@
     ],
     [
      "Ash Barrens",
-     81,
+     80,
      1.9
     ],
     [
@@ -6153,9 +6122,9 @@
      1.1
     ]
    ],
-   "lists": 171,
+   "lists": 169,
    "conv": [
-    3.1,
+    3.2,
     2,
     27
    ],
@@ -6166,7 +6135,7 @@
    "name": "Ephemerate Tron",
    "share": 2,
    "tier": 2,
-   "count": 134,
+   "count": 133,
    "title": "LabroNico · Pauper League (5-0)",
    "url": "https://www.mtgo.com/decklist/pauper-league-2026-12-1811345#deck_LabroNico",
    "main": [
@@ -6202,7 +6171,7 @@
     "3 Pyroblast"
    ],
    "history": [
-    0.4,
+    0.5,
     1.7,
     1.2,
     2.7,
@@ -6216,15 +6185,15 @@
     1.7
    ],
    "field": [
-    215,
-    199,
-    66
+    212,
+    197,
+    64
    ],
    "mu": [
     [
      "Red Madness",
      24,
-     23,
+     22,
      0
     ],
     [
@@ -6235,7 +6204,7 @@
     ],
     [
      "Mono Blue Terror",
-     20,
+     19,
      12,
      3
     ],
@@ -6309,12 +6278,6 @@
      "Grixis Control",
      6,
      3,
-     2
-    ],
-    [
-     "Golgari Garden",
-     3,
-     0,
      0
     ],
     [
@@ -6324,15 +6287,15 @@
      4
     ],
     [
-     "Gates",
-     2,
-     1,
-     2
-    ],
-    [
      "Turbo Fog",
      4,
      3,
+     2
+    ],
+    [
+     "Gates",
+     2,
+     1,
      2
     ],
     [
@@ -6345,6 +6308,12 @@
      "Tireless Tribe",
      1,
      3,
+     0
+    ],
+    [
+     "Orzhov Midrange",
+     4,
+     1,
      0
     ],
     [
@@ -6362,14 +6331,8 @@
     [
      "Mono Black Sacrifice",
      1,
-     5,
-     2
-    ],
-    [
-     "Orzhov Midrange",
      4,
-     1,
-     0
+     2
     ],
     [
      "Jeskai Ephemerate",
@@ -6450,7 +6413,7 @@
      0
     ]
    ],
-   "metaWr": 51.6,
+   "metaWr": 51.7,
    "core": [
     [
      "Urza's Mine",
@@ -6511,22 +6474,22 @@
     ],
     [
      "Breath Weapon",
-     69,
+     70,
      1.3
     ],
     [
      "Mnemonic Wall",
-     58,
+     59,
      2.5
     ],
     [
      "Pulse of Murasa",
-     55,
+     56,
      1
     ],
     [
      "Moment's Peace",
-     54,
+     55,
      1.9
     ],
     [
@@ -6556,29 +6519,29 @@
     ],
     [
      "Stonehorn Dignitary",
-     52,
+     53,
      1
     ],
     [
      "Unwind",
-     52,
+     53,
      1
     ]
    ],
-   "lists": 134,
+   "lists": 133,
    "conv": [
     1.9,
-    2.1,
-    28
+    2,
+    27
    ],
    "prev": 2
   },
   {
    "id": "pauper-dimir-control",
    "name": "Dimir Control",
-   "share": 1.9,
+   "share": 2,
    "tier": 2,
-   "count": 132,
+   "count": 131,
    "title": "Albilnonno_11 · IPT - The Pauper Before Christmas (7th Place)",
    "url": "https://melee.gg/Decklist/View/0eb575e5-240f-4b69-9b31-b5250168bce6",
    "main": [
@@ -6614,7 +6577,7 @@
     "1 Relic of Progenitus"
    ],
    "history": [
-    1.9,
+    1.6,
     1.8,
     2.7,
     2.4,
@@ -6670,16 +6633,16 @@
      2
     ],
     [
-     "Ruby Storm",
-     2,
-     2,
-     2
-    ],
-    [
      "Elves",
      10,
      10,
      3
+    ],
+    [
+     "Ruby Storm",
+     2,
+     2,
+     2
     ],
     [
      "Esper Affinity",
@@ -6742,21 +6705,27 @@
      2
     ],
     [
-     "Mono Blue Faeries",
-     2,
-     2,
-     0
-    ],
-    [
      "Turbo Fog",
      2,
      5,
      0
     ],
     [
+     "Mono Blue Faeries",
+     2,
+     2,
+     0
+    ],
+    [
      "Tireless Tribe",
      6,
      2,
+     0
+    ],
+    [
+     "Orzhov Midrange",
+     2,
+     3,
      0
     ],
     [
@@ -6769,12 +6738,6 @@
      "Mono Black Sacrifice",
      1,
      2,
-     0
-    ],
-    [
-     "Orzhov Midrange",
-     2,
-     3,
      0
     ],
     [
@@ -6802,12 +6765,6 @@
      0
     ],
     [
-     "Caw Gates",
-     1,
-     0,
-     2
-    ],
-    [
      "WUBR Affinity",
      0,
      4,
@@ -6818,6 +6775,12 @@
      1,
      1,
      4
+    ],
+    [
+     "Caw Gates",
+     1,
+     0,
+     2
     ],
     [
      "Esper Ephemerate",
@@ -6868,7 +6831,7 @@
     ],
     [
      "Cast Down",
-     2
+     3
     ],
     [
      "Thorn of the Black Rose",
@@ -6895,21 +6858,21 @@
     [
      "Suffocating Fumes",
      89,
-     1.2
+     1.1
     ],
     [
      "Extract a Confession",
-     83,
+     84,
      1
     ],
     [
      "Preordain",
-     83,
+     82,
      3.7
     ],
     [
      "Dimir Aqueduct",
-     70,
+     69,
      1.1
     ],
     [
@@ -6924,17 +6887,17 @@
     ],
     [
      "Lose Focus",
-     57,
+     56,
      1.2
     ],
     [
      "Nihil Spellbomb",
-     48,
+     49,
      1.4
     ],
     [
      "Dispel",
-     42,
+     43,
      1.4
     ],
     [
@@ -6943,20 +6906,20 @@
      2.8
     ]
    ],
-   "lists": 132,
+   "lists": 131,
    "conv": [
-    1.4,
+    1.5,
     0.9,
     12
    ],
-   "prev": 2
+   "prev": 1.9
   },
   {
    "id": "pauper-grixis-control",
    "name": "Grixis Control",
    "share": 1.8,
    "tier": 2,
-   "count": 122,
+   "count": 120,
    "title": "Hotstand · Season 1 Invitational (2st Place)",
    "url": "https://melee.gg/Decklist/View/3661aea4-e129-4628-8d35-b5250020080f",
    "main": [
@@ -6995,7 +6958,7 @@
     "2 Vandalblast"
    ],
    "history": [
-    7.6,
+    7.8,
     3.5,
     3.7,
     2.5,
@@ -7009,14 +6972,14 @@
     0.8
    ],
    "field": [
-    226,
-    209,
-    90
+    221,
+    207,
+    88
    ],
    "mu": [
     [
      "Red Madness",
-     22,
+     21,
      21,
      6
     ],
@@ -7028,8 +6991,8 @@
     ],
     [
      "Mono Blue Terror",
-     21,
-     12,
+     20,
+     11,
      2
     ],
     [
@@ -7047,7 +7010,13 @@
     [
      "Red Rally",
      10,
-     8,
+     7,
+     0
+    ],
+    [
+     "Elves",
+     13,
+     7,
      0
     ],
     [
@@ -7055,12 +7024,6 @@
      6,
      7,
      2
-    ],
-    [
-     "Elves",
-     13,
-     7,
-     0
     ],
     [
      "Esper Affinity",
@@ -7093,16 +7056,16 @@
      0
     ],
     [
-     "Ephemerate Tron",
-     3,
-     6,
-     2
-    ],
-    [
      "Dimir Control",
      5,
      2,
      2
+    ],
+    [
+     "Ephemerate Tron",
+     3,
+     6,
+     0
     ],
     [
      "Jund Midrange",
@@ -7117,14 +7080,8 @@
      2
     ],
     [
-     "Mono Blue Faeries",
-     5,
-     3,
-     2
-    ],
-    [
      "Turbo Fog",
-     3,
+     2,
      5,
      0
     ],
@@ -7135,20 +7092,8 @@
      2
     ],
     [
-     "Tireless Tribe",
-     1,
-     2,
-     0
-    ],
-    [
-     "Mono Black Sacrifice",
-     2,
-     5,
-     0
-    ],
-    [
-     "Azorius Familiars",
-     2,
+     "Mono Blue Faeries",
+     4,
      3,
      2
     ],
@@ -7157,6 +7102,24 @@
      4,
      1,
      0
+    ],
+    [
+     "Tireless Tribe",
+     1,
+     2,
+     0
+    ],
+    [
+     "Mono Black Sacrifice",
+     1,
+     5,
+     0
+    ],
+    [
+     "Azorius Familiars",
+     2,
+     3,
+     2
     ],
     [
      "Altar Tron",
@@ -7189,19 +7152,19 @@
      2
     ],
     [
-     "Burn",
-     3,
-     0,
-     0
-    ],
-    [
      "Petitioners",
      1,
      0,
      2
+    ],
+    [
+     "Burn",
+     3,
+     0,
+     0
     ]
    ],
-   "metaWr": 51.2,
+   "metaWr": 51.1,
    "core": [
     [
      "Counterspell",
@@ -7251,12 +7214,12 @@
    "flex": [
     [
      "Cut Down",
-     89,
+     88,
      2
     ],
     [
      "Island",
-     89,
+     88,
      9.1
     ],
     [
@@ -7276,17 +7239,17 @@
     ],
     [
      "Contaminated Aquifer",
-     79,
+     78,
      3
     ],
     [
      "Nihil Spellbomb",
-     59,
+     60,
      1.4
     ],
     [
      "Suffocating Fumes",
-     55,
+     54,
      1.2
     ],
     [
@@ -7295,18 +7258,18 @@
      1.4
     ],
     [
-     "Spell Pierce",
-     47,
-     1.9
-    ],
-    [
      "Dimir Aqueduct",
      47,
      1
     ],
     [
+     "Spell Pierce",
+     46,
+     1.9
+    ],
+    [
      "Troll of Khazad-dûm",
-     41,
+     42,
      2.6
     ],
     [
@@ -7316,24 +7279,24 @@
     ],
     [
      "Volatile Fjord",
-     39,
+     40,
      1.2
     ]
    ],
-   "lists": 122,
+   "lists": 120,
    "conv": [
     1.7,
     1.6,
-    22
+    21
    ],
-   "prev": 1.9
+   "prev": 1.8
   },
   {
    "id": "pauper-golgari-garden",
    "name": "Golgari Garden",
    "share": 1.6,
    "tier": 2,
-   "count": 111,
+   "count": 107,
    "title": "__Noob__ · Pauper League (5-0)",
    "url": "https://www.mtgo.com/decklist/pauper-league-2026-12-2011345#deck___Noob__",
    "main": [
@@ -7365,7 +7328,7 @@
     "4 Weather the Storm"
    ],
    "history": [
-    3.4,
+    4.1,
     2.2,
     2.5,
     2.1,
@@ -7379,14 +7342,14 @@
     3.3
    ],
    "field": [
-    122,
-    121,
+    117,
+    117,
     23
    ],
    "mu": [
     [
      "Red Madness",
-     18,
+     17,
      12,
      3
     ],
@@ -7398,7 +7361,7 @@
     ],
     [
      "Mono Blue Terror",
-     6,
+     5,
      6,
      2
     ],
@@ -7421,16 +7384,16 @@
      0
     ],
     [
-     "Ruby Storm",
-     4,
-     5,
-     2
-    ],
-    [
      "Elves",
      3,
      5,
      0
+    ],
+    [
+     "Ruby Storm",
+     4,
+     4,
+     2
     ],
     [
      "Esper Affinity",
@@ -7440,7 +7403,7 @@
     ],
     [
      "Tron",
-     2,
+     1,
      5,
      2
     ],
@@ -7457,12 +7420,6 @@
      0
     ],
     [
-     "Ephemerate Tron",
-     0,
-     3,
-     0
-    ],
-    [
      "Dimir Control",
      3,
      2,
@@ -7470,26 +7427,20 @@
     ],
     [
      "Jund Midrange",
-     3,
-     2,
-     0
-    ],
-    [
-     "Gates",
      2,
      2,
-     0
-    ],
-    [
-     "Mono Blue Faeries",
-     1,
-     3,
      0
     ],
     [
      "Turbo Fog",
      2,
      1,
+     0
+    ],
+    [
+     "Gates",
+     2,
+     2,
      0
     ],
     [
@@ -7523,7 +7474,7 @@
      0
     ]
    ],
-   "metaWr": 52.4,
+   "metaWr": 51.9,
    "core": [
     [
      "Swamp",
@@ -7563,7 +7514,7 @@
     ],
     [
      "Campfire",
-     2
+     3
     ],
     [
      "Lembas",
@@ -7577,80 +7528,80 @@
    "flex": [
     [
      "Tithing Blade",
-     83,
-     2.2
+     82,
+     2.3
     ],
     [
      "Desert",
-     61,
+     63,
      2.8
     ],
     [
      "Troll of Khazad-dûm",
-     59,
+     58,
      3
     ],
     [
      "Avenging Hunter",
-     58,
+     56,
      1.2
     ],
     [
      "Haunted Mire",
-     56,
+     54,
      1
     ],
     [
      "Bojuka Bog",
-     55,
+     53,
      1.7
     ],
     [
      "Witch's Cottage",
-     54,
+     52,
      1.6
     ],
     [
      "Reckoner's Bargain",
-     50,
+     52,
      2
     ],
     [
      "Accursed Marauder",
-     47,
-     1
-    ],
-    [
-     "Suffocating Fumes",
-     44,
+     45,
      1
     ],
     [
      "Mycosynth Wellspring",
-     43,
+     45,
      3
     ],
     [
+     "Suffocating Fumes",
+     42,
+     1
+    ],
+    [
      "Spinning Darkness",
-     34,
+     33,
      1.1
     ],
     [
      "Snow-Covered Forest",
-     32,
+     33,
      1
     ],
     [
-     "Fungal Infection",
-     29,
+     "Sagu Wildling",
+     28,
      1
     ]
    ],
-   "lists": 111,
+   "lists": 107,
    "conv": [
+    1.9,
     2,
-    2.2,
-    30
+    27
    ],
    "prev": 1.6
   },
@@ -7659,7 +7610,7 @@
    "name": "Jund Midrange",
    "share": 1.4,
    "tier": 2,
-   "count": 98,
+   "count": 97,
    "title": "Andrea37 · Lega Pauper Sanremo - 5^ tappa (5th Place)",
    "url": "https://melee.gg/Decklist/View/1ca056f9-4e59-48d8-a5a0-b52101449061",
    "main": [
@@ -7699,7 +7650,7 @@
     "1 Cast into the Fire"
    ],
    "history": [
-    2.3,
+    2.6,
     2.3,
     2.3,
     1.1,
@@ -7714,7 +7665,7 @@
    ],
    "field": [
     111,
-    145,
+    144,
     40
    ],
    "mu": [
@@ -7755,16 +7706,16 @@
      0
     ],
     [
-     "Ruby Storm",
-     1,
-     2,
-     0
-    ],
-    [
      "Elves",
      4,
      6,
      4
+    ],
+    [
+     "Ruby Storm",
+     1,
+     2,
+     0
     ],
     [
      "Esper Affinity",
@@ -7811,7 +7762,7 @@
     [
      "Golgari Garden",
      2,
-     3,
+     2,
      0
     ],
     [
@@ -7833,6 +7784,12 @@
      0
     ],
     [
+     "Orzhov Midrange",
+     1,
+     3,
+     2
+    ],
+    [
      "Altar Tron",
      1,
      0,
@@ -7847,12 +7804,6 @@
     [
      "Azorius Familiars",
      0,
-     3,
-     2
-    ],
-    [
-     "Orzhov Midrange",
-     1,
      3,
      2
     ],
@@ -7982,20 +7933,20 @@
      2.6
     ]
    ],
-   "lists": 98,
+   "lists": 97,
    "conv": [
     1.8,
-    1.5,
-    20
+    1.4,
+    19
    ],
    "prev": 1.4
   },
   {
    "id": "pauper-gates",
    "name": "Gates",
-   "share": 1.4,
+   "share": 1.3,
    "tier": 2,
-   "count": 92,
+   "count": 90,
    "title": "barthasson · HOHOHO! PAUPER 2026 [Fantasy Store] (4th Place)",
    "url": "https://melee.gg/Decklist/View/38bd5e88-09af-4381-b7e0-b525003b6826",
    "main": [
@@ -8027,7 +7978,7 @@
     "1 Vandalblast"
    ],
    "history": [
-    0.8,
+    0.5,
     1.3,
     0.5,
     1.7,
@@ -8083,16 +8034,16 @@
      0
     ],
     [
-     "Ruby Storm",
-     2,
-     6,
-     10
-    ],
-    [
      "Elves",
      9,
      10,
      4
+    ],
+    [
+     "Ruby Storm",
+     2,
+     6,
+     10
     ],
     [
      "Esper Affinity",
@@ -8125,14 +8076,14 @@
      0
     ],
     [
-     "Ephemerate Tron",
-     1,
+     "Dimir Control",
+     7,
      2,
      2
     ],
     [
-     "Dimir Control",
-     7,
+     "Ephemerate Tron",
+     1,
      2,
      2
     ],
@@ -8167,15 +8118,15 @@
      0
     ],
     [
-     "Tireless Tribe",
-     1,
-     3,
-     0
-    ],
-    [
      "Orzhov Midrange",
      5,
      1,
+     0
+    ],
+    [
+     "Tireless Tribe",
+     1,
+     3,
      0
     ],
     [
@@ -8296,17 +8247,17 @@
     ],
     [
      "Mountain",
-     82,
+     81,
      2.9
     ],
     [
      "Melded Moxite",
-     82,
+     81,
      3
     ],
     [
      "Journey to Nowhere",
-     82,
+     81,
      2.5
     ],
     [
@@ -8316,21 +8267,21 @@
     ],
     [
      "Lightning Bolt",
-     73,
+     72,
      2.9
     ],
     [
      "Guardian of the Guildpact",
-     43,
+     44,
      1.7
     ],
     [
      "Heap Gate",
-     41,
+     42,
      1.5
     ]
    ],
-   "lists": 92,
+   "lists": 90,
    "conv": [
     1.4,
     1.4,
@@ -8343,7 +8294,7 @@
    "name": "Turbo Fog",
    "share": 1.3,
    "tier": 2,
-   "count": 87,
+   "count": 85,
    "title": "ultrajelle · WPC Autumn Ed. 2026 (4th Place)",
    "url": "https://melee.gg/Decklist/View/9b894959-ffbe-42e6-8e19-b524014b1eed",
    "main": [
@@ -8382,7 +8333,7 @@
     "2 Soul-Guide Lantern"
    ],
    "history": [
-    0.4,
+    0.5,
     1.3,
     1.5,
     1.5,
@@ -8396,8 +8347,8 @@
     1.3
    ],
    "field": [
-    123,
-    90,
+    122,
+    88,
     53
    ],
    "mu": [
@@ -8416,7 +8367,7 @@
     [
      "Mono Blue Terror",
      11,
-     6,
+     5,
      2
     ],
     [
@@ -8438,15 +8389,15 @@
      2
     ],
     [
-     "Ruby Storm",
-     5,
-     5,
-     0
-    ],
-    [
      "Elves",
      7,
      4,
+     0
+    ],
+    [
+     "Ruby Storm",
+     5,
+     5,
      0
     ],
     [
@@ -8488,7 +8439,7 @@
     [
      "Grixis Control",
      5,
-     3,
+     2,
      0
     ],
     [
@@ -8504,16 +8455,16 @@
      2
     ],
     [
-     "Mono Blue Faeries",
-     2,
-     1,
-     2
-    ],
-    [
      "Rakdos Madness",
      4,
      4,
      0
+    ],
+    [
+     "Mono Blue Faeries",
+     2,
+     1,
+     2
     ],
     [
      "Tireless Tribe",
@@ -8552,7 +8503,7 @@
      2
     ]
    ],
-   "metaWr": 52.6,
+   "metaWr": 52.9,
    "core": [
     [
      "Moment's Peace",
@@ -8578,7 +8529,7 @@
    "flex": [
     [
      "Forest",
-     86,
+     87,
      1.9
     ],
     [
@@ -8587,19 +8538,9 @@
      1.9
     ],
     [
-     "Simic Growth Chamber",
+     "Respite",
      56,
-     4
-    ],
-    [
-     "Lórien Revealed",
-     56,
-     3.9
-    ],
-    [
-     "Fog",
-     56,
-     1.6
+     1
     ],
     [
      "Island",
@@ -8607,24 +8548,34 @@
      5.4
     ],
     [
-     "Respite",
+     "Simic Growth Chamber",
      55,
-     1
+     4
+    ],
+    [
+     "Lórien Revealed",
+     55,
+     3.9
+    ],
+    [
+     "Fog",
+     55,
+     1.6
     ],
     [
      "Arcane Denial",
-     55,
+     54,
      3.8
     ],
     [
      "Behold the Multiverse",
-     54,
+     53,
      3.7
     ],
     [
      "Tangled Islet",
-     52,
-     1.6
+     51,
+     1.7
     ],
     [
      "Plunder the Trollshaws",
@@ -8633,24 +8584,24 @@
     ],
     [
      "Heap Gate",
-     41,
+     42,
      4
     ],
     [
      "Black Dragon Gate",
-     41,
+     42,
      3.8
     ],
     [
      "Manor Gate",
-     41,
+     42,
      2.4
     ]
    ],
-   "lists": 87,
+   "lists": 85,
    "conv": [
-    1.3,
-    1.5,
+    1.2,
+    1.6,
     21
    ],
    "prev": 1.3
@@ -8658,9 +8609,9 @@
   {
    "id": "pauper-mono-blue-faeries",
    "name": "Mono Blue Faeries",
-   "share": 1.3,
+   "share": 1.2,
    "tier": 2,
-   "count": 85,
+   "count": 82,
    "title": "LuciaScar23 · IPT - The Pauper Before Christmas (8th Place)",
    "url": "https://melee.gg/Decklist/View/3a9ba166-f8d1-4249-81a7-b5260079d15d",
    "main": [
@@ -8687,7 +8638,7 @@
     "4 Steel Sabotage"
    ],
    "history": [
-    0.4,
+    0,
     1.9,
     1.5,
     1.6,
@@ -8701,9 +8652,9 @@
     0.2
    ],
    "field": [
-    136,
-    175,
-    30
+    132,
+    174,
+    26
    ],
    "mu": [
     [
@@ -8731,15 +8682,21 @@
      2
     ],
     [
-     "Red Rally",
-     11,
-     5,
-     2
-    ],
-    [
      "Grixis Affinity",
      6,
      2,
+     0
+    ],
+    [
+     "Red Rally",
+     11,
+     5,
+     0
+    ],
+    [
+     "Elves",
+     3,
+     23,
      0
     ],
     [
@@ -8747,12 +8704,6 @@
      6,
      5,
      2
-    ],
-    [
-     "Elves",
-     3,
-     23,
-     0
     ],
     [
      "Esper Affinity",
@@ -8799,26 +8750,20 @@
     [
      "Grixis Control",
      3,
-     5,
-     2
-    ],
-    [
-     "Golgari Garden",
-     3,
-     1,
-     0
-    ],
-    [
-     "Gates",
-     2,
      4,
-     0
+     2
     ],
     [
      "Turbo Fog",
      1,
      2,
      2
+    ],
+    [
+     "Gates",
+     2,
+     4,
+     0
     ],
     [
      "Rakdos Madness",
@@ -8842,7 +8787,7 @@
      "Mono Black Sacrifice",
      1,
      1,
-     4
+     2
     ],
     [
      "Jeskai Ephemerate",
@@ -8913,13 +8858,13 @@
    "flex": [
     [
      "Sewer-veillance Cam",
-     87,
+     88,
      3.2
     ],
     [
      "Brinebarrow Intruder",
-     86,
-     3.5
+     85,
+     3.4
     ],
     [
      "Cryoshatter",
@@ -8928,7 +8873,7 @@
     ],
     [
      "Snap",
-     65,
+     67,
      2.4
     ],
     [
@@ -8938,7 +8883,7 @@
     ],
     [
      "Dispel",
-     47,
+     46,
      1.1
     ],
     [
@@ -8947,20 +8892,20 @@
      2.7
     ]
    ],
-   "lists": 85,
+   "lists": 82,
    "conv": [
-    1.1,
-    1.1,
-    15
+    1,
+    1,
+    14
    ],
-   "prev": 1.2
+   "prev": 1.3
   },
   {
    "id": "pauper-rakdos-madness",
    "name": "Rakdos Madness",
    "share": 1.2,
    "tier": 2,
-   "count": 81,
+   "count": 79,
    "title": "TheManji · Pauper League (5-0)",
    "url": "https://www.mtgo.com/decklist/pauper-league-2026-12-1711345#deck_TheManji",
    "main": [
@@ -8990,7 +8935,7 @@
     "3 Smash to Smithereens"
    ],
    "history": [
-    1.5,
+    1,
     1.7,
     1.2,
     1.7,
@@ -9005,7 +8950,7 @@
    ],
    "field": [
     100,
-    139,
+    138,
     10
    ],
    "mu": [
@@ -9046,15 +8991,15 @@
      0
     ],
     [
-     "Ruby Storm",
-     3,
-     6,
-     0
-    ],
-    [
      "Elves",
      6,
      5,
+     0
+    ],
+    [
+     "Ruby Storm",
+     3,
+     6,
      0
     ],
     [
@@ -9138,7 +9083,7 @@
     [
      "Boros Midrange",
      3,
-     1,
+     0,
      0
     ],
     [
@@ -9210,55 +9155,55 @@
    "flex": [
     [
      "Highway Robbery",
-     78,
+     77,
      3.3
     ],
     [
      "Swamp",
-     77,
+     76,
      3
     ],
     [
      "Rakdos Carnarium",
-     60,
+     59,
      1.2
     ],
     [
      "Razortrap Gorge",
-     59,
-     2.6
+     58,
+     2.7
     ],
     [
      "Bojuka Bog",
-     47,
+     46,
      1.2
     ],
     [
      "Galvanic Blast",
-     33,
+     34,
      4
     ],
     [
      "Great Furnace",
-     33,
+     34,
      4
     ],
     [
      "Drossforge Bridge",
-     32,
+     33,
      3.5
     ],
     [
      "Vault of Whispers",
-     31,
+     32,
      3.8
     ]
    ],
-   "lists": 81,
+   "lists": 79,
    "conv": [
     1.4,
-    1.3,
-    17
+    1.2,
+    16
    ],
    "prev": 1.2
   },
@@ -9267,7 +9212,7 @@
    "name": "Tireless Tribe",
    "share": 1.1,
    "tier": 2,
-   "count": 73,
+   "count": 72,
    "title": "jordan80 · 4^ TAPPA LEGA PAUPER TREVISO (6th Place)",
    "url": "https://melee.gg/Decklist/View/b5d76264-6d4d-43a6-a87a-b52600e28bea",
    "main": [
@@ -9300,7 +9245,7 @@
     "1 Prismatic Strands"
    ],
    "history": [
-    0.8,
+    0.5,
     0.6,
     0.4,
     0.5,
@@ -9356,15 +9301,15 @@
      4
     ],
     [
-     "Ruby Storm",
-     2,
-     1,
-     0
-    ],
-    [
      "Elves",
      9,
      2,
+     0
+    ],
+    [
+     "Ruby Storm",
+     2,
+     1,
      0
     ],
     [
@@ -9428,19 +9373,25 @@
      0
     ],
     [
-     "Gates",
-     3,
-     1,
-     0
-    ],
-    [
      "Turbo Fog",
      3,
      2,
      3
     ],
     [
+     "Gates",
+     3,
+     1,
+     0
+    ],
+    [
      "Rakdos Madness",
+     1,
+     2,
+     0
+    ],
+    [
+     "Orzhov Midrange",
      1,
      2,
      0
@@ -9461,12 +9412,6 @@
      "Mono Black Sacrifice",
      2,
      1,
-     0
-    ],
-    [
-     "Orzhov Midrange",
-     1,
-     2,
      0
     ],
     [
@@ -9535,12 +9480,12 @@
     ],
     [
      "Wind-Scarred Crag",
-     86,
+     88,
      3.9
     ],
     [
      "Lightning Bolt",
-     75,
+     76,
      3
     ],
     [
@@ -9550,17 +9495,17 @@
     ],
     [
      "Fling",
-     59,
+     60,
      1.4
     ],
     [
      "Spirit Mascot",
-     59,
+     60,
      3.6
     ],
     [
      "Sneaky Snacker",
-     55,
+     56,
      4
     ],
     [
@@ -9586,7 +9531,7 @@
     [
      "Loran's Escape",
      42,
-     2.2
+     2.1
     ],
     [
      "Twinned Vision",
@@ -9594,7 +9539,7 @@
      2.9
     ]
    ],
-   "lists": 73,
+   "lists": 72,
    "conv": [
     1.3,
     1.4,
@@ -9605,7 +9550,7 @@
   {
    "id": "pauper-orzhov-midrange",
    "name": "Orzhov Midrange",
-   "share": 1,
+   "share": 1.1,
    "tier": 2,
    "count": 71,
    "title": "Niederschatten · Pauper Challenge 16 (2nd Place)",
@@ -9650,7 +9595,7 @@
     "1 Thraben Charm"
    ],
    "history": [
-    0.4,
+    0.5,
     0.8,
     0.3,
     0.7,
@@ -9706,15 +9651,15 @@
      0
     ],
     [
-     "Ruby Storm",
-     1,
-     3,
-     0
-    ],
-    [
      "Elves",
      2,
      5,
+     0
+    ],
+    [
+     "Ruby Storm",
+     1,
+     3,
      0
     ],
     [
@@ -9748,15 +9693,15 @@
      0
     ],
     [
-     "Ephemerate Tron",
-     1,
-     4,
-     0
-    ],
-    [
      "Dimir Control",
      3,
      2,
+     0
+    ],
+    [
+     "Ephemerate Tron",
+     1,
+     4,
      0
     ],
     [
@@ -9766,16 +9711,16 @@
      0
     ],
     [
-     "Gates",
-     1,
-     5,
-     0
-    ],
-    [
      "Jund Midrange",
      3,
      1,
      2
+    ],
+    [
+     "Gates",
+     1,
+     5,
+     0
     ],
     [
      "Tireless Tribe",
@@ -9908,11 +9853,363 @@
    "prev": 1
   },
   {
+   "id": "pauper-altar-tron",
+   "name": "Altar Tron",
+   "share": 1,
+   "tier": 2,
+   "count": 67,
+   "title": "Alessandro Pegoraro · 4^ TAPPA LEGA PAUPER TREVISO (5th Place)",
+   "url": "https://melee.gg/Decklist/View/9090a063-3327-4031-b946-b52600a4e7c0",
+   "main": [
+    "3 Ashnod's Altar",
+    "1 Blood Fountain",
+    "1 Bojuka Bog",
+    "4 Candy Trail",
+    "1 Conduit Pylons",
+    "1 Energy Refractor",
+    "4 Eviscerator's Insight",
+    "4 Expedition Map",
+    "2 Forest",
+    "4 Giant's Boulder",
+    "3 Golem Foundry",
+    "1 Haunted Fengraf",
+    "1 Hidden Grotto",
+    "2 Ichor Wellspring",
+    "4 Malevolent Rumble",
+    "2 Myr Kinsmith",
+    "4 Myr Retriever",
+    "1 Pactdoll Terror",
+    "2 Prophetic Prism",
+    "4 Urza's Mine",
+    "4 Urza's Power Plant",
+    "4 Urza's Tower",
+    "3 Weather the Storm"
+   ],
+   "side": [
+    "2 Ancient Grudge",
+    "3 Moment's Peace",
+    "2 Nihil Spellbomb",
+    "1 Weather the Storm",
+    "1 Fiery Cannonade",
+    "3 Bramble Wurm",
+    "1 Breath Weapon",
+    "2 Pilfer"
+   ],
+   "history": [
+    1.6,
+    0.8,
+    0.9,
+    0.9,
+    0.7,
+    0.6,
+    0.9,
+    0,
+    0.4,
+    1.6,
+    1.1,
+    1.7
+   ],
+   "field": [
+    177,
+    154,
+    47
+   ],
+   "mu": [
+    [
+     "Red Madness",
+     14,
+     21,
+     0
+    ],
+    [
+     "Dimir Faeries",
+     13,
+     10,
+     8
+    ],
+    [
+     "Mono Blue Terror",
+     3,
+     14,
+     2
+    ],
+    [
+     "Spy Combo",
+     8,
+     15,
+     2
+    ],
+    [
+     "Grixis Affinity",
+     16,
+     6,
+     2
+    ],
+    [
+     "Red Rally",
+     4,
+     6,
+     0
+    ],
+    [
+     "Elves",
+     6,
+     6,
+     0
+    ],
+    [
+     "Ruby Storm",
+     6,
+     5,
+     2
+    ],
+    [
+     "Esper Affinity",
+     10,
+     6,
+     4
+    ],
+    [
+     "Tron",
+     15,
+     4,
+     3
+    ],
+    [
+     "White Aggro",
+     5,
+     5,
+     0
+    ],
+    [
+     "Mardu Midrange",
+     12,
+     6,
+     4
+    ],
+    [
+     "Aura Bogles",
+     2,
+     5,
+     0
+    ],
+    [
+     "Ephemerate Tron",
+     6,
+     2,
+     0
+    ],
+    [
+     "Dimir Control",
+     3,
+     1,
+     0
+    ],
+    [
+     "Grixis Control",
+     3,
+     1,
+     2
+    ],
+    [
+     "Jund Midrange",
+     0,
+     1,
+     2
+    ],
+    [
+     "Gates",
+     5,
+     1,
+     2
+    ],
+    [
+     "Mono Blue Faeries",
+     3,
+     3,
+     2
+    ],
+    [
+     "Rakdos Madness",
+     3,
+     1,
+     0
+    ],
+    [
+     "Tireless Tribe",
+     3,
+     1,
+     0
+    ],
+    [
+     "Mono Black Sacrifice",
+     3,
+     3,
+     0
+    ],
+    [
+     "Azorius Familiars",
+     3,
+     3,
+     4
+    ],
+    [
+     "Jeskai Ephemerate",
+     3,
+     1,
+     0
+    ],
+    [
+     "Gruul Ramp",
+     1,
+     2,
+     0
+    ],
+    [
+     "Boros Midrange",
+     1,
+     0,
+     2
+    ],
+    [
+     "Gruul Ponza",
+     0,
+     5,
+     0
+    ],
+    [
+     "Esper Midrange",
+     2,
+     1,
+     0
+    ],
+    [
+     "WUBR Affinity",
+     3,
+     2,
+     0
+    ],
+    [
+     "Petitioners",
+     0,
+     1,
+     2
+    ],
+    [
+     "Burn",
+     1,
+     0,
+     2
+    ]
+   ],
+   "metaWr": 49.2,
+   "core": [
+    [
+     "Giant's Boulder",
+     4
+    ],
+    [
+     "Myr Retriever",
+     4
+    ],
+    [
+     "Urza's Mine",
+     4
+    ],
+    [
+     "Urza's Power Plant",
+     4
+    ],
+    [
+     "Urza's Tower",
+     4
+    ],
+    [
+     "Expedition Map",
+     4
+    ],
+    [
+     "Malevolent Rumble",
+     4
+    ],
+    [
+     "Eviscerator's Insight",
+     4
+    ],
+    [
+     "Candy Trail",
+     4
+    ],
+    [
+     "Weather the Storm",
+     3
+    ],
+    [
+     "Ashnod's Altar",
+     3
+    ],
+    [
+     "Golem Foundry",
+     3
+    ],
+    [
+     "Prophetic Prism",
+     3
+    ],
+    [
+     "Conduit Pylons",
+     2
+    ],
+    [
+     "Forest",
+     2
+    ],
+    [
+     "Blood Fountain",
+     1
+    ]
+   ],
+   "flex": [
+    [
+     "Haunted Fengraf",
+     90,
+     1
+    ],
+    [
+     "Myr Kinsmith",
+     87,
+     1.7
+    ],
+    [
+     "Energy Refractor",
+     79,
+     1
+    ],
+    [
+     "Ichor Wellspring",
+     73,
+     2
+    ],
+    [
+     "Pactdoll Terror",
+     64,
+     1.3
+    ]
+   ],
+   "lists": 67,
+   "conv": [
+    1,
+    1.4,
+    19
+   ],
+   "prev": 1
+  },
+  {
    "id": "pauper-azorius-familiars",
    "name": "Azorius Familiars",
    "share": 1,
    "tier": 2,
-   "count": 68,
+   "count": 66,
    "title": "André Fadón · Meeple's Club - Pauper 201 (1st Place)",
    "url": "https://mtg.cardsrealm.com/en-us/decks/n4ln-familiar-gale",
    "main": [
@@ -10138,13 +10435,8 @@
    "flex": [
     [
      "Lórien Revealed",
-     81,
+     80,
      3.6
-    ],
-    [
-     "Negate",
-     75,
-     2.2
     ],
     [
      "Island",
@@ -10152,9 +10444,14 @@
      7.8
     ],
     [
+     "Negate",
+     74,
+     2.2
+    ],
+    [
      "Plains",
-     69,
-     2.1
+     70,
+     2.2
     ],
     [
      "Murmuring Mystic",
@@ -10163,7 +10460,7 @@
     ],
     [
      "Contaminated Landscape",
-     63,
+     62,
      2.5
     ],
     [
@@ -10173,18 +10470,23 @@
     ],
     [
      "Sea Gate Oracle",
-     53,
+     52,
      2.8
     ],
     [
      "Meeting of Minds",
-     47,
+     45,
      2.6
     ],
     [
      "Plunder the Trollshaws",
-     43,
+     44,
      2.3
+    ],
+    [
+     "Ash Barrens",
+     33,
+     2.2
     ],
     [
      "Idyllic Beachfront",
@@ -10192,22 +10494,17 @@
      1
     ],
     [
-     "Ash Barrens",
+     "Deep Analysis",
      32,
-     2.2
+     2.7
     ],
     [
      "Glorious Gale",
-     31,
+     30,
      2.1
-    ],
-    [
-     "Deep Analysis",
-     31,
-     2.7
     ]
    ],
-   "lists": 68,
+   "lists": 66,
    "conv": [
     1.2,
     0.7,
@@ -10216,363 +10513,11 @@
    "prev": 1
   },
   {
-   "id": "pauper-altar-tron",
-   "name": "Altar Tron",
-   "share": 1,
-   "tier": 2,
-   "count": 67,
-   "title": "Alessandro Pegoraro · 4^ TAPPA LEGA PAUPER TREVISO (5th Place)",
-   "url": "https://melee.gg/Decklist/View/9090a063-3327-4031-b946-b52600a4e7c0",
-   "main": [
-    "3 Ashnod's Altar",
-    "1 Blood Fountain",
-    "1 Bojuka Bog",
-    "4 Candy Trail",
-    "1 Conduit Pylons",
-    "1 Energy Refractor",
-    "4 Eviscerator's Insight",
-    "4 Expedition Map",
-    "2 Forest",
-    "4 Giant's Boulder",
-    "3 Golem Foundry",
-    "1 Haunted Fengraf",
-    "1 Hidden Grotto",
-    "2 Ichor Wellspring",
-    "4 Malevolent Rumble",
-    "2 Myr Kinsmith",
-    "4 Myr Retriever",
-    "1 Pactdoll Terror",
-    "2 Prophetic Prism",
-    "4 Urza's Mine",
-    "4 Urza's Power Plant",
-    "4 Urza's Tower",
-    "3 Weather the Storm"
-   ],
-   "side": [
-    "2 Ancient Grudge",
-    "3 Moment's Peace",
-    "2 Nihil Spellbomb",
-    "1 Weather the Storm",
-    "1 Fiery Cannonade",
-    "3 Bramble Wurm",
-    "1 Breath Weapon",
-    "2 Pilfer"
-   ],
-   "history": [
-    1.1,
-    0.8,
-    0.9,
-    0.9,
-    0.7,
-    0.6,
-    0.9,
-    0,
-    0.4,
-    1.6,
-    1.1,
-    1.7
-   ],
-   "field": [
-    177,
-    154,
-    47
-   ],
-   "mu": [
-    [
-     "Red Madness",
-     14,
-     21,
-     0
-    ],
-    [
-     "Dimir Faeries",
-     13,
-     10,
-     8
-    ],
-    [
-     "Mono Blue Terror",
-     3,
-     14,
-     2
-    ],
-    [
-     "Spy Combo",
-     8,
-     15,
-     2
-    ],
-    [
-     "Grixis Affinity",
-     16,
-     6,
-     2
-    ],
-    [
-     "Red Rally",
-     4,
-     6,
-     0
-    ],
-    [
-     "Ruby Storm",
-     6,
-     5,
-     2
-    ],
-    [
-     "Elves",
-     6,
-     6,
-     0
-    ],
-    [
-     "Esper Affinity",
-     10,
-     6,
-     4
-    ],
-    [
-     "Tron",
-     15,
-     4,
-     3
-    ],
-    [
-     "White Aggro",
-     5,
-     5,
-     0
-    ],
-    [
-     "Mardu Midrange",
-     12,
-     6,
-     4
-    ],
-    [
-     "Aura Bogles",
-     2,
-     5,
-     0
-    ],
-    [
-     "Ephemerate Tron",
-     6,
-     2,
-     0
-    ],
-    [
-     "Dimir Control",
-     3,
-     1,
-     0
-    ],
-    [
-     "Grixis Control",
-     3,
-     1,
-     2
-    ],
-    [
-     "Jund Midrange",
-     0,
-     1,
-     2
-    ],
-    [
-     "Gates",
-     5,
-     1,
-     2
-    ],
-    [
-     "Mono Blue Faeries",
-     3,
-     3,
-     2
-    ],
-    [
-     "Rakdos Madness",
-     3,
-     1,
-     0
-    ],
-    [
-     "Tireless Tribe",
-     3,
-     1,
-     0
-    ],
-    [
-     "Mono Black Sacrifice",
-     3,
-     3,
-     0
-    ],
-    [
-     "Azorius Familiars",
-     3,
-     3,
-     4
-    ],
-    [
-     "Jeskai Ephemerate",
-     3,
-     1,
-     0
-    ],
-    [
-     "Gruul Ramp",
-     1,
-     2,
-     0
-    ],
-    [
-     "Boros Midrange",
-     1,
-     0,
-     2
-    ],
-    [
-     "Gruul Ponza",
-     0,
-     5,
-     0
-    ],
-    [
-     "Esper Midrange",
-     2,
-     1,
-     0
-    ],
-    [
-     "WUBR Affinity",
-     3,
-     2,
-     0
-    ],
-    [
-     "Burn",
-     1,
-     0,
-     2
-    ],
-    [
-     "Petitioners",
-     0,
-     1,
-     2
-    ]
-   ],
-   "metaWr": 49.2,
-   "core": [
-    [
-     "Giant's Boulder",
-     4
-    ],
-    [
-     "Myr Retriever",
-     4
-    ],
-    [
-     "Urza's Mine",
-     4
-    ],
-    [
-     "Urza's Power Plant",
-     4
-    ],
-    [
-     "Urza's Tower",
-     4
-    ],
-    [
-     "Expedition Map",
-     4
-    ],
-    [
-     "Malevolent Rumble",
-     4
-    ],
-    [
-     "Eviscerator's Insight",
-     4
-    ],
-    [
-     "Candy Trail",
-     4
-    ],
-    [
-     "Weather the Storm",
-     3
-    ],
-    [
-     "Ashnod's Altar",
-     3
-    ],
-    [
-     "Golem Foundry",
-     3
-    ],
-    [
-     "Prophetic Prism",
-     3
-    ],
-    [
-     "Conduit Pylons",
-     2
-    ],
-    [
-     "Forest",
-     2
-    ],
-    [
-     "Blood Fountain",
-     1
-    ]
-   ],
-   "flex": [
-    [
-     "Haunted Fengraf",
-     90,
-     1
-    ],
-    [
-     "Myr Kinsmith",
-     87,
-     1.7
-    ],
-    [
-     "Energy Refractor",
-     79,
-     1
-    ],
-    [
-     "Ichor Wellspring",
-     73,
-     2
-    ],
-    [
-     "Pactdoll Terror",
-     64,
-     1.3
-    ]
-   ],
-   "lists": 67,
-   "conv": [
-    1,
-    1.4,
-    19
-   ],
-   "prev": 1
-  },
-  {
    "id": "pauper-mono-black-sacrifice",
    "name": "Mono Black Sacrifice",
    "share": 1,
    "tier": 2,
-   "count": 67,
+   "count": 65,
    "title": "EntroPete · Pauper Challenge 32 (4th Place)",
    "url": "https://www.mtgo.com/decklist/pauper-challenge-32-2026-12-2012862660#deck_EntroPete",
    "main": [
@@ -10614,9 +10559,9 @@
     1.4
    ],
    "field": [
-    125,
-    123,
-    17
+    122,
+    120,
+    15
    ],
    "mu": [
     [
@@ -10633,7 +10578,7 @@
     ],
     [
      "Mono Blue Terror",
-     9,
+     8,
      12,
      0
     ],
@@ -10646,25 +10591,25 @@
     [
      "Red Rally",
      9,
-     5,
+     4,
      0
     ],
     [
      "Grixis Affinity",
      7,
-     7,
+     6,
      2
-    ],
-    [
-     "Ruby Storm",
-     2,
-     2,
-     0
     ],
     [
      "Elves",
      6,
      1,
+     0
+    ],
+    [
+     "Ruby Storm",
+     2,
+     2,
      0
     ],
     [
@@ -10692,21 +10637,21 @@
      0
     ],
     [
-     "Ephemerate Tron",
-     5,
-     1,
-     2
-    ],
-    [
      "Dimir Control",
      2,
      1,
      0
     ],
     [
+     "Ephemerate Tron",
+     4,
+     1,
+     2
+    ],
+    [
      "Grixis Control",
      5,
-     2,
+     1,
      0
     ],
     [
@@ -10725,7 +10670,7 @@
      "Mono Blue Faeries",
      1,
      1,
-     4
+     2
     ],
     [
      "Tireless Tribe",
@@ -10776,7 +10721,7 @@
      0
     ]
    ],
-   "metaWr": 51,
+   "metaWr": 51.1,
    "core": [
     [
      "Swamp",
@@ -10814,50 +10759,45 @@
    "flex": [
     [
      "Nezumi Linkbreaker",
-     90,
+     89,
      3.9
     ],
     [
      "Rite of Consumption",
-     87,
+     86,
      2
     ],
     [
      "Unearth",
-     81,
+     80,
      3.1
     ],
     [
-     "Accursed Marauder",
-     58,
-     2.1
-    ],
-    [
      "Village Rites",
-     58,
+     60,
      3.5
     ],
     [
+     "Accursed Marauder",
+     57,
+     2.1
+    ],
+    [
      "Sadistic Glee",
-     43,
+     45,
      1.9
     ],
     [
      "Tragic Slip",
-     31,
+     29,
      2.4
-    ],
-    [
-     "Apostle's Blessing",
-     25,
-     1.9
     ]
    ],
-   "lists": 67,
+   "lists": 65,
    "conv": [
     0.9,
-    1,
-    14
+    0.9,
+    12
    ],
    "prev": 1
   },
@@ -10866,7 +10806,7 @@
    "name": "Jeskai Ephemerate",
    "share": 0.9,
    "tier": 2,
-   "count": 62,
+   "count": 61,
    "title": "EastsideCrew · Pauper League (5-0)",
    "url": "https://www.mtgo.com/decklist/pauper-league-2026-12-1811345#deck_EastsideCrew",
    "main": [
@@ -10901,7 +10841,7 @@
     "2 Vandalblast"
    ],
    "history": [
-    3,
+    2.1,
     0.9,
     1.2,
     1.1,
@@ -10957,16 +10897,16 @@
      0
     ],
     [
-     "Ruby Storm",
-     0,
-     3,
-     0
-    ],
-    [
      "Elves",
      4,
      4,
      2
+    ],
+    [
+     "Ruby Storm",
+     0,
+     3,
+     0
     ],
     [
      "Esper Affinity",
@@ -11017,6 +10957,12 @@
      0
     ],
     [
+     "Turbo Fog",
+     0,
+     2,
+     2
+    ],
+    [
      "Gates",
      0,
      3,
@@ -11027,12 +10973,6 @@
      3,
      1,
      0
-    ],
-    [
-     "Turbo Fog",
-     0,
-     2,
-     2
     ],
     [
      "Tireless Tribe",
@@ -11093,7 +11033,7 @@
     [
      "Snow-Covered Island",
      87,
-     7.1
+     7.2
     ],
     [
      "Glacial Floodplain",
@@ -11117,12 +11057,12 @@
     ],
     [
      "Skred",
-     81,
+     80,
      3.9
     ],
     [
      "Augur of Bolas",
-     81,
+     80,
      3.5
     ],
     [
@@ -11137,26 +11077,26 @@
     ],
     [
      "Preordain",
-     65,
+     64,
      3.5
     ],
     [
      "Plunder the Trollshaws",
-     58,
+     57,
      2.6
     ],
     [
      "Union of the Third Path",
-     58,
+     57,
      1.3
     ],
     [
      "Suplex",
-     52,
+     51,
      1.3
     ]
    ],
-   "lists": 62,
+   "lists": 61,
    "conv": [
     0.8,
     0.7,
@@ -11169,7 +11109,7 @@
    "name": "Boros Midrange",
    "share": 0.8,
    "tier": 2,
-   "count": 57,
+   "count": 56,
    "title": "Maurício Junior · Mont Weekly Pauper (1st Place)",
    "url": "https://melee.gg/Decklist/View/8f26b832-cdc9-4346-a779-b52101711e14",
    "main": [
@@ -11219,8 +11159,8 @@
     0.8
    ],
    "field": [
-    59,
-    65,
+    58,
+    64,
     16
    ],
    "mu": [
@@ -11251,19 +11191,19 @@
     [
      "Grixis Affinity",
      3,
-     3,
+     2,
      0
-    ],
-    [
-     "Ruby Storm",
-     4,
-     7,
-     2
     ],
     [
      "Elves",
      5,
      0,
+     2
+    ],
+    [
+     "Ruby Storm",
+     4,
+     7,
      2
     ],
     [
@@ -11304,7 +11244,7 @@
     ],
     [
      "Rakdos Madness",
-     1,
+     0,
      3,
      0
     ],
@@ -11327,7 +11267,7 @@
      2
     ]
    ],
-   "metaWr": 48.9,
+   "metaWr": 49.2,
    "core": [
     [
      "Sneaky Snacker",
@@ -11338,11 +11278,11 @@
      4
     ],
     [
-     "Glint Hawk",
+     "Galvanic Blast",
      4
     ],
     [
-     "Galvanic Blast",
+     "Glint Hawk",
      4
     ],
     [
@@ -11383,13 +11323,13 @@
     ],
     [
      "Plains",
-     2
+     1
     ]
    ],
    "flex": [
     [
      "Rustvale Bridge",
-     88,
+     89,
      3.6
     ],
     [
@@ -11404,7 +11344,7 @@
     ],
     [
      "Makeshift Munitions",
-     68,
+     70,
      1
     ],
     [
@@ -11414,30 +11354,30 @@
     ],
     [
      "Lembas",
-     65,
+     64,
      2.3
     ],
     [
      "Thraben Charm",
-     60,
+     61,
      1.1
     ],
     [
      "Jolted Awake",
-     53,
+     54,
      1
     ],
     [
      "Soul-Guide Lantern",
-     26,
+     27,
      1.1
     ]
    ],
-   "lists": 57,
+   "lists": 56,
    "conv": [
     0.7,
     0.7,
-    10
+    9
    ],
    "prev": 0.8
   },
@@ -11752,7 +11692,7 @@
     "4 Weather the Storm"
    ],
    "history": [
-    1.9,
+    1,
     0.9,
     1.2,
     1.3,
@@ -11808,15 +11748,15 @@
      0
     ],
     [
-     "Ruby Storm",
-     2,
-     4,
-     0
-    ],
-    [
      "Elves",
      3,
      6,
+     0
+    ],
+    [
+     "Ruby Storm",
+     2,
+     4,
      0
     ],
     [
@@ -11844,15 +11784,21 @@
      0
     ],
     [
+     "Dimir Control",
+     2,
+     4,
+     0
+    ],
+    [
      "Ephemerate Tron",
      2,
      1,
      0
     ],
     [
-     "Dimir Control",
-     2,
-     4,
+     "Jund Midrange",
+     3,
+     1,
      0
     ],
     [
@@ -11862,22 +11808,16 @@
      2
     ],
     [
-     "Jund Midrange",
-     3,
-     1,
-     0
+     "Turbo Fog",
+     2,
+     0,
+     4
     ],
     [
      "Mono Blue Faeries",
      5,
      3,
      0
-    ],
-    [
-     "Turbo Fog",
-     2,
-     0,
-     4
     ],
     [
      "Mono Black Sacrifice",
@@ -11904,7 +11844,7 @@
      0
     ]
    ],
-   "metaWr": 46,
+   "metaWr": 45.9,
    "core": [
     [
      "Arbor Elf",
@@ -12012,7 +11952,7 @@
     0.7,
     10
    ],
-   "prev": 0.8
+   "prev": 0.7
   },
   {
    "id": "pauper-golgari-midrange",
@@ -12060,7 +12000,7 @@
     "4 Weather the Storm"
    ],
    "history": [
-    0.4,
+    0.5,
     0.6,
     0.7,
     0.8,
@@ -12543,7 +12483,7 @@
     "2 Vandalblast"
    ],
    "history": [
-    1.5,
+    1.6,
     0.7,
     0.4,
     0.1,
@@ -12641,16 +12581,16 @@
      0
     ],
     [
-     "Ephemerate Tron",
-     0,
-     1,
-     2
-    ],
-    [
      "Dimir Control",
      3,
      2,
      0
+    ],
+    [
+     "Ephemerate Tron",
+     0,
+     1,
+     2
     ],
     [
      "Gates",
@@ -12659,7 +12599,7 @@
      0
     ]
    ],
-   "metaWr": 43,
+   "metaWr": 43.1,
    "core": [
     [
      "Snow-Covered Island",
@@ -12808,7 +12748,7 @@
     "2 Thraben Charm"
    ],
    "history": [
-    0.4,
+    0.5,
     1.4,
     1.9,
     1.2,
@@ -12858,16 +12798,16 @@
      2
     ],
     [
-     "Ruby Storm",
-     3,
-     3,
-     2
-    ],
-    [
      "Elves",
      1,
      4,
      0
+    ],
+    [
+     "Ruby Storm",
+     3,
+     3,
+     2
     ],
     [
      "Esper Affinity",
@@ -13070,7 +13010,7 @@
     "2 Annul"
    ],
    "history": [
-    0.8,
+    1,
     0.1,
     0.1,
     0,
@@ -13782,7 +13722,7 @@
    "name": "Walls Combo",
    "share": 0.4,
    "tier": 2,
-   "count": 27,
+   "count": 26,
    "title": "TruceOzz · 4^ TAPPA LEGA PAUPER TREVISO (3st Place)",
    "url": "https://melee.gg/Decklist/View/e5bf8684-6315-48ed-8ed6-b52600ed6ba0",
    "main": [
@@ -13993,46 +13933,46 @@
    "flex": [
     [
      "Tinder Wall",
-     89,
+     88,
      2.2
     ],
     [
      "Beastrider Vanguard",
-     89,
+     88,
      1.4
     ],
     [
      "Valakut Invoker",
-     78,
+     77,
      1
     ],
     [
      "Secret Door",
-     70,
+     69,
      1
     ],
     [
      "Wall of Roots",
-     70,
+     69,
      1.8
     ],
     [
      "Llanowar Elves",
-     44,
-     1.7
+     42,
+     1.6
     ],
     [
      "Sagu Wildling",
-     41,
+     42,
      2
     ],
     [
      "Nyxborn Hydra",
-     41,
+     42,
      1.1
     ]
    ],
-   "lists": 27,
+   "lists": 26,
    "conv": [
     0.5,
     0.7,
@@ -14045,7 +13985,7 @@
    "name": "Jund Graveyard",
    "share": 0.4,
    "tier": 2,
-   "count": 27,
+   "count": 26,
    "title": "marzaboi · Pauper League (5-0)",
    "url": "https://www.mtgo.com/decklist/pauper-league-2026-12-1811345#deck_marzaboi",
    "main": [
@@ -14221,7 +14161,7 @@
    "flex": [
     [
      "Malevolent Rumble",
-     89,
+     88,
      4
     ],
     [
@@ -14231,254 +14171,35 @@
     ],
     [
      "Molten Gatekeeper",
-     74,
-     4
+     73,
+     3.9
     ],
     [
      "Haunted Mire",
-     67,
+     65,
      1
     ],
     [
      "Gnaw to the Bone",
-     56,
+     58,
      2.5
     ],
     [
      "Mortuary Mire",
-     52,
+     50,
      1.9
     ],
     [
      "Masked Vandal",
-     26,
+     27,
      2.1
     ]
    ],
-   "lists": 27,
+   "lists": 26,
    "conv": [
     0.4,
     0.4,
     5
-   ],
-   "prev": 0.4
-  },
-  {
-   "id": "pauper-caw-gates",
-   "name": "Caw Gates",
-   "share": 0.4,
-   "tier": 2,
-   "count": 25,
-   "title": "SamaLama · Pauper League (5-0)",
-   "url": "https://www.mtgo.com/decklist/pauper-league-2026-12-0211345#deck_SamaLama",
-   "main": [
-    "2 Azorius Guildgate",
-    "4 Basilisk Gate",
-    "1 Behold the Multiverse",
-    "4 Brainstorm",
-    "4 Citadel Gate",
-    "4 Counterspell",
-    "1 Guardian of the Guildpact",
-    "2 Heap Gate",
-    "1 Idyllic Beachfront",
-    "4 Island",
-    "4 Journey to Nowhere",
-    "4 Lórien Revealed",
-    "3 Outlaw Medic",
-    "4 Prismatic Strands",
-    "4 Sacred Cat",
-    "4 Sea Gate",
-    "4 Squadron Hawk",
-    "4 The Modern Age",
-    "2 Thraben Charm"
-   ],
-   "side": [
-    "1 Azure Fleet Admiral",
-    "4 Blue Elemental Blast",
-    "1 Dispel",
-    "4 Dust to Dust",
-    "2 Envelop",
-    "1 Pyroblast",
-    "2 Red Elemental Blast"
-   ],
-   "history": [
-    0,
-    0.2,
-    0.3,
-    0.5,
-    0.3,
-    0.2,
-    0.6,
-    0.6,
-    0.5,
-    0.3,
-    0.1,
-    0
-   ],
-   "field": [
-    36,
-    38,
-    12
-   ],
-   "mu": [
-    [
-     "Red Madness",
-     3,
-     0,
-     0
-    ],
-    [
-     "Dimir Faeries",
-     4,
-     2,
-     0
-    ],
-    [
-     "Mono Blue Terror",
-     3,
-     2,
-     0
-    ],
-    [
-     "Red Rally",
-     2,
-     2,
-     0
-    ],
-    [
-     "Grixis Affinity",
-     2,
-     2,
-     0
-    ],
-    [
-     "Elves",
-     3,
-     3,
-     0
-    ],
-    [
-     "Esper Affinity",
-     1,
-     2,
-     0
-    ],
-    [
-     "White Aggro",
-     1,
-     4,
-     0
-    ],
-    [
-     "Dimir Control",
-     0,
-     1,
-     2
-    ],
-    [
-     "Gruul Ramp",
-     1,
-     3,
-     0
-    ]
-   ],
-   "metaWr": null,
-   "core": [
-    [
-     "Basilisk Gate",
-     4
-    ],
-    [
-     "Counterspell",
-     4
-    ],
-    [
-     "Sacred Cat",
-     4
-    ],
-    [
-     "Sea Gate",
-     4
-    ],
-    [
-     "Squadron Hawk",
-     4
-    ],
-    [
-     "Citadel Gate",
-     4
-    ],
-    [
-     "Brainstorm",
-     4
-    ],
-    [
-     "Prismatic Strands",
-     4
-    ],
-    [
-     "Lórien Revealed",
-     4
-    ],
-    [
-     "Island",
-     4
-    ],
-    [
-     "Thraben Charm",
-     2
-    ],
-    [
-     "Heap Gate",
-     2
-    ],
-    [
-     "Idyllic Beachfront",
-     1
-    ]
-   ],
-   "flex": [
-    [
-     "Outlaw Medic",
-     84,
-     2.6
-    ],
-    [
-     "The Modern Age",
-     84,
-     3.7
-    ],
-    [
-     "Azorius Guildgate",
-     80,
-     1.8
-    ],
-    [
-     "Journey to Nowhere",
-     80,
-     4
-    ],
-    [
-     "Guardian of the Guildpact",
-     68,
-     1.1
-    ],
-    [
-     "Blessed Ghoul",
-     36,
-     1.3
-    ],
-    [
-     "Campfire",
-     28,
-     1
-    ]
-   ],
-   "lists": 25,
-   "conv": [
-    0.2,
-    0.2,
-    3
    ],
    "prev": 0.4
   },
@@ -14759,172 +14480,223 @@
    "prev": 0.3
   },
   {
-   "id": "pauper-cycle-storm",
-   "name": "Cycle Storm",
+   "id": "pauper-caw-gates",
+   "name": "Caw Gates",
    "share": 0.3,
    "tier": 2,
    "count": 23,
-   "title": "StudentAnselmus · Pauper League (5-0)",
-   "url": "https://www.mtgo.com/decklist/pauper-league-2026-12-1211345#deck_StudentAnselmus",
+   "title": "SamaLama · Pauper League (5-0)",
+   "url": "https://www.mtgo.com/decklist/pauper-league-2026-12-0211345#deck_SamaLama",
    "main": [
-    "4 Barren Moor",
-    "3 Cabal Ritual",
-    "4 Dark Ritual",
-    "4 Drannith Healer",
-    "4 Drannith Stinger",
-    "4 Great Furnace",
-    "2 Horror of the Broken Lands",
-    "4 Imposing Vantasaur",
-    "4 Lotus Petal",
-    "3 Monstrous Carabid",
-    "4 Page, Loose Leaf",
-    "4 Reaping the Graves",
-    "4 Rowan's Grim Search",
-    "4 Songs of the Damned",
-    "4 Street Wraith",
-    "4 Vault of Whispers"
+    "2 Azorius Guildgate",
+    "4 Basilisk Gate",
+    "1 Behold the Multiverse",
+    "4 Brainstorm",
+    "4 Citadel Gate",
+    "4 Counterspell",
+    "1 Guardian of the Guildpact",
+    "2 Heap Gate",
+    "1 Idyllic Beachfront",
+    "4 Island",
+    "4 Journey to Nowhere",
+    "4 Lórien Revealed",
+    "3 Outlaw Medic",
+    "4 Prismatic Strands",
+    "4 Sacred Cat",
+    "4 Sea Gate",
+    "4 Squadron Hawk",
+    "4 The Modern Age",
+    "2 Thraben Charm"
    ],
    "side": [
-    "1 Barkform Harvester",
-    "4 Chitin Gravestalker",
-    "2 Duress",
-    "2 Faerie Macabre",
-    "4 Pyroblast",
-    "2 Siege Smash"
+    "1 Azure Fleet Admiral",
+    "4 Blue Elemental Blast",
+    "1 Dispel",
+    "4 Dust to Dust",
+    "2 Envelop",
+    "1 Pyroblast",
+    "2 Red Elemental Blast"
    ],
    "history": [
-    0.8,
-    0.6,
-    0.3,
-    0.5,
-    0.6,
-    0.3,
-    0.1,
-    0.6,
+    0,
     0.2,
     0.3,
-    0.4,
+    0.5,
+    0.3,
+    0.2,
+    0.6,
+    0.6,
+    0.5,
+    0.3,
+    0.1,
     0
    ],
    "field": [
-    28,
-    30,
-    0
+    33,
+    35,
+    12
    ],
    "mu": [
     [
      "Red Madness",
      3,
-     6,
+     0,
+     0
+    ],
+    [
+     "Dimir Faeries",
+     4,
+     2,
      0
     ],
     [
      "Mono Blue Terror",
-     4,
+     1,
+     2,
+     0
+    ],
+    [
+     "Grixis Affinity",
+     2,
+     2,
+     0
+    ],
+    [
+     "Red Rally",
+     2,
+     1,
+     0
+    ],
+    [
+     "Elves",
+     3,
      3,
      0
     ],
     [
-     "Spy Combo",
-     4,
-     0,
+     "Esper Affinity",
+     1,
+     2,
      0
     ],
     [
-     "Tron",
-     0,
-     3,
-     0
-    ],
-    [
-     "Mardu Midrange",
+     "White Aggro",
      1,
      4,
+     0
+    ],
+    [
+     "Dimir Control",
+     0,
+     1,
+     2
+    ],
+    [
+     "Gruul Ramp",
+     1,
+     3,
      0
     ]
    ],
    "metaWr": null,
    "core": [
     [
-     "Dark Ritual",
+     "Basilisk Gate",
      4
     ],
     [
-     "Drannith Healer",
+     "Counterspell",
      4
     ],
     [
-     "Drannith Stinger",
+     "Sacred Cat",
      4
     ],
     [
-     "Imposing Vantasaur",
+     "Sea Gate",
      4
     ],
     [
-     "Reaping the Graves",
+     "Squadron Hawk",
      4
     ],
     [
-     "Songs of the Damned",
+     "Citadel Gate",
      4
     ],
     [
-     "Street Wraith",
+     "Brainstorm",
      4
     ],
     [
-     "Lotus Petal",
+     "Prismatic Strands",
      4
     ],
     [
-     "Cabal Ritual",
+     "Lórien Revealed",
+     4
+    ],
+    [
+     "Island",
      3
     ],
     [
-     "Horror of the Broken Lands",
-     3
+     "Thraben Charm",
+     2
+    ],
+    [
+     "Heap Gate",
+     2
+    ],
+    [
+     "Idyllic Beachfront",
+     1
     ]
    ],
    "flex": [
     [
-     "Page, Loose Leaf",
-     87,
-     4
+     "Outlaw Medic",
+     83,
+     2.5
     ],
     [
-     "Barren Moor",
+     "The Modern Age",
      83,
+     3.6
+    ],
+    [
+     "Azorius Guildgate",
+     78,
+     1.7
+    ],
+    [
+     "Journey to Nowhere",
+     78,
      3.9
     ],
     [
-     "Rowan's Grim Search",
-     83,
-     4
+     "Guardian of the Guildpact",
+     65,
+     1.1
     ],
     [
-     "Vault of Whispers",
-     83,
-     4
+     "Blessed Ghoul",
+     39,
+     1.3
     ],
     [
-     "Monstrous Carabid",
-     74,
-     2.9
-    ],
-    [
-     "Great Furnace",
-     70,
-     3.9
+     "Campfire",
+     30,
+     1
     ]
    ],
    "lists": 23,
    "conv": [
-    0.3,
+    0.2,
     0.1,
     2
    ],
-   "prev": 0.3
+   "prev": 0.4
   },
   {
    "id": "pauper-esper-ephemerate",
@@ -14967,7 +14739,7 @@
     "2 Thraben Charm"
    ],
    "history": [
-    1.9,
+    2.6,
     2,
     0.7,
     0.7,
@@ -15203,6 +14975,174 @@
    "prev": 0.3
   },
   {
+   "id": "pauper-cycle-storm",
+   "name": "Cycle Storm",
+   "share": 0.3,
+   "tier": 2,
+   "count": 22,
+   "title": "StudentAnselmus · Pauper League (5-0)",
+   "url": "https://www.mtgo.com/decklist/pauper-league-2026-12-1211345#deck_StudentAnselmus",
+   "main": [
+    "4 Barren Moor",
+    "3 Cabal Ritual",
+    "4 Dark Ritual",
+    "4 Drannith Healer",
+    "4 Drannith Stinger",
+    "4 Great Furnace",
+    "2 Horror of the Broken Lands",
+    "4 Imposing Vantasaur",
+    "4 Lotus Petal",
+    "3 Monstrous Carabid",
+    "4 Page, Loose Leaf",
+    "4 Reaping the Graves",
+    "4 Rowan's Grim Search",
+    "4 Songs of the Damned",
+    "4 Street Wraith",
+    "4 Vault of Whispers"
+   ],
+   "side": [
+    "1 Barkform Harvester",
+    "4 Chitin Gravestalker",
+    "2 Duress",
+    "2 Faerie Macabre",
+    "4 Pyroblast",
+    "2 Siege Smash"
+   ],
+   "history": [
+    1,
+    0.6,
+    0.3,
+    0.5,
+    0.6,
+    0.3,
+    0.1,
+    0.6,
+    0.2,
+    0.3,
+    0.4,
+    0
+   ],
+   "field": [
+    28,
+    30,
+    0
+   ],
+   "mu": [
+    [
+     "Red Madness",
+     3,
+     6,
+     0
+    ],
+    [
+     "Mono Blue Terror",
+     4,
+     3,
+     0
+    ],
+    [
+     "Spy Combo",
+     4,
+     0,
+     0
+    ],
+    [
+     "Tron",
+     0,
+     3,
+     0
+    ],
+    [
+     "Mardu Midrange",
+     1,
+     4,
+     0
+    ]
+   ],
+   "metaWr": null,
+   "core": [
+    [
+     "Dark Ritual",
+     4
+    ],
+    [
+     "Drannith Healer",
+     4
+    ],
+    [
+     "Drannith Stinger",
+     4
+    ],
+    [
+     "Imposing Vantasaur",
+     4
+    ],
+    [
+     "Reaping the Graves",
+     4
+    ],
+    [
+     "Songs of the Damned",
+     4
+    ],
+    [
+     "Street Wraith",
+     4
+    ],
+    [
+     "Lotus Petal",
+     4
+    ],
+    [
+     "Cabal Ritual",
+     3
+    ],
+    [
+     "Horror of the Broken Lands",
+     3
+    ]
+   ],
+   "flex": [
+    [
+     "Page, Loose Leaf",
+     86,
+     4
+    ],
+    [
+     "Barren Moor",
+     82,
+     3.9
+    ],
+    [
+     "Rowan's Grim Search",
+     82,
+     4
+    ],
+    [
+     "Vault of Whispers",
+     82,
+     4
+    ],
+    [
+     "Monstrous Carabid",
+     73,
+     2.9
+    ],
+    [
+     "Great Furnace",
+     68,
+     3.9
+    ]
+   ],
+   "lists": 22,
+   "conv": [
+    0.3,
+    0.1,
+    2
+   ],
+   "prev": 0.3
+  },
+  {
    "id": "pauper-simic-ramp",
    "name": "Simic Ramp",
    "share": 0.3,
@@ -15271,16 +15211,16 @@
      2
     ],
     [
-     "Ephemerate Tron",
-     4,
-     0,
-     0
-    ],
-    [
      "Dimir Control",
      1,
      0,
      2
+    ],
+    [
+     "Ephemerate Tron",
+     4,
+     0,
+     0
     ],
     [
      "Gates",
@@ -15441,7 +15381,7 @@
     "1 Spellstutter Sprite"
    ],
    "history": [
-    0.4,
+    0.5,
     0.2,
     0.3,
     0,
@@ -15642,161 +15582,6 @@
    "prev": 0.3
   },
   {
-   "id": "pauper-burn",
-   "name": "Burn",
-   "share": 0.3,
-   "tier": 2,
-   "count": 18,
-   "title": "Menz88 · Lega Pauperino Albenga Winter season tappa 1 (7th Place)",
-   "url": "https://melee.gg/Decklist/View/f463cfcc-fff5-4926-bb28-b51300cde4f2",
-   "main": [
-    "4 Voldaren Epicure",
-    "4 Erebor Flamesmith",
-    "2 Kessig Flamebreather",
-    "4 Guttersnipe",
-    "4 Lightning Bolt",
-    "3 Burst Lightning",
-    "4 Skewer the Critics",
-    "2 Rally at the Hornburg",
-    "4 Lava Dart",
-    "4 Lightning Strike",
-    "2 Grab the Prize",
-    "1 Heartfire",
-    "1 Kaervek's Torch",
-    "1 Fireblast",
-    "19 Mountain",
-    "1 Improvised Club"
-   ],
-   "side": [
-    "1 Bojuka Bog",
-    "4 End the Festivities",
-    "1 Gorilla Shaman",
-    "2 Soul-Guide Lantern",
-    "2 Fiery Cannonade",
-    "2 Vandalblast",
-    "3 Cast into the Fire"
-   ],
-   "history": [
-    0,
-    0.2,
-    0,
-    0.8,
-    0.3,
-    0,
-    0.5,
-    0.4,
-    0,
-    0.2,
-    0,
-    0.5
-   ],
-   "field": [
-    18,
-    45,
-    4
-   ],
-   "mu": [
-    [
-     "Red Madness",
-     5,
-     2,
-     0
-    ],
-    [
-     "Dimir Faeries",
-     1,
-     2,
-     0
-    ],
-    [
-     "Mono Blue Terror",
-     0,
-     3,
-     0
-    ],
-    [
-     "Grixis Affinity",
-     2,
-     2,
-     0
-    ],
-    [
-     "Esper Affinity",
-     1,
-     4,
-     0
-    ],
-    [
-     "Tron",
-     1,
-     3,
-     0
-    ],
-    [
-     "Grixis Control",
-     0,
-     3,
-     0
-    ],
-    [
-     "Altar Tron",
-     0,
-     1,
-     2
-    ]
-   ],
-   "metaWr": null,
-   "core": [
-    [
-     "Mountain",
-     14
-    ],
-    [
-     "Lightning Bolt",
-     4
-    ]
-   ],
-   "flex": [
-    [
-     "Fireblast",
-     50,
-     2.6
-    ],
-    [
-     "Goblin Grenade",
-     33,
-     3.8
-    ],
-    [
-     "Goblin Blast-Runner",
-     28,
-     3.6
-    ],
-    [
-     "Goblin Bushwhacker",
-     28,
-     4
-    ],
-    [
-     "Goblin Tomb Raider",
-     28,
-     3.6
-    ],
-    [
-     "Great Furnace",
-     28,
-     4
-    ]
-   ],
-   "lists": 18,
-   "conv": [
-    0.3,
-    0.1,
-    1
-   ],
-   "prev": 0.3
-  },
-  {
    "id": "pauper-mono-white-heroic",
    "name": "Mono White Heroic",
    "share": 0.3,
@@ -15974,7 +15759,7 @@
     0.2,
     3
    ],
-   "prev": 0.2
+   "prev": 0.3
   },
   {
    "id": "pauper-boros-synthesizer",
@@ -16157,78 +15942,251 @@
     0.1,
     2
    ],
-   "prev": 0.2
+   "prev": 0.3
   },
   {
-   "id": "pauper-jeskai-familiars",
-   "name": "Jeskai Familiars",
+   "id": "pauper-burn",
+   "name": "Burn",
    "share": 0.2,
    "tier": 3,
    "count": 16,
-   "title": "VeryRedMan · Pauper League (5-0)",
-   "url": "https://www.mtgo.com/decklist/pauper-league-2026-11-2911345#deck_VeryRedMan",
+   "title": "Menz88 · Lega Pauperino Albenga Winter season tappa 1 (7th Place)",
+   "url": "https://melee.gg/Decklist/View/f463cfcc-fff5-4926-bb28-b51300cde4f2",
    "main": [
-    "3 Archaeomancer",
-    "4 Azorius Chancery",
-    "3 Ephemerate",
-    "1 Ghostly Flicker",
-    "1 Glacial Floodplain",
-    "4 God-Pharaoh's Faithful",
-    "7 Island",
-    "4 Lórien Revealed",
-    "1 Molten Tributary",
-    "1 Mortuary Mire",
-    "4 Mulldrifter",
-    "2 Murmuring Mystic",
-    "3 Negate",
-    "3 Perilous Landscape",
-    "2 Plains",
-    "3 Plunder the Trollshaws",
-    "4 Preordain",
-    "2 Remove Soul",
-    "4 Snap",
-    "4 Sunscape Familiar"
+    "4 Voldaren Epicure",
+    "4 Erebor Flamesmith",
+    "2 Kessig Flamebreather",
+    "4 Guttersnipe",
+    "4 Lightning Bolt",
+    "3 Burst Lightning",
+    "4 Skewer the Critics",
+    "2 Rally at the Hornburg",
+    "4 Lava Dart",
+    "4 Lightning Strike",
+    "2 Grab the Prize",
+    "1 Heartfire",
+    "1 Kaervek's Torch",
+    "1 Fireblast",
+    "19 Mountain",
+    "1 Improvised Club"
    ],
    "side": [
-    "1 Dispel",
-    "1 Envelop",
-    "1 Goliath Paladin",
-    "4 Hydroblast",
-    "1 Snow-Covered Mountain",
-    "2 Stonehorn Dignitary",
-    "2 Thraben Charm",
-    "3 Vandalblast"
+    "1 Bojuka Bog",
+    "4 End the Festivities",
+    "1 Gorilla Shaman",
+    "2 Soul-Guide Lantern",
+    "2 Fiery Cannonade",
+    "2 Vandalblast",
+    "3 Cast into the Fire"
    ],
    "history": [
-    0.4,
-    0.4,
-    0.1,
-    0.8,
-    0.2,
-    0.2,
-    0.3,
-    0.6,
-    0.4,
+    0,
     0.2,
     0,
-    0.2
+    0.8,
+    0.3,
+    0,
+    0.5,
+    0.4,
+    0,
+    0.2,
+    0,
+    0.5
    ],
    "field": [
-    25,
-    23,
-    12
+    17,
+    42,
+    2
    ],
    "mu": [
     [
      "Red Madness",
      4,
-     4,
-     2
+     2,
+     0
+    ],
+    [
+     "Dimir Faeries",
+     1,
+     2,
+     0
     ],
     [
      "Mono Blue Terror",
+     0,
+     3,
+     0
+    ],
+    [
+     "Grixis Affinity",
+     2,
+     2,
+     0
+    ],
+    [
+     "Esper Affinity",
+     1,
      4,
+     0
+    ],
+    [
+     "Tron",
+     1,
+     2,
+     0
+    ],
+    [
+     "Grixis Control",
+     0,
+     3,
+     0
+    ],
+    [
+     "Altar Tron",
+     0,
+     1,
+     2
+    ]
+   ],
+   "metaWr": null,
+   "core": [
+    [
+     "Mountain",
+     14
+    ],
+    [
+     "Lightning Bolt",
+     4
+    ]
+   ],
+   "flex": [
+    [
+     "Fireblast",
+     50,
+     2.6
+    ],
+    [
+     "Goblin Grenade",
+     31,
+     4
+    ],
+    [
+     "Lava Dart",
+     25,
+     3.5
+    ],
+    [
+     "Goblin Blast-Runner",
+     25,
+     3.5
+    ],
+    [
+     "Goblin Bushwhacker",
+     25,
+     4
+    ],
+    [
+     "Goblin Tomb Raider",
+     25,
+     3.5
+    ],
+    [
+     "Great Furnace",
+     25,
+     4
+    ],
+    [
+     "Kessig Flamebreather",
+     25,
+     3
+    ]
+   ],
+   "lists": 16,
+   "conv": [
+    0.3,
+    0.1,
+    1
+   ],
+   "prev": 0.3
+  },
+  {
+   "id": "pauper-wubr-synthesizer",
+   "name": "WUBR Synthesizer",
+   "share": 0.2,
+   "tier": 3,
+   "count": 15,
+   "title": "empanadillahumana · Empanadillahumana's Friday Pauper League 12 (3rd Place)",
+   "url": "https://mtg.cardsrealm.com/en-us/decks/ojdb-4c-affinity",
+   "main": [
+    "1 Silverbluff Bridge",
+    "1 Mistvault Bridge",
+    "1 Drossforge Bridge",
+    "1 Goldmire Bridge",
+    "2 Razortide Bridge",
+    "1 Rustvale Bridge",
+    "3 Seat of the Synod",
+    "3 Vault of Whispers",
+    "3 Great Furnace",
+    "4 Ancient Den",
+    "3 Krark-Clan Shaman",
+    "4 Glint Hawk",
+    "4 Kor Skyfisher",
+    "4 Refurbished Familiar",
+    "4 Giant's Boulder",
+    "4 Experimental Synthesizer",
+    "1 Blood Fountain",
+    "2 Nihil Spellbomb",
+    "3 Cryogen Relic",
+    "1 Makeshift Munitions",
+    "4 Thoughtcast",
+    "2 Toxin Analysis",
+    "4 Dispatch"
+   ],
+   "side": [
+    "3 Navigator's Compass",
+    "1 Nihil Spellbomb",
+    "1 Vandalblast",
+    "2 Extract a Confession",
+    "3 Hydroblast",
+    "4 Pyroblast",
+    "1 Electrickery"
+   ],
+   "history": [
+    0,
+    0,
+    0,
+    0.1,
+    0.1,
+    0.2,
+    0.3,
+    0,
+    0.2,
+    0.1,
+    0.4,
+    0.6
+   ],
+   "field": [
+    20,
+    15,
+    4
+   ],
+   "mu": [
+    [
+     "Red Madness",
+     2,
+     1,
+     0
+    ],
+    [
+     "Dimir Faeries",
+     3,
      4,
+     0
+    ],
+    [
+     "Spy Combo",
+     2,
+     2,
      0
     ],
     [
@@ -16236,151 +16194,124 @@
      2,
      1,
      0
-    ],
-    [
-     "Elves",
-     0,
-     3,
-     0
-    ],
-    [
-     "Tron",
-     0,
-     0,
-     4
-    ],
-    [
-     "White Aggro",
-     0,
-     3,
-     0
-    ],
-    [
-     "Mardu Midrange",
-     0,
-     2,
-     2
     ]
    ],
    "metaWr": null,
    "core": [
     [
-     "Preordain",
+     "Ancient Den",
      4
     ],
     [
-     "Snap",
+     "Glint Hawk",
      4
     ],
     [
-     "Sunscape Familiar",
+     "Refurbished Familiar",
      4
     ],
     [
-     "God-Pharaoh's Faithful",
+     "Dispatch",
      4
     ],
     [
-     "Lórien Revealed",
+     "Thoughtcast",
      4
     ],
     [
-     "Mulldrifter",
+     "Giant's Boulder",
      4
     ],
     [
-     "Azorius Chancery",
+     "Kor Skyfisher",
      4
     ],
     [
-     "Perilous Landscape",
+     "Experimental Synthesizer",
+     4
+    ],
+    [
+     "Seat of the Synod",
      3
     ],
     [
-     "Archaeomancer",
+     "Cryogen Relic",
      3
     ],
     [
-     "Ephemerate",
+     "Great Furnace",
      3
     ],
     [
-     "Negate",
+     "Vault of Whispers",
      3
     ],
     [
-     "Murmuring Mystic",
+     "Razortide Bridge",
      2
     ],
     [
-     "Ghostly Flicker",
+     "Silverbluff Bridge",
+     1
+    ],
+    [
+     "Rustvale Bridge",
+     1
+    ],
+    [
+     "Makeshift Munitions",
      1
     ]
    ],
    "flex": [
     [
-     "Mortuary Mire",
-     88,
+     "Goldmire Bridge",
+     87,
      1
     ],
     [
-     "Island",
-     81,
-     7.3
-    ],
-    [
-     "Plains",
-     81,
-     2.2
-    ],
-    [
-     "Idyllic Beachfront",
-     75,
-     1
-    ],
-    [
-     "Plunder the Trollshaws",
-     75,
+     "Krark-Clan Shaman",
+     87,
      2.9
     ],
     [
-     "Remove Soul",
-     63,
+     "Drossforge Bridge",
+     80,
+     1.8
+    ],
+    [
+     "Nihil Spellbomb",
+     80,
+     1.9
+    ],
+    [
+     "Blood Fountain",
+     67,
+     1
+    ],
+    [
+     "Mistvault Bridge",
+     60,
+     1
+    ],
+    [
+     "Toxin Analysis",
+     53,
      2
     ],
     [
-     "Molten Tributary",
-     56,
-     1
-    ],
-    [
-     "Volatile Fjord",
-     31,
-     1
-    ],
-    [
-     "Sea Gate Oracle",
-     25,
-     2.8
-    ],
-    [
-     "Meeting of Minds",
-     25,
-     2.8
-    ],
-    [
-     "Glacial Floodplain",
-     25,
-     1
+     "Baleful Strix",
+     27,
+     2.5
     ]
    ],
-   "lists": 16,
+   "lists": 15,
    "conv": [
-    0.1,
-    0.1,
-    2
+    0.3,
+    0.4,
+    5
    ],
-   "prev": 0.2
+   "prev": null
   }
  ]
 }
